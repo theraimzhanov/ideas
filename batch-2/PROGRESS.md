@@ -8,4 +8,4 @@ One part per hourly tick. Each idea gets its own folder: `plan.md`, `screens.md`
 - [x] **Part 4** — Full plan + design: 🌍 Eco Bingo, 🐾 Pet Passport → [eco-bingo](eco-bingo/plan.md) · [pet-passport](pet-passport/plan.md)
 - [x] **Part 5** — Full plan + design: 🗺️ Walk the World, 🎸 Tempo Ladder → [walk-the-world](walk-the-world/plan.md) · [tempo-ladder](tempo-ladder/plan.md)
 - [x] **Part 6** — Full plan + design: 🦜 Parrot Practice, 🎲 Dice Walk → [parrot-practice](parrot-practice/plan.md), [dice-walk](dice-walk/plan.md)
-- [ ] **Part 7** — Compare all 15 ideas (batch 1 + 2), pick top 3 → main `README.md`
+- [x] **Part 7** — Compare all 15 ideas (batch 1 + 2), pick top 3 → [comparison.md](../comparison.md) · main [README](../README.md)
