@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eco Bingo — screen mockups</title>
+<style>
+  :root{--bg:#F4FAF6;--ink:#163126;--muted:#5F7A6C;--accent:#159A6B;--sun:#FFC93C;--card:#fff;--line:#DDEDE3;--mark:#159A6B}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D9EEE2;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #12291F;box-shadow:0 16px 40px rgba(18,41,31,.25);padding:22px 16px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(22,49,38,.06)}
+  .bingo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+  .hdr{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;text-align:center;font-weight:900;color:var(--accent);font-size:18px}
+  .c{min-width:0;overflow:hidden;aspect-ratio:1;background:#fff;border:2px solid var(--line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:20px;line-height:1;position:relative}
+  .c small{font-size:7.5px;font-weight:700;color:var(--muted);margin-top:3px;line-height:1.05;padding:0 2px}
+  .c.m{background:#DDF4E8;border-color:#8ED5B3}
+  .c.m:after{content:"✓";position:absolute;top:1px;right:3px;font-size:10px;font-weight:900;color:var(--accent)}
+  .c.free{background:var(--accent);border-color:var(--accent)}.c.free small{color:#fff}
+  .c.sel{outline:3px solid var(--sun);outline-offset:1px}
+  .c.win{background:#FFF1C2;border-color:var(--sun)}
+  .c.win:after{content:"✓";position:absolute;top:1px;right:3px;font-size:10px;font-weight:900;color:#B7791F}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:8px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:26px 26px 0 0;padding:20px 18px 24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 -10px 30px rgba(0,0,0,.15)}
+  .dim{position:absolute;inset:0;background:rgba(18,41,31,.35)}
+  .big{font-size:56px;text-align:center;line-height:1}
+  .burst{font-size:50px;font-weight:900;color:var(--accent);text-align:center;letter-spacing:2px}
+  .week{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.week:last-child{border:none}
+  .week .g{flex:1}.week .g small{display:block;color:var(--muted);font-size:12px}
+  .mini{display:grid;grid-template-columns:repeat(5,7px);gap:1px}.mini i{width:7px;height:7px;border-radius:1px;background:#E3EFE8}.mini i.y{background:var(--accent)}
+  .tog{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .sw{width:38px;height:22px;border-radius:999px;background:var(--accent);position:relative}.sw:after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+  .sw.off{background:#C9D6CF}.sw.off:after{right:auto;left:3px}
+  .chip{display:inline-block;padding:5px 10px;border-radius:999px;background:#DDF4E8;color:var(--accent);font-size:12px;font-weight:700;margin:2px}
+</style>
+</head>
+<body>
+<h1>🌍 Eco Bingo — screen mockups (v1)</h1>
+<p class="sub">A new 5×5 card of tiny eco actions every Monday · tap what you did · get a line = BINGO</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-card"><div class="label">1 · This week's card</div>
+  <div class="phone">
+    <div class="top"><span>30 Nov – 6 Dec</span><span>1 day left</span></div>
+    <div class="hdr"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+    <div class="bingo">
+      <div class="c m">🚲<small>Walk or bike</small></div><div class="c m">🥤<small>Reusable cup</small></div><div class="c">🔌<small>Unplug chargers</small></div><div class="c">🛍️<small>Own bag</small></div><div class="c">🚿<small>5-min shower</small></div>
+      <div class="c m">🥗<small>Meat-free lunch</small></div><div class="c m">💡<small>Lights off</small></div><div class="c">🧥<small>Buy 2nd-hand</small></div><div class="c">🌱<small>Water a plant</small></div><div class="c m">♻️<small>Sort recycling</small></div>
+      <div class="c m">🧴<small>Refill bottle</small></div><div class="c m">📦<small>No delivery</small></div><div class="c free">🌍<small>FREE</small></div><div class="c m">🍱<small>Eat leftovers</small></div><div class="c">🧺<small>Full-load laundry</small></div>
+      <div class="c">🪡<small>Fix something</small></div><div class="c">📄<small>Print nothing</small></div><div class="c m">🚌<small>Public transport</small></div><div class="c">🧊<small>Fridge check</small></div><div class="c">🥕<small>Local food</small></div>
+      <div class="c m">🌳<small>Time outside</small></div><div class="c">🗑️<small>Pick up litter</small></div><div class="c">💬<small>Climate chat</small></div><div class="c">🫖<small>Boil only needed</small></div><div class="c">🍂<small>Compost scraps</small></div>
+    </div>
+    <div class="card small center">🔥 <b style="color:var(--ink)">1 away</b> from BINGO in row 3!</div>
+    <div class="stat"><div><b>10</b>done</div><div><b>0</b>lines</div><div><b>6</b>week streak</div></div>
+    <div class="nav"><div class="on"><b>🎯</b>Card</div><div><b>📅</b>History</div><div><b>⚙️</b>Actions</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-action"><div class="label">2 · Tap an action</div>
+  <div class="phone">
+    <div class="top"><span>30 Nov – 6 Dec</span><span>1 day left</span></div>
+    <div class="bingo" style="opacity:.55">
+      <div class="c m">🧴<small>Refill bottle</small></div><div class="c m">📦<small>No delivery</small></div><div class="c free">🌍<small>FREE</small></div><div class="c m">🍱<small>Eat leftovers</small></div><div class="c sel">🧺<small>Full-load laundry</small></div>
+    </div>
+    <div class="dim"></div>
+    <div class="sheet">
+      <div class="big">🧺</div>
+      <div class="title center">Full-load laundry</div>
+      <div class="small center">Wait until the machine is full, and wash cold (30°C) if you can.</div>
+      <div class="card small" style="background:#F4FAF6">💡 <b style="color:var(--ink)">Why:</b> fewer washes = less water and electricity. Washing cold uses less energy than hot.</div>
+      <div class="btn">✓ I did it</div>
+      <div class="btn ghost">Swap this action</div>
+      <div class="small center">Swaps left this week: 2</div>
+    </div>
+  </div></div>
+
+  <div class="wrap" data-name="3-bingo"><div class="label">3 · BINGO!</div>
+  <div class="phone">
+    <div class="burst" style="margin-top:10px">BINGO!</div>
+    <div class="title center">Row 3 complete 🎉</div>
+    <div class="bingo">
+      <div class="c win">🧴<small>Refill bottle</small></div><div class="c win">📦<small>No delivery</small></div><div class="c free">🌍<small>FREE</small></div><div class="c win">🍱<small>Eat leftovers</small></div><div class="c win">🧺<small>Full-load laundry</small></div>
+    </div>
+    <div class="card center"><div class="small">This week you did</div><div class="title">11 actions</div><div class="small">your best week yet 🌱</div></div>
+    <div class="card small center">Next goal: <b style="color:var(--ink)">2 lines</b> → 🌿 badge · <b style="color:var(--ink)">full card</b> → 🌍 Planet Hero</div>
+    <div style="flex:1"></div>
+    <div class="btn">📤 Share my card</div>
+    <div class="btn ghost">Back to card</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-history"><div class="label">4 · History</div>
+  <div class="phone">
+    <div class="title">Your weeks</div>
+    <div class="stat"><div><b>58</b>actions</div><div><b>5</b>bingos</div><div><b>6</b>week streak</div></div>
+    <div class="card">
+      <div class="week"><div class="mini"><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i class="y"></i><i class="y"></i><i></i><i></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i></div><div class="g">30 Nov – 6 Dec<small>11 actions · 1 bingo</small></div>🎉</div>
+      <div class="week"><div class="mini"><i class="y"></i><i></i><i class="y"></i><i></i><i></i><i></i><i class="y"></i><i></i><i class="y"></i><i></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i><i class="y"></i><i></i><i class="y"></i></div><div class="g">23 – 29 Nov<small>10 actions · 1 bingo</small></div>🎉</div>
+      <div class="week"><div class="mini"><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i><i class="y"></i><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i class="y"></i><i></i><i></i><i></i><i></i></div><div class="g">16 – 22 Nov<small>7 actions</small></div>·</div>
+      <div class="week"><div class="mini"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i class="y"></i><i></i><i class="y"></i><i class="y"></i><i></i><i class="y"></i><i></i><i></i><i class="y"></i><i></i><i class="y"></i><i></i><i></i><i></i><i class="y"></i></div><div class="g">9 – 15 Nov<small>13 actions · 1 bingo</small></div>🎉</div>
+    </div>
+    <div class="card"><div class="small" style="margin-bottom:4px">Badges</div><span class="chip">🌱 First bingo</span><span class="chip">🔥 5-week streak</span><span class="chip" style="background:#EEF2EF;color:#9AA9A1">🌍 Planet Hero 🔒</span></div>
+    <div class="nav"><div><b>🎯</b>Card</div><div class="on"><b>📅</b>History</div><div><b>⚙️</b>Actions</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-actions"><div class="label">5 · My actions</div>
+  <div class="phone">
+    <div class="title">Which actions fit your life?</div>
+    <div class="small">Turn off what you can't do. Cards only use actions that are on (60 total).</div>
+    <div class="card">
+      <div class="tog"><span>🚲 Walk or bike</span><span class="sw"></span></div>
+      <div class="tog"><span>🚌 Public transport</span><span class="sw"></span></div>
+      <div class="tog"><span>🍂 Compost scraps</span><span class="sw off"></span></div>
+      <div class="tog"><span>🌱 Water a plant</span><span class="sw"></span></div>
+      <div class="tog"><span>🚗 Car-share a ride</span><span class="sw off"></span></div>
+      <div class="tog" style="border:none"><span>🥗 Meat-free lunch</span><span class="sw"></span></div>
+    </div>
+    <div class="btn ghost">+ Add my own action</div>
+    <div class="nav"><div><b>🎯</b>Card</div><div><b>📅</b>History</div><div class="on"><b>⚙️</b>Actions</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-share"><div class="label">6 · Share image</div>
+  <div class="phone" style="background:linear-gradient(180deg,#159A6B,#0E6E4C);color:#fff">
+    <div class="small center" style="color:#CFEFE0">Image saved to your phone</div>
+    <div class="card" style="color:var(--ink);padding:14px">
+      <div class="center" style="font-weight:900;font-size:18px;color:var(--accent)">🌍 MY ECO BINGO</div>
+      <div class="small center" style="margin-bottom:8px">week of 30 Nov</div>
+      <div class="bingo">
+        <div class="c m">🚲<small></small></div><div class="c m">🥤<small></small></div><div class="c">🔌<small></small></div><div class="c">🛍️<small></small></div><div class="c">🚿<small></small></div>
+        <div class="c m">🥗<small></small></div><div class="c m">💡<small></small></div><div class="c">🧥<small></small></div><div class="c">🌱<small></small></div><div class="c m">♻️<small></small></div>
+        <div class="c win">🧴<small></small></div><div class="c win">📦<small></small></div><div class="c free">🌍<small></small></div><div class="c win">🍱<small></small></div><div class="c win">🧺<small></small></div>
+        <div class="c">🪡<small></small></div><div class="c">📄<small></small></div><div class="c m">🚌<small></small></div><div class="c">🧊<small></small></div><div class="c">🥕<small></small></div>
+        <div class="c m">🌳<small></small></div><div class="c">🗑️<small></small></div><div class="c">💬<small></small></div><div class="c">🫖<small></small></div><div class="c">🍂<small></small></div>
+      </div>
+      <div class="center" style="margin-top:8px;font-weight:800">11 actions · 1 BINGO 🎉</div>
+    </div>
+    <div class="center" style="font-size:13px;color:#CFEFE0">Small actions, every week.</div>
+    <div style="flex:1"></div>
+    <div class="btn" style="background:#fff;color:var(--accent)">Share to stories</div>
+  </div></div>
+
+</div>
+</body>
+</html>
