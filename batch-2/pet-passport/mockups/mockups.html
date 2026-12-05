@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pet Passport — screen mockups</title>
+<style>
+  :root{--bg:#FFF9F3;--ink:#33241A;--muted:#8A7463;--accent:#E07A3F;--ok:#2F9E6B;--soon:#E8A317;--late:#D64545;--card:#fff;--line:#F1E3D6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F3E2D2;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2B1D14;box-shadow:0 16px 40px rgba(43,29,20,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .btn.ok{background:var(--ok)}
+  .card{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(51,36,26,.06)}
+  .pet{display:flex;gap:12px;align-items:center}
+  .ava{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px;flex-shrink:0}
+  .pet .g{flex:1;min-width:0}.pet .g b{display:block;font-size:17px}.pet .g span{font-size:12px;color:var(--muted)}
+  .due{margin-top:5px;font-size:12px;font-weight:700}
+  .pill{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap}
+  .p-ok{background:#E3F5EC;color:#1F7A50}.p-soon{background:#FDF1D6;color:#9A6A00}.p-late{background:#FBE3E3;color:#B03030}
+  .passport{border-radius:18px;background:linear-gradient(135deg,#7A4A2B,#4E2E1A);color:#F7E6D4;padding:14px}
+  .passport .h{font-size:11px;letter-spacing:.15em;opacity:.8}
+  .passport .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin-top:8px;font-size:12px}
+  .passport .grid span{display:block;opacity:.7;font-size:10px;text-transform:uppercase;letter-spacing:.05em}
+  .li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.li:last-child{border:none}
+  .li .e{font-size:22px}.li .g{flex:1}.li .g small{display:block;color:var(--muted);font-size:12px}
+  .input{border:2px solid var(--line);border-radius:12px;padding:10px;background:#fff;font-size:15px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 10px;border-radius:999px;border:2px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}.chip.on{border-color:var(--accent);color:var(--accent);background:#FDEEE4}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .fab{position:absolute;right:18px;bottom:84px;width:56px;height:56px;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(224,122,63,.4)}
+  .cal{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 8px rgba(51,36,26,.06)}
+  .cal .ev{display:flex;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);font-size:13px}
+  .cal .ev .d{width:42px;text-align:center;font-weight:800;color:var(--accent);line-height:1.1}.cal .ev .d small{display:block;font-size:10px;color:var(--muted);font-weight:700}
+  .chart{height:130px;position:relative;border-left:2px solid var(--line);border-bottom:2px solid var(--line);margin:6px 4px 0 22px}
+  .chart svg{position:absolute;inset:0}
+  .yl{position:absolute;left:-24px;font-size:10px;color:var(--muted)}
+</style>
+</head>
+<body>
+<h1>🐾 Pet Passport — screen mockups (v1)</h1>
+<p class="sub">Pet profiles + care schedule · one tap adds reminders to your phone calendar · no server needed</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-pets"><div class="label">1 · My pets</div>
+  <div class="phone">
+    <div class="top"><span>Sat, 5 Dec</span><span>2 pets</span></div>
+    <div class="title">My pets</div>
+    <div class="card pet"><div class="ava" style="background:#FDE7D4">🐱</div><div class="g"><b>Mochi</b><span>Cat · 3 years · 4.2 kg</span><div class="due" style="color:#B03030">⚠️ Flea treatment · 2 days late</div></div></div>
+    <div class="card pet"><div class="ava" style="background:#E3F0FB">🐶</div><div class="g"><b>Bars</b><span>Dog · 5 years · 18.6 kg</span><div class="due" style="color:#9A6A00">Deworming · in 6 days</div></div></div>
+    <div class="card small">📅 <b style="color:var(--ink)">Next 30 days:</b> 2 care tasks · 1 vet check-up</div>
+    <div class="fab">+</div>
+    <div class="nav"><div class="on"><b>🐾</b>Pets</div><div><b>📅</b>Upcoming</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-passport"><div class="label">2 · Pet passport</div>
+  <div class="phone" style="gap:8px">
+    <div class="top"><span>‹ Pets</span><span>Edit</span></div>
+    <div class="passport">
+      <div class="h">PET PASSPORT</div>
+      <div class="pet" style="margin-top:6px"><div class="ava" style="background:#F7E6D4">🐱</div><div class="g"><b style="color:#fff">Mochi</b><span style="color:#E8CDB4">Domestic shorthair · female</span></div></div>
+      <div class="grid"><div><span>Born</span>12 Mar 2023</div><div><span>Weight</span>4.2 kg</div><div><span>Microchip</span>•••• 4417</div><div><span>Vet</span>Dr. Asanova</div></div>
+    </div>
+    <div class="small" style="font-weight:700;color:var(--ink)">Care schedule</div>
+    <div class="card">
+      <div class="li"><span class="e">🪲</span><span class="g">Flea treatment<small>monthly · due 3 Dec</small></span><span class="pill p-late">2 days late</span></div>
+      <div class="li"><span class="e">💉</span><span class="g">Vaccination<small>yearly · due 20 Mar</small></span><span class="pill p-ok">in 105 days</span></div>
+      <div class="li"><span class="e">🪱</span><span class="g">Deworming<small>3-monthly · due 14 Jan</small></span><span class="pill p-ok">in 40 days</span></div>
+      <div class="li"><span class="e">🩺</span><span class="g">Vet check-up<small>yearly · due 2 Jan</small></span><span class="pill p-soon">in 28 days</span></div>
+    </div>
+    <div class="btn">📅 Add all to my calendar</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-add-care"><div class="label">3 · Add a care item</div>
+  <div class="phone">
+    <div class="top"><span>‹ Mochi</span><span>New care item</span></div>
+    <div class="title">What needs doing?</div>
+    <div class="chips"><span class="chip">💉 Vaccine</span><span class="chip on">🪱 Deworming</span><span class="chip">🪲 Flea/tick</span><span class="chip">🩺 Check-up</span><span class="chip">✂️ Grooming</span><span class="chip">💊 Medicine</span></div>
+    <div class="small">Repeats every</div>
+    <div class="chips"><span class="chip">1 month</span><span class="chip on">3 months</span><span class="chip">6 months</span><span class="chip">1 year</span></div>
+    <div class="small">Last done</div><div class="input">14 Oct 2026</div>
+    <div class="card small">➡️ Next due: <b style="color:var(--ink)">Thu 14 Jan 2027</b></div>
+    <div class="small" style="font-size:12px">Use the schedule your vet gave you.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Save</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-calendar"><div class="label">4 · Calendar export</div>
+  <div class="phone">
+    <div class="title">📅 Add to your calendar</div>
+    <div class="small">We'll download a calendar file. Your phone's calendar app will remind you, even when this website is closed.</div>
+    <div class="cal">
+      <div class="ev"><div class="d">14<small>DEC</small></div><div>🔔 Mochi: deworming in 1 month</div></div>
+      <div class="ev"><div class="d">13<small>JAN</small></div><div>🔔 Mochi: deworming tomorrow</div></div>
+      <div class="ev" style="border:none"><div class="d">14<small>JAN</small></div><div><b>🪱 Mochi: deworming today</b></div></div>
+    </div>
+    <div class="card small">Each care item gets <b style="color:var(--ink)">3 reminders</b>: 1 month before, 1 day before, and on the day.</div>
+    <div style="flex:1"></div>
+    <div class="btn">⬇️ Download mochi-care.ics</div>
+    <div class="small center">Then tap the file → "Add all"</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-done"><div class="label">5 · Mark as done</div>
+  <div class="phone">
+    <div class="top"><span>‹ Mochi</span><span>Flea treatment</span></div>
+    <div class="center" style="font-size:64px;margin-top:6px">🪲</div>
+    <div class="title center">Flea treatment</div>
+    <div class="center"><span class="pill p-late">due 3 Dec · 2 days late</span></div>
+    <div class="small">Done on</div><div class="input">Today · 5 Dec 2026</div>
+    <div class="small">Note (optional)</div><div class="input" style="min-height:48px">Spot-on drops, back of neck</div>
+    <div class="card small">➡️ Next due: <b style="color:var(--ink)">Tue 5 Jan 2027</b>. Your calendar file updates if you download again.</div>
+    <div style="flex:1"></div>
+    <div class="btn ok">✓ Mark as done</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-weight"><div class="label">6 · Weight & history</div>
+  <div class="phone">
+    <div class="top"><span>‹ Mochi</span><span>+ Add weight</span></div>
+    <div class="title">Weight</div>
+    <div class="card">
+      <div class="chart">
+        <span class="yl" style="top:-6px">4.5</span><span class="yl" style="top:56px">4.0</span><span class="yl" style="bottom:-6px">3.5</span>
+        <svg viewBox="0 0 220 130" preserveAspectRatio="none"><polyline fill="none" stroke="#E07A3F" stroke-width="3" points="0,105 44,92 88,70 132,52 176,44 220,39"/><g fill="#E07A3F"><circle cx="0" cy="105" r="4"/><circle cx="44" cy="92" r="4"/><circle cx="88" cy="70" r="4"/><circle cx="132" cy="52" r="4"/><circle cx="176" cy="44" r="4"/><circle cx="220" cy="39" r="4"/></g></svg>
+      </div>
+      <div class="small" style="display:flex;justify-content:space-between;margin:4px 0 0 22px"><span>Jul</span><span>Sep</span><span>Dec</span></div>
+    </div>
+    <div class="small" style="font-weight:700;color:var(--ink)">History</div>
+    <div class="card">
+      <div class="li"><span class="e">🪲</span><span class="g">Flea treatment<small>5 Dec 2026 · spot-on drops</small></span></div>
+      <div class="li"><span class="e">🪱</span><span class="g">Deworming<small>14 Oct 2026</small></span></div>
+      <div class="li"><span class="e">💉</span><span class="g">Vaccination<small>20 Mar 2026 · Dr. Asanova</small></span></div>
+    </div>
+    <div class="btn ghost">🖨️ Print passport for the vet</div>
+  </div></div>
+
+</div>
+</body>
+</html>
