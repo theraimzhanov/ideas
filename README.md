@@ -11,7 +11,11 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Stage 3 — Screens + full app workflow** → [screens](03-design/screens.md) · [workflow diagrams](03-design/workflow.md)
 - [ ] **You:** confirm Focus Pet, or pick another idea (I'll redo stages 2–3 for it)
 
-## The 5 ideas
+## Batch 2 — 10 more ideas from 10 fields (in progress)
+
+→ [batch-2/ideas.md](batch-2/ideas.md) · [progress](batch-2/PROGRESS.md)
+
+## Batch 1 — the 5 ideas
 
 | # | Idea | Problem | Difficulty |
 |---|---|---|---|
