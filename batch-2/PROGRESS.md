@@ -4,7 +4,7 @@ One part per hourly tick. Each idea gets its own folder: `plan.md`, `screens.md`
 
 - [x] **Part 1** — Research 10 fields + 10 ideas → [research.md](research.md) · [ideas.md](ideas.md)
 - [x] **Part 2** — Full plan + design: 🌦️ Mood Weather, 🧊 Cool-Off Cart → [mood-weather](mood-weather/plan.md) · [cool-off-cart](cool-off-cart/plan.md)
-- [ ] **Part 3** — Full plan + design: 🥛 Use-It-Up, 🎮 Rejection XP → `use-it-up/`, `rejection-xp/`
+- [x] **Part 3** — Full plan + design: 🥛 Use-It-Up, 🎮 Rejection XP → [use-it-up](use-it-up/plan.md) · [rejection-xp](rejection-xp/plan.md)
 - [ ] **Part 4** — Full plan + design: 🌍 Eco Bingo, 🐾 Pet Passport → `eco-bingo/`, `pet-passport/`
 - [ ] **Part 5** — Full plan + design: 🗺️ Walk the World, 🎸 Tempo Ladder → `walk-the-world/`, `tempo-ladder/`
 - [ ] **Part 6** — Full plan + design: 🦜 Parrot Practice, 🎲 Dice Walk → `parrot-practice/`, `dice-walk/`

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rejection XP — screen mockups</title>
+<style>
+  :root{--bg:#F6F5FF;--ink:#221D3A;--muted:#6F6A8A;--accent:#7C3AED;--xp:#F59E0B;--ok:#16A34A;--no:#E11D48;--ghost:#94A3B8;--card:#fff;--line:#E6E3F5}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E3DFF7;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1B1530;box-shadow:0 16px 40px rgba(27,21,48,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(34,29,58,.06)}
+  .xpbox{background:linear-gradient(135deg,#2E1B5F,#5B2BB5);color:#fff;border-radius:18px;padding:12px 14px}
+  .xpbox .lv{display:flex;justify-content:space-between;font-size:13px;opacity:.9}
+  .xpbox b{font-size:17px}
+  .xpbar{height:10px;border-radius:6px;background:rgba(255,255,255,.2);overflow:hidden;margin-top:8px}.xpbar i{display:block;height:100%;background:linear-gradient(90deg,#FCD34D,var(--xp))}
+  .tabs{display:grid;grid-template-columns:1.2fr 1.2fr .8fr .8fr;gap:5px}
+  .tab{text-align:center;padding:6px 2px;border-radius:999px;font-size:11px;font-weight:700;border:2px solid var(--line);color:var(--muted);white-space:nowrap}.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .job{display:flex;align-items:center;gap:10px}.logo{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;flex-shrink:0}
+  .job .g{flex:1;min-width:0}.job .g b{display:block;font-size:14px}.job .g span{font-size:12px;color:var(--muted);white-space:nowrap}
+  .pill{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap}
+  .input{border:2px solid var(--line);border-radius:12px;padding:10px;background:#fff;font-size:15px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 10px;border-radius:999px;border:2px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}.chip.on{border-color:var(--accent);color:var(--accent);background:#EFE8FF}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .fab{position:absolute;right:18px;bottom:84px;width:56px;height:56px;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(124,58,237,.4)}
+  .burst{font-size:54px;font-weight:900;color:var(--xp);text-align:center;text-shadow:0 3px 0 #B45309}
+  .ring{width:120px;height:120px;border-radius:50%;margin:0 auto;background:conic-gradient(var(--no) 0 14%,#EDE9F8 14% 100%);display:flex;align-items:center;justify-content:center}
+  .ring div{width:96px;height:96px;border-radius:50%;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--muted)}
+  .ring b{font-size:26px;color:var(--ink)}
+  .funnel div{border-radius:10px;padding:7px 10px;margin:5px auto;color:#fff;font-weight:700;font-size:13px;display:flex;justify-content:space-between}
+  .tl{border-left:3px solid var(--line);margin-left:8px;padding-left:14px}
+  .tl p{position:relative;font-size:13px;margin:8px 0}.tl p:before{content:"";position:absolute;left:-21px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--accent)}
+  .tl small{color:var(--muted)}
+</style>
+</head>
+<body>
+<h1>🎮 Rejection XP — screen mockups (v1)</h1>
+<p class="sub">Job hunt tracker where every "no" earns XP · auto-ghost after 21 days · goal: 100 no's</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-board"><div class="label">1 · Job board</div>
+  <div class="phone">
+    <div class="xpbox"><div class="lv"><span>Level 3 · Brave applicant</span><span>595 XP</span></div><div class="xpbar"><i style="width:97%"></i></div><div class="lv" style="margin-top:4px;font-size:11px"><span>No's: 13 / 100</span><span>Level 4 at 600</span></div></div>
+    <div class="tabs"><span class="tab on">Applied 12</span><span class="tab">Interview 2</span><span class="tab">No 9</span><span class="tab">👻 4</span></div>
+    <div class="card job"><div class="logo" style="background:#0EA5E9">N</div><div class="g"><b>Nimbus Labs</b><span>Junior frontend · 3d ago</span></div></div>
+    <div class="card job"><div class="logo" style="background:#F97316">B</div><div class="g"><b>Bright Retail</b><span>IT intern · 9d ago</span></div></div>
+    <div class="card job"><div class="logo" style="background:#10B981">G</div><div class="g"><b>GreenPay</b><span>QA trainee · 19d ago · <b style="display:inline;font-size:12px;color:#B45309">👻 in 2d</b></span></div></div>
+    <div class="small center">+ 9 more</div>
+    <div class="fab">+</div>
+    <div class="nav"><div class="on"><b>📋</b>Board</div><div><b>🏆</b>Progress</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-add"><div class="label">2 · Log an application</div>
+  <div class="phone">
+    <div class="top"><span>‹ Cancel</span><span class="pill" style="background:#FEF3C7;color:#B45309">+10 XP</span></div>
+    <div class="title">Where did you apply?</div>
+    <div class="small">Company</div><div class="input">Nimbus Labs</div>
+    <div class="small">Role</div><div class="input">Junior frontend developer</div>
+    <div class="small">Link (optional)</div><div class="input" style="color:var(--muted)">https://jobs…</div>
+    <div class="small">Found it on</div>
+    <div class="chips"><span class="chip on">Job site</span><span class="chip">LinkedIn</span><span class="chip">Friend</span><span class="chip">Company site</span></div>
+    <div style="flex:1"></div>
+    <div class="btn">Save application</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-rejection"><div class="label">3 · Logged a "no"</div>
+  <div class="phone">
+    <div class="top"><span>Bright Retail</span><span>rejected</span></div>
+    <div class="burst" style="margin-top:14px">+15 XP</div>
+    <div class="title center">That took courage. 💪</div>
+    <div class="ring"><div><b>14</b>of 100 no's</div></div>
+    <div class="card center" style="background:#FEF3C7;color:#92400E;font-weight:700">⭐ LEVEL UP! Level 4 · Persistent</div>
+    <div class="small">What did you learn? (optional)</div>
+    <div class="input" style="min-height:54px;font-size:14px">They wanted React. Start the React course this week.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Next application →</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-ghost-check"><div class="label">4 · Ghost check</div>
+  <div class="phone">
+    <div class="title">👻 No reply for 21+ days</div>
+    <div class="small">Most companies never answer. It's not about you.</div>
+    <div class="card job"><div class="logo" style="background:#64748B">T</div><div class="g"><b>TeleTrade</b><span>Support agent · 24 days</span></div></div>
+    <div class="card" style="display:flex;flex-direction:column;gap:8px">
+      <div class="btn" style="padding:11px;font-size:14px">Mark ghosted · +5 XP</div>
+      <div class="btn ghost" style="padding:11px;font-size:14px">✉️ Copy a follow-up email · +5 XP</div>
+      <div class="btn ghost" style="padding:11px;font-size:14px">Still waiting</div>
+    </div>
+    <div class="card small" style="font-size:12px;line-height:1.5">“Hi! I applied for the Support agent role on 11 Nov and I'm still very interested. Is there any update on the process? Thank you, …”</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-progress"><div class="label">5 · Progress</div>
+  <div class="phone">
+    <div class="xpbox"><div class="lv"><span>Level 4 · Persistent</span><span>610 XP</span></div><div class="xpbar"><i style="width:7%"></i></div><div class="lv" style="margin-top:4px;font-size:11px"><span>No's: 14 / 100</span><span>Level 5 at 750</span></div></div>
+    <div class="card">
+      <div class="small">This week: 4 of 5 applications</div>
+      <div class="xpbar" style="background:#EDE9F8"><i style="width:80%;background:var(--accent)"></i></div>
+    </div>
+    <div class="card funnel">
+      <div style="background:#7C3AED;width:100%"><span>Applied</span><span>27</span></div>
+      <div style="background:#9F67F5;width:70%"><span>Got a reply</span><span>12</span></div>
+      <div style="background:#C4A1FA;width:45%"><span>Interview</span><span>3</span></div>
+      <div style="background:#16A34A;width:40%"><span>Offer</span><span>0</span></div>
+    </div>
+    <div class="card small">🧠 Lessons noted: <b style="color:var(--ink)">React ×3</b> · portfolio ×2 · English ×1</div>
+    <div class="nav"><div><b>📋</b>Board</div><div class="on"><b>🏆</b>Progress</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-detail"><div class="label">6 · Application detail</div>
+  <div class="phone">
+    <div class="top"><span>‹ Board</span><span class="pill" style="background:#DCFCE7;color:#166534">interview</span></div>
+    <div class="job"><div class="logo" style="background:#EC4899;width:48px;height:48px">P</div><div class="g"><b style="font-size:17px">PixelPark</b><span>Junior web developer</span></div></div>
+    <div class="card tl">
+      <p>Applied <small>· 18 Nov · +10</small></p>
+      <p>Follow-up sent <small>· 28 Nov · +5</small></p>
+      <p>Interview invite 🎉 <small>· 2 Dec · +50</small></p>
+      <p style="color:var(--accent);font-weight:700">Interview <small>· Tue 8 Dec, 14:00</small></p>
+    </div>
+    <div class="card small"><b style="color:var(--ink)">Notes</b><br>Small team, uses Vue. Prepare: portfolio walk-through, 2 questions about the team.</div>
+    <div style="flex:1"></div>
+    <div class="btn" style="background:#16A34A">🎉 Got an offer</div>
+    <div class="btn ghost">They said no</div>
+  </div></div>
+
+</div>
+</body>
+</html>
