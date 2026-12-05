@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Walk the World — screen mockups</title>
+<style>
+  :root{--bg:#FBF7EF;--ink:#2A2418;--muted:#857A66;--accent:#D9822B;--road:#E9DCC4;--done:#D9822B;--ok:#3E9B5C;--card:#fff;--line:#EEE4D2}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#EFE3CC;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2A2216;box-shadow:0 16px 40px rgba(42,34,22,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(42,36,24,.06)}
+  .map{background:linear-gradient(180deg,#F6E7C8,#EED7AE);border-radius:18px;padding:6px;position:relative}
+  .map svg{width:100%;height:150px;display:block}
+  .next{display:flex;justify-content:space-between;align-items:center}
+  .next b{font-size:22px}
+  .ringrow{display:flex;gap:12px;align-items:center}
+  .ring{width:74px;height:74px;border-radius:50%;background:conic-gradient(var(--ok) 0 80%,#E8E1D3 80% 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .ring div{width:58px;height:58px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;color:var(--muted)}.ring b{font-size:16px;color:var(--ink)}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:8px 12px;border-radius:999px;border:2px solid var(--line);font-size:13px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#FCEBD9}
+  .mins{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mins div{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 0;text-align:center;font-weight:800;font-size:18px}.mins div small{display:block;font-size:11px;color:var(--muted);font-weight:600}.mins div.on{border-color:var(--accent);background:#FCEBD9;color:var(--accent)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .fab{position:absolute;right:18px;bottom:84px;height:52px;padding:0 18px;border-radius:999px;background:var(--accent);color:#fff;font-size:15px;font-weight:800;display:flex;align-items:center;box-shadow:0 6px 16px rgba(217,130,43,.4)}
+  .postcard{background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(42,36,24,.18);transform:rotate(-2deg);overflow:hidden}
+  .postcard .pic{height:130px;background:linear-gradient(180deg,#F7C873,#E59A4B 60%,#B9693A);display:flex;align-items:flex-end;justify-content:center;font-size:64px}
+  .postcard .tx{padding:10px 12px;font-size:13px}
+  .stamp{position:absolute;right:12px;top:10px;border:2px dashed #fff;border-radius:6px;padding:3px 6px;color:#fff;font-size:11px;font-weight:800}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .pc{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(42,36,24,.08);font-size:12px}
+  .pc .p{height:62px;display:flex;align-items:center;justify-content:center;font-size:32px}
+  .pc .t{padding:6px 8px;font-weight:700}.pc .t small{display:block;color:var(--muted);font-weight:500}
+  .pc.lock .p{background:#EEE8DC !important;filter:grayscale(1);opacity:.5}
+  .route{display:flex;gap:10px;align-items:center}
+  .route .e{font-size:30px}.route .g{flex:1}.route .g b{display:block}.route .g small{color:var(--muted);font-size:12px}
+  .bars{display:flex;align-items:flex-end;gap:8px;height:110px}
+  .bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--muted);gap:4px}
+  .bars i{width:100%;background:var(--ok);border-radius:6px 6px 3px 3px;display:block}
+</style>
+</head>
+<body>
+<h1>🗺️ Walk the World — screen mockups (v1)</h1>
+<p class="sub">1 minute of movement = 1 km on the map · walk the Silk Road from Xi'an to Bukhara (≈4,160 km)</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-journey"><div class="label">1 · My journey</div>
+  <div class="phone">
+    <div class="top"><span>The Silk Road</span><span>32% done</span></div>
+    <div class="map">
+      <svg viewBox="0 0 260 130">
+        <polyline fill="none" stroke="#D8C39C" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 8" points="245,110 217,95 166,60 136,45 71,75 55,70 27,90 15,85"/>
+        <polyline fill="none" stroke="#D9822B" stroke-width="5" stroke-linecap="round" points="245,110 217,95 171,63"/>
+        <g font-size="8" fill="#5E4F35" font-family="sans-serif" font-weight="700">
+          <circle cx="245" cy="110" r="5" fill="#D9822B"/><text x="226" y="124">Xi'an</text>
+          <circle cx="217" cy="95" r="5" fill="#D9822B"/><text x="200" y="108">Lanzhou</text>
+          <circle cx="166" cy="60" r="5" fill="#fff" stroke="#D9822B" stroke-width="2"/><text x="148" y="52">Dunhuang</text>
+          <circle cx="136" cy="45" r="4" fill="#fff" stroke="#BCA67E" stroke-width="2"/><text x="122" y="37">Turpan</text>
+          <circle cx="71" cy="75" r="4" fill="#fff" stroke="#BCA67E" stroke-width="2"/><text x="58" y="92">Kashgar</text>
+          <circle cx="55" cy="70" r="4" fill="#fff" stroke="#BCA67E" stroke-width="2"/><text x="44" y="62">Osh</text>
+          <circle cx="27" cy="90" r="4" fill="#fff" stroke="#BCA67E" stroke-width="2"/><text x="6" y="106">Samarkand</text>
+          <circle cx="15" cy="85" r="4" fill="#fff" stroke="#BCA67E" stroke-width="2"/><text x="2" y="77">Bukhara</text>
+        </g>
+        <text x="163" y="72" font-size="18">🚶</text>
+      </svg>
+    </div>
+    <div class="card next"><div><div class="small">Next stop</div><b>Dunhuang</b></div><div style="text-align:right"><div class="small">left</div><b style="color:var(--accent)">86 km</b></div></div>
+    <div class="card ringrow"><div class="ring"><div><b>120</b>/150 min</div></div><div class="small"><b style="color:var(--ink)">This week</b><br>30 more minutes to reach your weekly goal 💪<br>Total: 1,337 km</div></div>
+    <div class="fab">+ Log movement</div>
+    <div class="nav"><div class="on"><b>🗺️</b>Journey</div><div><b>💌</b>Postcards</div><div><b>📊</b>Week</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-log"><div class="label">2 · Log movement</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>Today, Sat 5 Dec</span></div>
+    <div class="title">What did you do?</div>
+    <div class="chips"><span class="chip on">🚶 Walk</span><span class="chip">🏃 Run</span><span class="chip">🚴 Bike</span><span class="chip">💃 Dance</span><span class="chip">🏋️ Workout</span><span class="chip">⚽ Sport</span><span class="chip">🧘 Yoga</span></div>
+    <div class="small">How many minutes?</div>
+    <div class="mins"><div>10<small>min</small></div><div>20<small>min</small></div><div>30<small>min</small></div><div class="on">45<small>min</small></div></div>
+    <div class="small center">or type: <b style="color:var(--ink)">45</b> min</div>
+    <div class="card center" style="background:#FCEBD9"><div class="small">On the map</div><div class="title" style="color:var(--accent)">+45 km 🚶</div><div class="small">41 km left to Dunhuang</div></div>
+    <div style="flex:1"></div>
+    <div class="btn">Add to journey</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-arrived"><div class="label">3 · Arrived! New postcard</div>
+  <div class="phone">
+    <div class="title center" style="margin-top:6px">You reached Dunhuang! 🎉</div>
+    <div class="small center">Stop 3 of 8 · 1,423 km walked</div>
+    <div class="postcard" style="position:relative">
+      <div class="pic">🏜️🐫</div><div class="stamp">DUNHUANG</div>
+      <div class="tx"><b>Greetings from Dunhuang</b><br><span class="small">An oasis town on the edge of the desert. Nearby are the <b style="color:var(--ink)">Mogao Caves</b>: Buddhist cave temples full of old wall paintings, now a UNESCO World Heritage Site.</span></div>
+    </div>
+    <div class="card small center">Next: <b style="color:var(--ink)">Turpan</b> · 552 km (about 4 weeks at your pace)</div>
+    <div style="flex:1"></div>
+    <div class="btn">Keep walking →</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-postcards"><div class="label">4 · Postcards</div>
+  <div class="phone">
+    <div class="title">Postcards · 2 / 8</div>
+    <div class="grid">
+      <div class="pc"><div class="p" style="background:#F6D9A8">🏯</div><div class="t">Xi'an<small>start · 4 Sep</small></div></div>
+      <div class="pc"><div class="p" style="background:#CFE3F0">🌉</div><div class="t">Lanzhou<small>502 km · 14 Oct</small></div></div>
+      <div class="pc lock"><div class="p">🏜️</div><div class="t">Dunhuang<small>🔒 86 km to go!</small></div></div>
+      <div class="pc lock"><div class="p">🍇</div><div class="t">Turpan<small>🔒 1,975 km</small></div></div>
+      <div class="pc lock"><div class="p">🕌</div><div class="t">Kashgar<small>🔒 3,144 km</small></div></div>
+      <div class="pc lock"><div class="p">⛰️</div><div class="t">Osh<small>🔒 3,440 km</small></div></div>
+    </div>
+    <div class="nav"><div><b>🗺️</b>Journey</div><div class="on"><b>💌</b>Postcards</div><div><b>📊</b>Week</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-routes"><div class="label">5 · Choose a route</div>
+  <div class="phone">
+    <div class="title">Pick your journey</div>
+    <div class="small">Distances are straight lines between stops. 1 min of movement = 1 km.</div>
+    <div class="card route"><span class="e">🍝</span><div class="g"><b>Paris → Rome</b><small>6 stops · ≈1,280 km · ~2 months</small></div></div>
+    <div class="card route" style="border:2px solid var(--accent)"><span class="e">🐫</span><div class="g"><b>The Silk Road</b><small>Xi'an → Bukhara · 8 stops · ≈4,160 km · ~6½ months</small></div><span style="color:var(--accent);font-weight:800">✓</span></div>
+    <div class="card route"><span class="e">🗾</span><div class="g"><b>Japan: Tokyo → Kyoto</b><small>coming in v2</small></div></div>
+    <div class="card route"><span class="e">✏️</span><div class="g"><b>My own route</b><small>v2: pick cities on a map</small></div></div>
+    <div style="flex:1"></div>
+    <div class="small center">At 150 min/week (WHO: adults should get at least 150–300 min of moderate activity a week)</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-week"><div class="label">6 · This week</div>
+  <div class="phone">
+    <div class="title">This week</div>
+    <div class="card">
+      <div class="small" style="margin-bottom:6px">Minutes per day · goal 150 / week</div>
+      <div class="bars">
+        <div><i style="height:30%"></i>Mo</div><div><i style="height:0%"></i>Tu</div><div><i style="height:45%"></i>We</div><div><i style="height:15%"></i>Th</div><div><i style="height:30%"></i>Fr</div><div><i style="height:0%;background:var(--accent)"></i>Sa</div><div><i style="height:0%"></i>Su</div>
+      </div>
+    </div>
+    <div class="card small"><b style="color:var(--ink)">120 min</b> so far · 30 to go</div>
+    <div class="card small">🚶 Walk 75 · 💃 Dance 30 · 🏋️ Workout 15</div>
+    <div class="card small">🔥 Goal reached <b style="color:var(--ink)">9 weeks</b> in a row</div>
+    <div class="nav"><div><b>🗺️</b>Journey</div><div><b>💌</b>Postcards</div><div class="on"><b>📊</b>Week</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
