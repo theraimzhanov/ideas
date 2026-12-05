@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dice Walk — screen mockups</title>
+<style>
+  :root{--bg:#F5F3FF;--ink:#1E1B3A;--muted:#6B678C;--accent:#5B4CF0;--accent2:#FF8A3D;--ok:#22A06B;--card:#fff;--line:#E3E0F7}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DEDAF7;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #17142E;box-shadow:0 16px 40px rgba(23,20,46,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .btn.ok{background:var(--ok)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(30,27,58,.06)}
+  .dice{display:flex;gap:14px;justify-content:center;margin:10px 0}
+  .die{width:74px;height:74px;border-radius:18px;background:#fff;box-shadow:0 6px 0 #C9C3F2,0 10px 20px rgba(91,76,240,.18);display:flex;align-items:center;justify-content:center;font-size:36px;transform:rotate(-8deg)}
+  .die:nth-child(2){transform:rotate(6deg)}.die:nth-child(3){transform:rotate(-3deg)}
+  .chips{display:flex;gap:6px;justify-content:center}.chip{padding:8px 12px;border-radius:999px;border:2px solid var(--line);font-size:13px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#ECE9FF}
+  .roll{width:150px;height:150px;border-radius:50%;margin:0 auto;background:radial-gradient(circle at 35% 30%,#7D70FF,var(--accent));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;box-shadow:0 12px 30px rgba(91,76,240,.4)}
+  .roll span{font-size:42px}
+  .mission{display:flex;gap:10px;align-items:flex-start}.mission .e{font-size:30px}.mission b{display:block;font-size:15px}
+  .arrow{width:150px;height:150px;border-radius:50%;margin:0 auto;border:3px solid var(--line);background:#fff;position:relative;display:flex;align-items:center;justify-content:center}
+  .arrow .n{position:absolute;top:6px;font-size:12px;font-weight:800;color:var(--muted)}
+  .arrow .a{font-size:64px;color:var(--accent2);transform:rotate(45deg)}
+  .timer{font-size:48px;font-weight:900;text-align:center;font-variant-numeric:tabular-nums}
+  .map{border-radius:16px;overflow:hidden;background:#EAF1E4}
+  .map svg{display:block;width:100%;height:170px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .log{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.log:last-child{border:none}
+  .log .ph{width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+  .log .g{flex:1;min-width:0;font-size:13px}.log .g b{display:block;font-size:14px}.log .g small{color:var(--muted)}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .tog{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.tog:last-child{border:none}
+  .sw{width:38px;height:22px;border-radius:999px;background:var(--accent);position:relative;flex-shrink:0}.sw:after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+  .sw.off{background:#CFCBE6}.sw.off:after{right:auto;left:3px}
+  .photo{height:120px;border-radius:14px;background:linear-gradient(135deg,#5FA8FF,#2F6FE0);display:flex;align-items:center;justify-content:center;font-size:52px}
+  .stars{text-align:center;font-size:26px;letter-spacing:4px}
+</style>
+</head>
+<body>
+<h1>🎲 Dice Walk — screen mockups (v1)</h1>
+<p class="sub">Roll the dice → get a direction, a time and a mission → a tiny adventure in your own city</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-roll"><div class="label">1 · Roll an adventure</div>
+  <div class="phone">
+    <div class="top"><span>Sat, 5 Dec · 11:20</span><span>☀️ daylight until 17:40</span></div>
+    <div class="title center" style="margin-top:6px">Bored? Let the dice decide.</div>
+    <div class="small center">How much time do you have?</div>
+    <div class="chips"><span class="chip">15 min</span><span class="chip on">30 min</span><span class="chip">1 hour</span></div>
+    <div style="flex:1"></div>
+    <div class="roll"><span>🎲</span>ROLL</div>
+    <div style="flex:1"></div>
+    <div class="card small center">🎒 12 adventures so far · 9.4 km explored</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div class="on"><b>🎲</b>Roll</div><div><b>📔</b>Logbook</div><div><b>🛡️</b>Safety</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-result"><div class="label">2 · Your adventure</div>
+  <div class="phone">
+    <div class="top"><span>‹ Roll again (2 left)</span><span>30 min</span></div>
+    <div class="dice"><div class="die">↗️</div><div class="die">⏱️</div><div class="die">🔵</div></div>
+    <div class="card mission"><span class="e">🧭</span><div><b>Walk north-east</b><span class="small">Pick streets that go roughly that way</span></div></div>
+    <div class="card mission"><span class="e">⏱️</span><div><b>For 12 minutes</b><span class="small">about 1 km, then come back another way</span></div></div>
+    <div class="card mission"><span class="e">📸</span><div><b>Mission: find something blue</b><span class="small">and take a photo of it</span></div></div>
+    <div style="flex:1"></div>
+    <div class="btn">Start walking 🚶</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-walking"><div class="label">3 · Walking</div>
+  <div class="phone">
+    <div class="top"><span>Mission: something blue 🔵</span><span>⏸</span></div>
+    <div class="arrow"><span class="n">N</span><span class="a">⬆</span></div>
+    <div class="small center">Keep heading <b style="color:var(--ink)">north-east</b></div>
+    <div class="timer">07:42</div>
+    <div class="small center">left · 360 m walked so far</div>
+    <div class="card small center">👀 Look up, look around. Blue doors, signs, cars, flowers…</div>
+    <div style="flex:1"></div>
+    <div class="btn ok">📸 Found it!</div>
+    <div class="btn ghost">End walk</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-done"><div class="label">4 · Mission complete</div>
+  <div class="phone">
+    <div class="title center">Mission complete! 🎉</div>
+    <div class="photo">🚪</div>
+    <div class="small center">"A blue door on a street I never walked down"</div>
+    <div class="map">
+      <svg viewBox="0 0 260 170">
+        <g stroke="#FFFFFF" stroke-width="9"><line x1="0" y1="40" x2="260" y2="40"/><line x1="0" y1="105" x2="260" y2="105"/><line x1="0" y1="150" x2="260" y2="150"/><line x1="60" y1="0" x2="60" y2="170"/><line x1="140" y1="0" x2="140" y2="170"/><line x1="215" y1="0" x2="215" y2="170"/></g>
+        <rect x="150" y="50" width="55" height="45" rx="6" fill="#CFE6C3"/>
+        <polyline fill="none" stroke="#5B4CF0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="60,150 60,105 140,105 140,40 215,40"/>
+        <polyline fill="none" stroke="#FF8A3D" stroke-width="4" stroke-dasharray="6 5" stroke-linecap="round" points="215,40 215,150 60,150"/>
+        <circle cx="60" cy="150" r="7" fill="#22A06B"/><text x="215" y="30" font-size="16" text-anchor="middle">🔵</text>
+      </svg>
+    </div>
+    <div class="small center">2.1 km · 31 min · <span style="color:var(--accent);font-weight:700">— out</span> <span style="color:var(--accent2);font-weight:700">- - back</span></div>
+    <div class="stars">⭐⭐⭐⭐☆</div>
+    <div class="btn">Save to logbook</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-logbook"><div class="label">5 · Logbook</div>
+  <div class="phone">
+    <div class="title">Logbook</div>
+    <div class="stat"><div><b>13</b>adventures</div><div><b>11.5</b>km</div><div><b>4</b>last 30 days</div></div>
+    <div class="card">
+      <div class="log"><div class="ph" style="background:#DCEBFF">🚪</div><div class="g"><b>Something blue</b><small>Today · NE · 2.1 km · ⭐⭐⭐⭐</small></div></div>
+      <div class="log"><div class="ph" style="background:#FFE7D6">☕</div><div class="g"><b>Try a café you've never been to</b><small>28 Nov · W · 1.4 km · ⭐⭐⭐⭐⭐</small></div></div>
+      <div class="log"><div class="ph" style="background:#E3F4E8">🌳</div><div class="g"><b>Find the oldest tree</b><small>22 Nov · S · 0.9 km · ⭐⭐⭐</small></div></div>
+      <div class="log"><div class="ph" style="background:#F1E6FF">🎨</div><div class="g"><b>Spot 3 street artworks</b><small>15 Nov · N · 1.8 km · ⭐⭐⭐⭐</small></div></div>
+    </div>
+    <div class="nav"><div><b>🎲</b>Roll</div><div class="on"><b>📔</b>Logbook</div><div><b>🛡️</b>Safety</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-safety"><div class="label">6 · Safety settings</div>
+  <div class="phone">
+    <div class="title">Stay safe 🛡️</div>
+    <div class="small">Dice Walk is for fun in public places. You decide where to go, always.</div>
+    <div class="card">
+      <div class="tog"><span>Only roll in daylight</span><span class="sw"></span></div>
+      <div class="tog"><span>Max distance: 2 km from start</span><span class="sw"></span></div>
+      <div class="tog"><span>Missions inside shops / cafés</span><span class="sw"></span></div>
+      <div class="tog"><span>Save my route (this phone only)</span><span class="sw"></span></div>
+    </div>
+    <div class="card small">🔒 Your location stays on this phone. Nothing is shared or uploaded.</div>
+    <div class="card small">⚠️ Skip any direction that feels unsafe. Stick to streets with people. Watch traffic, not your screen.</div>
+    <div class="nav"><div><b>🎲</b>Roll</div><div><b>📔</b>Logbook</div><div class="on"><b>🛡️</b>Safety</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
