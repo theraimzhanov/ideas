@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Parrot Practice — screen mockups</title>
+<style>
+  :root{--bg:#F3FBF8;--ink:#14302A;--muted:#5C7B73;--accent:#12A37F;--accent2:#FFB020;--ok:#12A37F;--bad:#E5484D;--card:#fff;--line:#D9EEE7}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D2ECE3;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #10261F;box-shadow:0 16px 40px rgba(16,38,31,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(20,48,42,.06)}
+  .goal{display:flex;align-items:center;gap:12px}
+  .dots{display:flex;gap:6px}.dots i{width:22px;height:22px;border-radius:50%;background:var(--line);display:block}.dots i.on{background:var(--accent)}
+  .pack{display:flex;align-items:center;gap:10px}.pack .e{font-size:28px}.pack .g{flex:1}.pack .g b{display:block;font-size:15px}.pack .g small{color:var(--muted);font-size:12px}
+  .bar{height:6px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--accent)}
+  .phrase{font-size:24px;font-weight:800;text-align:center;line-height:1.25}
+  .tr{font-size:14px;color:var(--muted);text-align:center}
+  .mic{width:96px;height:96px;border-radius:50%;background:var(--accent);margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:40px;box-shadow:0 0 0 12px rgba(18,163,127,.15),0 0 0 24px rgba(18,163,127,.07)}
+  .listen{display:inline-flex;gap:6px;align-items:center;padding:8px 14px;border-radius:999px;background:#fff;border:2px solid var(--line);font-weight:700;font-size:14px;color:var(--accent)}
+  .words{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+  .w{padding:6px 10px;border-radius:10px;font-weight:800;font-size:17px}
+  .w.ok{background:#DDF5EC;color:#0B7A5D}.w.no{background:#FDE3E3;color:#B4232A;text-decoration:underline wavy}
+  .heard{font-size:14px;color:var(--muted);text-align:center;font-style:italic}
+  .score{font-size:44px;font-weight:900;text-align:center;color:var(--accent)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .input{border:2px solid var(--line);border-radius:12px;padding:12px;background:#fff;font-size:16px}
+  .warn{background:#FFF4DB;color:#8A5A00;border-radius:14px;padding:10px 12px;font-size:13px}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .chip{display:inline-block;padding:5px 10px;border-radius:999px;background:#FDE3E3;color:#B4232A;font-size:13px;font-weight:700;margin:3px}
+</style>
+</head>
+<body>
+<h1>🦜 Parrot Practice — screen mockups (v1)</h1>
+<p class="sub">Say a sentence out loud · the browser turns it into text · see which words it understood · try again, no one is judging</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-home"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>🇬🇧 English · from Русский</span><span>🔥 6 days</span></div>
+    <div class="card goal"><div style="flex:1"><div class="small">Today's goal</div><div class="title">3 of 5 phrases</div></div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+    <div class="small" style="font-weight:700;color:var(--ink)">Phrase packs</div>
+    <div class="card pack"><span class="e">☕</span><div class="g"><b>Café & shop</b><small>14 / 20 mastered</small><div class="bar"><i style="width:70%"></i></div></div></div>
+    <div class="card pack"><span class="e">✈️</span><div class="g"><b>Travel</b><small>6 / 20 mastered</small><div class="bar"><i style="width:30%"></i></div></div></div>
+    <div class="card pack"><span class="e">💼</span><div class="g"><b>Job interview</b><small>2 / 20 mastered</small><div class="bar"><i style="width:10%"></i></div></div></div>
+    <div class="card pack"><span class="e">✏️</span><div class="g"><b>My phrases</b><small>5 phrases</small></div></div>
+    <div class="nav"><div class="on"><b>🦜</b>Practice</div><div><b>📈</b>Progress</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-speak"><div class="label">2 · Say it</div>
+  <div class="phone">
+    <div class="top"><span>‹ Café & shop</span><span>15 / 20</span></div>
+    <div style="flex:1"></div>
+    <div class="phrase">Could I have a coffee with milk, please?</div>
+    <div class="tr">Можно мне кофе с молоком, пожалуйста?</div>
+    <div class="center"><span class="listen">🔊 Listen</span> <span class="listen">🐢 Slow</span></div>
+    <div style="flex:1"></div>
+    <div class="mic">🎤</div>
+    <div class="small center">Tap and say the sentence</div>
+    <div class="small center" style="font-size:11px">Listening… speak clearly, no rush</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-result"><div class="label">3 · Word check</div>
+  <div class="phone">
+    <div class="top"><span>‹ Café & shop</span><span>try 1</span></div>
+    <div class="score" style="margin-top:10px">6 / 8</div>
+    <div class="small center">words understood</div>
+    <div class="words">
+      <span class="w ok">Could</span><span class="w ok">I</span><span class="w no">have</span><span class="w ok">a</span><span class="w ok">coffee</span><span class="w no">with</span><span class="w ok">milk</span><span class="w ok">please</span>
+    </div>
+    <div class="card"><div class="small">The app heard:</div><div class="heard">"could I half a coffee we milk please"</div></div>
+    <div class="card small">💡 Try: <b style="color:var(--ink)">"have"</b> ends with a soft <b style="color:var(--ink)">v</b> sound; <b style="color:var(--ink)">"with"</b> uses <b style="color:var(--ink)">th</b> (tongue between teeth).</div>
+    <div style="flex:1"></div>
+    <div class="btn">🎤 Try again</div>
+    <div class="btn ghost">🔊 Listen first</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-perfect"><div class="label">4 · Nailed it!</div>
+  <div class="phone">
+    <div class="center" style="font-size:72px;margin-top:20px">🦜</div>
+    <div class="title center">Nailed it! 8 / 8</div>
+    <div class="words">
+      <span class="w ok">Could</span><span class="w ok">I</span><span class="w ok">have</span><span class="w ok">a</span><span class="w ok">coffee</span><span class="w ok">with</span><span class="w ok">milk</span><span class="w ok">please</span>
+    </div>
+    <div class="card small center">Took you <b style="color:var(--ink)">3 tries</b>. That's how speaking gets easier. 💪</div>
+    <div class="card goal"><div style="flex:1"><div class="small">Today's goal</div><b>4 of 5 phrases</b></div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+    <div style="flex:1"></div>
+    <div class="btn">Next phrase →</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-type-mode"><div class="label">5 · No-mic fallback</div>
+  <div class="phone">
+    <div class="top"><span>‹ Café & shop</span><span>type mode</span></div>
+    <div class="warn">🎤 This browser can't do speech recognition (or the mic is off). You can still practise: <b>say it out loud, then type what you said</b>. For speaking checks, open in Chrome or Edge.</div>
+    <div class="phrase" style="font-size:20px;margin-top:6px">Where is the nearest bus stop?</div>
+    <div class="tr">Где ближайшая автобусная остановка?</div>
+    <div class="center"><span class="listen">🔊 Listen</span></div>
+    <div class="input">where is the nearest bus stop</div>
+    <div style="flex:1"></div>
+    <div class="btn">Check</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-progress"><div class="label">6 · Progress</div>
+  <div class="phone">
+    <div class="title">Your speaking</div>
+    <div class="stat"><div><b>22</b>mastered</div><div><b>148</b>tries</div><div><b>6</b>day streak</div></div>
+    <div class="card"><div class="small" style="margin-bottom:6px">Words you often miss</div>
+      <span class="chip">with ×9</span><span class="chip">three ×6</span><span class="chip">have ×5</span><span class="chip">would ×4</span><span class="chip">world ×3</span>
+    </div>
+    <div class="card small">🎯 Tip: practise <b style="color:var(--ink)">th</b> words. Tap a word to get 3 phrases that use it.</div>
+    <div class="card small">📅 This week you spoke <b style="color:var(--ink)">63 sentences</b> out loud. Last week: 41.</div>
+    <div class="nav"><div><b>🦜</b>Practice</div><div class="on"><b>📈</b>Progress</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
