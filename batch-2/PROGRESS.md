@@ -6,6 +6,6 @@ One part per hourly tick. Each idea gets its own folder: `plan.md`, `screens.md`
 - [x] **Part 2** — Full plan + design: 🌦️ Mood Weather, 🧊 Cool-Off Cart → [mood-weather](mood-weather/plan.md) · [cool-off-cart](cool-off-cart/plan.md)
 - [x] **Part 3** — Full plan + design: 🥛 Use-It-Up, 🎮 Rejection XP → [use-it-up](use-it-up/plan.md) · [rejection-xp](rejection-xp/plan.md)
 - [x] **Part 4** — Full plan + design: 🌍 Eco Bingo, 🐾 Pet Passport → [eco-bingo](eco-bingo/plan.md) · [pet-passport](pet-passport/plan.md)
-- [ ] **Part 5** — Full plan + design: 🗺️ Walk the World, 🎸 Tempo Ladder → `walk-the-world/`, `tempo-ladder/`
+- [x] **Part 5** — Full plan + design: 🗺️ Walk the World, 🎸 Tempo Ladder → [walk-the-world](walk-the-world/plan.md) · [tempo-ladder](tempo-ladder/plan.md)
 - [ ] **Part 6** — Full plan + design: 🦜 Parrot Practice, 🎲 Dice Walk → `parrot-practice/`, `dice-walk/`
 - [ ] **Part 7** — Compare all 15 ideas (batch 1 + 2), pick top 3 → main `README.md`
