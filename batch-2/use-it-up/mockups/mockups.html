@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Use-It-Up — screen mockups</title>
+<style>
+  :root{--bg:#F7FAF4;--ink:#22301F;--muted:#6C7A67;--accent:#4CAF50;--fresh:#4CAF50;--soon:#F2B33D;--now:#E5533D;--gone:#9AA39A;--card:#fff;--line:#E2EADC}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E1EBDA;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:#3B8F3F;letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1D2A1B;box-shadow:0 16px 40px rgba(29,42,27,.25);padding:22px 18px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .btn.bad{background:#fff;color:var(--now);border:2px solid #F3C2BA}
+  .card{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(34,48,31,.06)}
+  .fridge{background:#fff;border:3px solid #CFDCC8;border-radius:22px;padding:8px;display:flex;flex-direction:column;gap:6px}
+  .shelf{border-bottom:4px solid #DCE7D5;padding:4px 2px 6px;display:flex;gap:6px}
+  .shelf:last-child{border-bottom:none}
+  .it{width:56px;border-radius:12px;padding:5px 0 4px;text-align:center;font-size:24px;line-height:1.1;border:2px solid}
+  .it small{display:block;font-size:10px;font-weight:700}
+  .f{border-color:#BFE3C0;background:#EFF9EF;color:#2E7D32}.s{border-color:#F6D68F;background:#FFF7E3;color:#9A6A00}.n{border-color:#F3B1A6;background:#FDECE9;color:#B23A27}
+  .strip{display:flex;gap:6px;align-items:center;background:#FDECE9;border-radius:14px;padding:8px 10px;font-size:13px;color:#B23A27;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .grid div{background:#fff;border:2px solid var(--line);border-radius:14px;text-align:center;padding:8px 0;font-size:26px}
+  .grid div small{display:block;font-size:10px;color:var(--muted);font-weight:700}
+  .grid div.on{border-color:var(--accent);background:#EFF9EF}
+  .input{border:2px solid var(--line);border-radius:12px;padding:10px;background:#fff;font-size:15px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:#3B8F3F;font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .fab{position:absolute;right:18px;bottom:84px;width:56px;height:56px;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(76,175,80,.4)}
+  .li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.li .e{font-size:24px}.li .g{flex:1}.li .g small{display:block;color:var(--muted);font-size:12px}
+  .pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+  .sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:26px 26px 0 0;padding:20px 18px 24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 -10px 30px rgba(0,0,0,.15)}
+  .dim{position:absolute;inset:0;background:rgba(20,30,18,.35)}
+  .big{font-size:58px;text-align:center;line-height:1}
+  .score{display:flex;gap:10px}.score div{flex:1;border-radius:16px;padding:12px;text-align:center}.score b{display:block;font-size:28px}
+  .bar{height:14px;border-radius:8px;overflow:hidden;display:flex}.bar i{display:block;height:100%}
+</style>
+</head>
+<body>
+<h1>🥛 Use-It-Up — screen mockups (v1)</h1>
+<p class="sub">Your fridge on your phone · items change colour as they near expiry · eat first, waste less</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-fridge"><div class="label">1 · My fridge</div>
+  <div class="phone">
+    <div class="top"><span>Sat, 5 Dec</span><span>11 items</span></div>
+    <div class="strip">⚠️ Eat first: 🥛 Milk · 🍗 Chicken · 🍌 Bananas</div>
+    <div class="fridge">
+      <div class="shelf"><div class="it n">🥛<small>today</small></div><div class="it n">🍗<small>1 day</small></div><div class="it s">🧀<small>3 days</small></div><div class="it f">🥚<small>12 days</small></div></div>
+      <div class="shelf"><div class="it n">🍌<small>1 day</small></div><div class="it s">🥬<small>2 days</small></div><div class="it f">🥕<small>9 days</small></div><div class="it f">🍎<small>14 days</small></div></div>
+      <div class="shelf"><div class="it s">🍲<small>2 days</small></div><div class="it f">🥫<small>6 days</small></div><div class="it f">🧈<small>20 days</small></div></div>
+    </div>
+    <div class="small center">🟢 fresh · 🟡 2–3 days · 🔴 today / tomorrow</div>
+    <div class="fab">+</div>
+    <div class="nav"><div class="on"><b>🧊</b>Fridge</div><div><b>🛒</b>Shop check</div><div><b>📊</b>Score</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-quick-add"><div class="label">2 · Quick add</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>Add food</span></div>
+    <div class="title">What did you buy?</div>
+    <div class="grid">
+      <div class="on">🥛<small>Milk 7d</small></div><div>🥚<small>Eggs 21d</small></div><div>🍞<small>Bread 5d</small></div><div>🍗<small>Chicken 2d</small></div>
+      <div>🧀<small>Cheese 14d</small></div><div>🥬<small>Greens 4d</small></div><div>🍌<small>Banana 5d</small></div><div>🍲<small>Leftover 3d</small></div>
+      <div>🥩<small>Meat 3d</small></div><div>🫙<small>Yogurt 10d</small></div><div>🍅<small>Tomato 6d</small></div><div>✏️<small>Custom</small></div>
+    </div>
+    <div class="card small">🥛 Milk · expires <b style="color:var(--ink)">Sat 12 Dec</b> (7 days) <span style="float:right;color:var(--accent);font-weight:700">change</span></div>
+    <div style="flex:1"></div>
+    <div class="btn">Add to fridge</div>
+    <div class="small center">Tip: tap several items, then add once</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-item-sheet"><div class="label">3 · Tap an item</div>
+  <div class="phone">
+    <div class="top"><span>Sat, 5 Dec</span><span>11 items</span></div>
+    <div class="fridge" style="opacity:.6"><div class="shelf"><div class="it n">🥛<small>today</small></div><div class="it n">🍗<small>1 day</small></div><div class="it s">🧀<small>3 days</small></div><div class="it f">🥚<small>12 days</small></div></div></div>
+    <div class="dim"></div>
+    <div class="sheet">
+      <div class="big">🍗</div>
+      <div class="title center">Chicken</div>
+      <div class="center"><span class="pill" style="background:#FDECE9;color:#B23A27">expires tomorrow</span></div>
+      <div class="card small center" style="background:#F7FAF4">💡 Idea: chicken fried rice with the 🥬 greens</div>
+      <div class="btn">😋 Eaten / used</div>
+      <div class="btn bad">🗑️ Binned it</div>
+      <div class="btn ghost">Still fine → +2 days</div>
+    </div>
+  </div></div>
+
+  <div class="wrap" data-name="4-binned"><div class="label">4 · Binned: why?</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>🗑️ Binned</span></div>
+    <div class="big" style="margin-top:10px">🍌</div>
+    <div class="title center">Why did the bananas go to waste?</div>
+    <div class="small center">One tap. It helps you buy smarter.</div>
+    <div class="card li" style="border:none">🙈 <span class="g">Forgot I had it</span></div>
+    <div class="card li" style="border:2px solid var(--accent)">🛒 <span class="g">Bought too much</span></div>
+    <div class="card li" style="border:none">😕 <span class="g">Didn't like it</span></div>
+    <div class="card li" style="border:none">🤢 <span class="g">Went bad early</span></div>
+    <div style="flex:1"></div>
+    <div class="btn">Save</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-shop-check"><div class="label">5 · Shop check</div>
+  <div class="phone">
+    <div class="title">At the shop? 🛒</div>
+    <div class="small">You already have:</div>
+    <div class="card">
+      <div class="li"><span class="e">🥚</span><span class="g">Eggs<small>12 days left · don't buy</small></span><span class="pill" style="background:#EFF9EF;color:#2E7D32">have</span></div>
+      <div class="li"><span class="e">🧀</span><span class="g">Cheese<small>3 days left</small></span><span class="pill" style="background:#FFF7E3;color:#9A6A00">soon</span></div>
+      <div class="li"><span class="e">🥛</span><span class="g">Milk<small>expires today · buy new?</small></span><span class="pill" style="background:#FDECE9;color:#B23A27">today</span></div>
+      <div class="li" style="border:none"><span class="e">🥕</span><span class="g">Carrots<small>9 days left</small></span><span class="pill" style="background:#EFF9EF;color:#2E7D32">have</span></div>
+    </div>
+    <div class="card small">⚠️ Last month you binned bananas 3× for <b style="color:var(--ink)">"bought too much"</b>. Buy 3, not 6?</div>
+    <div class="nav"><div><b>🧊</b>Fridge</div><div class="on"><b>🛒</b>Shop check</div><div><b>📊</b>Score</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-score"><div class="label">6 · Monthly score</div>
+  <div class="phone">
+    <div class="title">December so far</div>
+    <div class="score">
+      <div style="background:#EFF9EF;color:#2E7D32"><b>23</b>eaten 😋</div>
+      <div style="background:#FDECE9;color:#B23A27"><b>3</b>binned 🗑️</div>
+    </div>
+    <div class="card">
+      <div class="small" style="margin-bottom:6px">Used-up rate: <b style="color:var(--ink)">88%</b> (Nov: 74%)</div>
+      <div class="bar"><i style="width:88%;background:var(--fresh)"></i><i style="width:12%;background:var(--now)"></i></div>
+    </div>
+    <div class="card small"><b style="color:var(--ink)">Most wasted:</b> 🍌 bananas (2) · 🥬 greens (1)</div>
+    <div class="card small"><b style="color:var(--ink)">Main reason:</b> 🛒 bought too much</div>
+    <div class="card small center">🏅 Zero-waste week streak: <b style="color:var(--ink)">2</b></div>
+    <div class="nav"><div><b>🧊</b>Fridge</div><div><b>🛒</b>Shop check</div><div class="on"><b>📊</b>Score</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
