@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cool-Off Cart — screen mockups</title>
+<style>
+  :root{--bg:#F2FBFC;--ink:#13313A;--muted:#5E7C85;--accent:#0EA5B7;--ice:#BDEFF5;--save:#22A06B;--buy:#F08C2B;--card:#fff;--line:#D7EDF0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D3ECEF;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #10262D;box-shadow:0 16px 40px rgba(16,38,45,.25);padding:22px 18px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .btn.save{background:var(--save)}.btn.buy{background:var(--buy)}
+  .card{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(19,49,58,.06)}
+  .item{display:flex;gap:12px;align-items:center}
+  .cube{width:50px;height:50px;border-radius:12px;background:linear-gradient(135deg,#E6FAFD,var(--ice));border:2px solid #9FE3EC;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+  .cube.thaw{background:linear-gradient(135deg,#FFF4E5,#FFE0B8);border-color:#F5C27A}
+  .grow{flex:1;min-width:0}.grow b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.grow .small{white-space:nowrap}
+  .melt{height:8px;border-radius:6px;background:#E3F3F5;overflow:hidden;margin-top:6px}.melt i{display:block;height:100%;background:linear-gradient(90deg,#7DD3E0,var(--accent))}
+  .price{font-weight:800;font-size:14px;white-space:nowrap}
+  .total{border-radius:20px;padding:16px;background:linear-gradient(135deg,#E3F8EE,#C8F0DC);text-align:center}
+  .total b{font-size:34px;display:block;color:#137A4E}
+  .input{border:2px solid var(--line);border-radius:12px;padding:11px;background:#fff;font-size:15px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:7px 11px;border-radius:999px;border:2px solid var(--line);font-size:13px;font-weight:700;color:var(--muted)}.chip.on{border-color:var(--accent);color:var(--accent);background:#E2F7FA}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .fab{position:absolute;right:18px;bottom:84px;width:56px;height:56px;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(14,165,183,.4)}
+  .jar{width:150px;height:170px;margin:0 auto;border:4px solid #9FD9C0;border-top-width:14px;border-radius:18px 18px 40px 40px;position:relative;overflow:hidden;background:#fff}
+  .jar i{position:absolute;left:0;right:0;bottom:0;height:58%;background:linear-gradient(180deg,#FFE08A,#F5B83D)}
+  .jar span{position:absolute;font-size:22px}
+  .list .r{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .tag{white-space:nowrap;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px}.tag.s{background:#E3F8EE;color:#137A4E}.tag.b{background:#FFF1E2;color:#B85F0A}
+</style>
+</head>
+<body>
+<h1>🧊 Cool-Off Cart — screen mockups (v1)</h1>
+<p class="sub">Freeze a want for 72 hours · decide when it thaws · skipped buys fill your savings jar</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-freezer"><div class="label">1 · The freezer</div>
+  <div class="phone">
+    <div class="top"><span>Freezer</span><span>4 items</span></div>
+    <div class="card" style="background:#E2F7FA;font-size:13px"><b>💰 1,950 som</b> saved by skipping wants</div>
+    <div class="card item"><div class="cube thaw">👕</div><div class="grow"><b>Oversized tee</b><span class="small" style="color:#B85F0A;font-weight:700">Thawed! Decide →</span></div><div class="price">1,500</div></div>
+    <div class="card item"><div class="cube">👟</div><div class="grow"><b>Running shoes</b><span class="small">thaws in 2d 5h</span><div class="melt"><i style="width:28%"></i></div></div><div class="price">4,200</div></div>
+    <div class="card item"><div class="cube">🎧</div><div class="grow"><b>Earbuds</b><span class="small">thaws in 19h</span><div class="melt"><i style="width:74%"></i></div></div><div class="price">2,600</div></div>
+    <div class="card item"><div class="cube">🎮</div><div class="grow"><b>Game skins</b><span class="small">thaws in 3h</span><div class="melt"><i style="width:96%"></i></div></div><div class="price">900</div></div>
+    <div class="fab">+</div>
+    <div class="nav"><div class="on"><b>🧊</b>Freezer</div><div><b>🫙</b>Jar</div><div><b>📜</b>History</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-add"><div class="label">2 · Freeze a new want</div>
+  <div class="phone" style="gap:8px">
+    <div class="top"><span>‹ Cancel</span><span>New want</span></div>
+    <div class="title">What do you want to buy?</div>
+    <div class="small">Name</div><div class="input">Wireless earbuds</div>
+    <div class="small">Price</div><div class="input">2,600 som</div>
+    <div class="small">Link (optional)</div><div class="input" style="color:var(--muted)">https://shop…</div>
+    <div class="small">Why do I want it?</div>
+    <div class="chips"><span class="chip on">Saw it online</span><span class="chip">Need it</span><span class="chip">Bored</span><span class="chip">Treat myself</span></div>
+    <div class="small">Freeze for</div>
+    <div class="chips"><span class="chip">24 h</span><span class="chip on">72 h</span><span class="chip">7 days</span></div>
+    <div style="flex:1"></div>
+    <div class="btn">🧊 Freeze it</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-decide"><div class="label">3 · Thawed: decide</div>
+  <div class="phone">
+    <div class="top"><span>Decision time</span><span>3 days later</span></div>
+    <div class="center" style="font-size:80px;margin-top:6px">👕</div>
+    <div class="title center">Oversized tee</div>
+    <div class="center price" style="font-size:22px">1,500 som</div>
+    <div class="card small">3 days ago you said: <b style="color:var(--ink)">“Saw it online”</b></div>
+    <div class="title center" style="font-size:22px;margin-top:6px">Do you still want it?</div>
+    <div style="flex:1"></div>
+    <div class="btn buy">Yes, I'll buy it 🛍️</div>
+    <div class="btn save">No, skip it 💰</div>
+    <div class="btn ghost">Freeze 3 more days</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-skipped"><div class="label">4 · Skipped! 🎉</div>
+  <div class="phone">
+    <div class="title center" style="margin-top:20px">+1,500 som saved!</div>
+    <div class="jar"><i></i><span style="left:28px;top:10px">🪙</span><span style="left:84px;top:40px">🪙</span></div>
+    <div class="total"><span class="small">Total in your jar</span><b>3,450 som</b><span class="small">That's ≈ 23 lunches 🍜</span></div>
+    <div class="card small center">You've skipped <b style="color:var(--ink)">7 of 10</b> wants. Strong! 💪</div>
+    <div style="flex:1"></div>
+    <div class="btn">Back to freezer</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-jar"><div class="label">5 · Savings jar</div>
+  <div class="phone">
+    <div class="title">Your jar</div>
+    <div class="total"><span class="small">Saved by skipping</span><b>3,450 som</b><span class="small">since 1 Nov</span></div>
+    <div class="card">
+      <div class="small" style="margin-bottom:6px">Goal: new laptop bag</div>
+      <div class="melt" style="height:12px"><i style="width:58%;background:linear-gradient(90deg,#6DD3A3,var(--save))"></i></div>
+      <div class="small" style="margin-top:4px">3,450 / 6,000 som · 58%</div>
+    </div>
+    <div class="card small">
+      <div style="margin-bottom:4px"><b style="color:var(--ink)">Why you wanted things</b></div>
+      Saw it online · 6 &nbsp;|&nbsp; Bored · 3 &nbsp;|&nbsp; Need it · 1
+    </div>
+    <div class="card small">⏱️ Most wants die within <b style="color:var(--ink)">48 hours</b></div>
+    <div class="nav"><div><b>🧊</b>Freezer</div><div class="on"><b>🫙</b>Jar</div><div><b>📜</b>History</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-history"><div class="label">6 · History</div>
+  <div class="phone">
+    <div class="title">History</div>
+    <div class="card list">
+      <div class="r"><span>👕 Oversized tee</span><span class="tag s">skipped 1,500</span></div>
+      <div class="r"><span>📚 Course book</span><span class="tag b">bought 800</span></div>
+      <div class="r"><span>🕶️ Sunglasses</span><span class="tag s">skipped 700</span></div>
+      <div class="r"><span>🧴 Skincare set</span><span class="tag s">skipped 1,250</span></div>
+      <div class="r"><span>🎒 Backpack</span><span class="tag b">bought 2,300</span></div>
+    </div>
+    <div class="small">Skipped total: 3,450 som · Bought total: 3,100 som</div>
+    <div class="nav"><div><b>🧊</b>Freezer</div><div><b>🫙</b>Jar</div><div class="on"><b>📜</b>History</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
