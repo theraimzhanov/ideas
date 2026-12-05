@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mood Weather — screen mockups</title>
+<style>
+  :root{--bg:#F3F7FC;--ink:#1F2A44;--muted:#6B7A99;--accent:#3B82F6;--sun:#FFD25E;--cloud:#C9D3E3;--rain:#7FA7D9;--storm:#5B5F8F;--rainbow:#F59AC0;--card:#fff;--line:#E1E8F2}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCE6F3;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #18203A;box-shadow:0 16px 40px rgba(24,32,58,.25);padding:22px 18px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}
+  .small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:15px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:12px 14px;box-shadow:0 2px 8px rgba(31,42,68,.06)}
+  .wx{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .wx div{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 0;text-align:center;font-size:12px;color:var(--muted)}
+  .wx div b{display:block;font-size:34px;font-weight:400}
+  .wx div.on{border-color:var(--accent);background:#E8F0FE;color:var(--accent);font-weight:700}
+  .input{border:2px solid var(--line);border-radius:12px;padding:12px;background:#fff;font-size:15px;min-height:70px}
+  .big{font-size:90px;text-align:center;line-height:1}
+  .sky{border-radius:20px;padding:18px;text-align:center;background:linear-gradient(180deg,#BFD8FF,#EAF2FF)}
+  .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;font-size:11px;color:var(--muted)}
+  .cal span{aspect-ratio:1;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;background:#fff}
+  .cal span.e{background:transparent}.cal span.t{outline:2px solid var(--accent)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .barrow{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}.barrow i{height:10px;border-radius:6px;display:block}
+  .chip{display:inline-block;padding:4px 10px;border-radius:999px;background:#E8F0FE;color:var(--accent);font-size:12px;font-weight:700;margin:2px}
+  .storm{background:linear-gradient(180deg,#6E73A8,#9AA0CF);color:#fff}
+  .list li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+</style>
+</head>
+<body>
+<h1>🌦️ Mood Weather — screen mockups (v1)</h1>
+<p class="sub">Phone-size web app · daily 10-second check-in · private, saved on your device</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-check-in"><div class="label">1 · Daily check-in</div>
+  <div class="phone">
+    <div class="top"><span>Sat, 5 Dec</span><span>🔥 12 days</span></div>
+    <div class="title">What's the weather inside you today?</div>
+    <div class="wx">
+      <div><b>☀️</b>Sunny</div><div class="on"><b>⛅</b>Cloudy</div><div><b>🌧️</b>Rainy</div>
+      <div><b>⛈️</b>Stormy</div><div><b>🌈</b>Clearing</div><div><b>🌫️</b>Foggy</div>
+    </div>
+    <div class="small">Because… <span style="opacity:.7">(one sentence)</span></div>
+    <div class="input">exam tomorrow but I finished my notes</div>
+    <div style="flex:1"></div>
+    <div class="btn">Save today's weather</div>
+    <div style="height:52px"></div>
+    <div class="nav"><div class="on"><b>☁️</b>Today</div><div><b>🗓️</b>Month</div><div><b>📈</b>Patterns</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-saved"><div class="label">2 · Today's forecast</div>
+  <div class="phone">
+    <div class="top"><span>Sat, 5 Dec</span><span>saved ✓</span></div>
+    <div class="sky"><div class="big">⛅</div><div class="title" style="margin-top:8px">Cloudy, clearing later</div></div>
+    <div class="card"><div class="small">Because</div><div style="margin-top:4px">“exam tomorrow but I finished my notes”</div></div>
+    <div class="card small">💡 Last 3 cloudy days before exams turned ☀️ the day after. You've got this.</div>
+    <div class="btn ghost">Edit</div>
+    <div style="flex:1"></div>
+    <div style="height:52px"></div>
+    <div class="nav"><div class="on"><b>☁️</b>Today</div><div><b>🗓️</b>Month</div><div><b>📈</b>Patterns</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="3-month-map"><div class="label">3 · Month weather map</div>
+  <div class="phone">
+    <div class="top"><span>‹ Nov</span><span style="font-weight:700;color:var(--ink)">December 2026</span><span>Jan ›</span></div>
+    <div class="cal">
+      <div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div><div>S</div>
+      <span class="e"></span><span>⛅</span><span>☀️</span><span>☀️</span><span>🌧️</span><span class="t">⛅</span><span style="font-size:11px;color:#B5C0D4">6</span><span style="font-size:11px;color:#B5C0D4">7</span><span style="font-size:11px;color:#B5C0D4">8</span><span style="font-size:11px;color:#B5C0D4">9</span><span style="font-size:11px;color:#B5C0D4">10</span><span style="font-size:11px;color:#B5C0D4">11</span><span style="font-size:11px;color:#B5C0D4">12</span><span style="font-size:11px;color:#B5C0D4">13</span><span style="font-size:11px;color:#B5C0D4">14</span><span style="font-size:11px;color:#B5C0D4">15</span><span style="font-size:11px;color:#B5C0D4">16</span><span style="font-size:11px;color:#B5C0D4">17</span><span style="font-size:11px;color:#B5C0D4">18</span><span style="font-size:11px;color:#B5C0D4">19</span><span style="font-size:11px;color:#B5C0D4">20</span><span style="font-size:11px;color:#B5C0D4">21</span><span style="font-size:11px;color:#B5C0D4">22</span><span style="font-size:11px;color:#B5C0D4">23</span><span style="font-size:11px;color:#B5C0D4">24</span><span style="font-size:11px;color:#B5C0D4">25</span><span style="font-size:11px;color:#B5C0D4">26</span><span style="font-size:11px;color:#B5C0D4">27</span><span style="font-size:11px;color:#B5C0D4">28</span><span style="font-size:11px;color:#B5C0D4">29</span><span style="font-size:11px;color:#B5C0D4">30</span><span style="font-size:11px;color:#B5C0D4">31</span><span class="e"></span><span class="e"></span><span class="e"></span>
+    </div>
+    <div class="small">Last month</div>
+    <div class="card small">November: ☀️ 12 · ⛅ 5 · 🌧️ 2 · ⛈️ 1 · 🌈 1 · 🌫️ 1<br>22 check-ins · mostly sunny 🌤️</div>
+    <div style="height:52px"></div>
+    <div class="nav"><div><b>☁️</b>Today</div><div class="on"><b>🗓️</b>Month</div><div><b>📈</b>Patterns</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="4-stormy-day"><div class="label">4 · Stormy-day support</div>
+  <div class="phone">
+    <div class="sky storm"><div class="big">⛈️</div><div class="title" style="margin-top:8px">Storms pass. Let's get through this one.</div></div>
+    <div class="card">
+      <div class="small" style="margin-bottom:6px">Try one small thing:</div>
+      <ul class="list"><li>🫁 1-minute slow breathing</li><li>🚶 10-minute walk outside</li><li>💬 Text one person you trust</li><li>✍️ Write 3 more sentences about why</li></ul>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn" style="background:#5B5F8F">Need to talk to someone now?</div>
+    <div class="small center">Opens your local helpline list</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-patterns"><div class="label">5 · Patterns</div>
+  <div class="phone">
+    <div class="title">Your patterns</div>
+    <div class="card">
+      <div class="small">Last 30 days</div>
+      <div class="barrow">☀️<i style="width:48%;background:var(--sun)"></i>12</div>
+      <div class="barrow">⛅<i style="width:28%;background:var(--cloud)"></i>7</div>
+      <div class="barrow">🌧️<i style="width:12%;background:var(--rain)"></i>3</div>
+      <div class="barrow">⛈️<i style="width:6%;background:var(--storm)"></i>1</div>
+      <div class="barrow">🌈<i style="width:6%;background:var(--rainbow)"></i>1</div>
+    </div>
+    <div class="card small">📅 <b style="color:var(--ink)">Mondays</b> are most often 🌧️ rainy</div>
+    <div class="card"><div class="small" style="margin-bottom:6px">Words on your sunny days</div>
+      <span class="chip">friends</span><span class="chip">gym</span><span class="chip">sleep</span><span class="chip">football</span><span class="chip">mom</span></div>
+    <div class="card small">✍️ 24 check-ins · best streak 15 days</div>
+    <div style="height:52px"></div>
+    <div class="nav"><div><b>☁️</b>Today</div><div><b>🗓️</b>Month</div><div class="on"><b>📈</b>Patterns</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-day-detail"><div class="label">6 · Tap a day</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>Wed, 4 Nov</span></div>
+    <div class="sky" style="background:linear-gradient(180deg,#A9BEDF,#E3ECF8)"><div class="big">🌧️</div><div class="title" style="margin-top:8px">Rainy</div></div>
+    <div class="card"><div class="small">Because</div><div style="margin-top:4px">“failed the quiz and skipped lunch”</div></div>
+    <div class="card"><div class="small">Next day</div><div style="margin-top:4px">🌈 “talked to Aibek, feel lighter”</div></div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">Edit this day</div>
+    <div class="btn ghost" style="color:#C0392B">Delete entry</div>
+  </div></div>
+
+</div>
+</body>
+</html>
