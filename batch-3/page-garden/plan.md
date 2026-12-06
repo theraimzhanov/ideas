@@ -47,7 +47,7 @@ A student who used to love reading but now reaches for the phone feed instead, a
 ```js
 {
   books: [
-    { id: "b1",  // Open Library work key, e.g. "OL…W" title: "The Hobbit", author: "J. R. R. Tolkien",
+    { id: "b1", title: "The Hobbit", author: "J. R. R. Tolkien",   // id: Open Library work key in the real app
       pages: 310, coverId: 123456 /* example */, added: "2026-11-30", finished: null }
   ],
   sessions: [
