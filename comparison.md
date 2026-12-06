@@ -1,4 +1,6 @@
-# All 15 ideas compared → top 3
+# All 25 ideas compared → top 3
+
+Batches 1–3. Batch 3 was scored with exactly the same five questions as before, so the old scores did not change.
 
 Each idea gets 1–5 points on five questions (5 = best). That's 25 points maximum.
 
@@ -19,24 +21,45 @@ Each idea gets 1–5 points on five questions (5 = best). That's 25 points maxim
 | 3 | 🧊 [Cool-Off Cart](batch-2/cool-off-cart/plan.md) | 2 | 4 | 5 | 4 | 3 | 5 | **21** |
 | 4 | 🦜 [Parrot Practice](batch-2/parrot-practice/plan.md) | 2 | 3 | 5 | 4 | 4 | 5 | **21** |
 | 5 | 🌦️ [Mood Weather](batch-2/mood-weather/plan.md) | 2 | 4 | 4 | 4 | 5 | 4 | **21** |
-| 6 | 🏦 [Sleep Bank](01-research/5-ideas.md) | 1 | 5 | 4 | 4 | 4 | 3 | **20** |
-| 7 | 🎮 [Rejection XP](batch-2/rejection-xp/plan.md) | 2 | 4 | 4 | 4 | 3 | 4 | **19** |
-| 8 | 🕯️ [Tiny Steps](01-research/5-ideas.md) | 1 | 5 | 3 | 4 | 3 | 3 | **18** |
-| 9 | 🌍 [Eco Bingo](batch-2/eco-bingo/plan.md) | 2 | 4 | 4 | 3 | 3 | 4 | **18** |
-| 10 | 🎡 [Fridge Roulette](01-research/5-ideas.md) | 1 | 3 | 4 | 3 | 3 | 4 | **17** |
-| 11 | 🥛 [Use-It-Up](batch-2/use-it-up/plan.md) | 2 | 4 | 3 | 4 | 3 | 3 | **17** |
-| 12 | 🎸 [Tempo Ladder](batch-2/tempo-ladder/plan.md) | 2 | 3 | 4 | 3 | 3 | 4 | **17** |
-| 13 | 🎲 [Dice Walk](batch-2/dice-walk/plan.md) | 2 | 2 | 5 | 3 | 2 | 4 | **16** |
-| 14 | 🐾 [Pet Passport](batch-2/pet-passport/plan.md) | 2 | 4 | 3 | 3 | 2 | 3 | **15** |
-| 15 | 📡 [Study Signal](01-research/5-ideas.md) | 1 | 1 | 4 | 4 | 2 | 3 | **14** |
+| 6 | 📷 [One Frame](batch-3/one-frame/plan.md) | 3 | 3 | 5 | 3 | 4 | 5 | **20** |
+| 7 | 🎨 [Doodle Daily](batch-3/doodle-daily/plan.md) | 3 | 4 | 4 | 3 | 4 | 5 | **20** |
+| 8 | 📚 [Page Garden](batch-3/page-garden/plan.md) | 3 | 4 | 4 | 4 | 4 | 4 | **20** |
+| 9 | 🏦 [Sleep Bank](01-research/5-ideas.md) | 1 | 5 | 4 | 4 | 4 | 3 | **20** |
+| 10 | 🧽 [Fair Flat](batch-3/fair-flat/plan.md) | 3 | 2 | 5 | 4 | 3 | 5 | **19** |
+| 11 | 🎮 [Rejection XP](batch-2/rejection-xp/plan.md) | 2 | 4 | 4 | 4 | 3 | 4 | **19** |
+| 12 | 💻 [Bug Snack](batch-3/bug-snack/plan.md) | 3 | 3 | 4 | 4 | 4 | 4 | **19** |
+| 13 | 🤝 [Kind Deck](batch-3/kind-deck/plan.md) | 3 | 5 | 4 | 3 | 4 | 3 | **19** |
+| 14 | 👵 [Ask Grandma](batch-3/ask-grandma/plan.md) | 3 | 3 | 5 | 3 | 2 | 5 | **18** |
+| 15 | 🌍 [Eco Bingo](batch-2/eco-bingo/plan.md) | 2 | 4 | 4 | 3 | 3 | 4 | **18** |
+| 16 | 👕 [Closet Count](batch-3/closet-count/plan.md) | 3 | 4 | 4 | 3 | 3 | 4 | **18** |
+| 17 | 🕯️ [Tiny Steps](01-research/5-ideas.md) | 1 | 5 | 3 | 4 | 3 | 3 | **18** |
+| 18 | 🎡 [Fridge Roulette](01-research/5-ideas.md) | 1 | 3 | 4 | 3 | 3 | 4 | **17** |
+| 19 | 🎸 [Tempo Ladder](batch-2/tempo-ladder/plan.md) | 2 | 3 | 4 | 3 | 3 | 4 | **17** |
+| 20 | 🌱 [Poke the Soil](batch-3/poke-the-soil/plan.md) | 3 | 4 | 4 | 3 | 3 | 3 | **17** |
+| 21 | 🥛 [Use-It-Up](batch-2/use-it-up/plan.md) | 2 | 4 | 3 | 4 | 3 | 3 | **17** |
+| 22 | ✨ [Sky Tonight](batch-3/sky-tonight/plan.md) | 3 | 2 | 5 | 2 | 2 | 5 | **16** |
+| 23 | 🎲 [Dice Walk](batch-2/dice-walk/plan.md) | 2 | 2 | 5 | 3 | 2 | 4 | **16** |
+| 24 | 🐾 [Pet Passport](batch-2/pet-passport/plan.md) | 2 | 4 | 3 | 3 | 2 | 3 | **15** |
+| 25 | 📡 [Study Signal](01-research/5-ideas.md) | 1 | 1 | 4 | 4 | 2 | 3 | **14** |
 
-**Tie at 21 points (Cool-Off Cart, Parrot Practice, Mood Weather):** I broke it first with Wow + Demo (Cool-Off 10, Parrot 10, Mood 8), then with Easy (Cool-Off 4, Parrot 3). So Cool-Off Cart is #3.
+**How ties are broken:** first by Wow + Demo, then by Easy.
+- **21 points:** Cool-Off Cart (Wow + Demo 10, Easy 4) beats Parrot Practice (10, Easy 3) and Mood Weather (8). So Cool-Off Cart is #3.
+- **20 points:** One Frame (10) > Doodle Daily (9) > Page Garden (8) > Sleep Bank (7).
+- **19 points:** Fair Flat (10) > Rejection XP (8, Easy 4) > Bug Snack (8, Easy 3) > Kind Deck (7).
 
 ### Why some lost points
 - **Study Signal (14):** needs a server, logins and many users at the same campus before it is useful. It's too big for a first app.
 - **Pet Passport (15):** very useful, but only for pet owners, and you'd open it about once a month.
 - **Dice Walk (16):** the most fun idea, but the hardest to build (GPS, compass, map, photos) and hard to test indoors.
+- **Sky Tonight (16):** amazing demo, but the hardest of batch 3 (astronomy maths, compass) and you only use it on clear evenings. "Not knowing the sky" is a nice-to-fix, not a real student problem.
 - **Fridge Roulette, Tempo Ladder (17):** depend on an outside recipe API or audio timing, which is harder to debug for a beginner.
+- **Poke the Soil (17):** clever learning rule, but only for people who own plants, and the demo is quiet (it's mostly a list).
+
+### Batch 3: why none reached the top 3
+No batch-3 idea scored more than **20**, so none beat the old top 3 (24, 22, 21). The reason is honest: batch 3 covers **hobbies and nice things** (art, photos, reading, kindness, family). These are creative and look great, but they solve **weaker everyday problems** than procrastination, spending or exercise. So they lose points on "Real problem".
+- **One Frame, Doodle Daily, Page Garden (20 each):** the best of batch 3. They are one point behind the top 3.
+- **Fair Flat (19):** the most impressive tech (sharing with no server, merged by link/QR), but also the hardest to get right (Easy 2).
+- **Kind Deck (19):** the **easiest app of all 25** (~1 week). It's a great first app if you want something tiny.
 
 ## 🏆 Top 3
 
@@ -59,8 +82,13 @@ Each idea gets 1–5 points on five questions (5 = best). That's 25 points maxim
 - **Ready to build:** [plan](batch-2/cool-off-cart/plan.md) · [screens](batch-2/cool-off-cart/screens.md) · [workflow](batch-2/cool-off-cart/workflow.md)
 
 **Honourable mentions:**
-- **🦜 Parrot Practice:** best if you want an impressive "wow" demo with speech recognition. Note: it works best in Chrome.
-- **🌦️ Mood Weather:** best if you want the simplest app you'd use every single day.
+- **🦜 Parrot Practice (21):** best if you want an impressive "wow" demo with speech recognition. Note: it works best in Chrome.
+- **🌦️ Mood Weather (21):** best if you want the simplest app you'd use every single day.
+- **📷 One Frame (20):** best of batch 3. A daily photo challenge with camera guides and a monthly collage; a beautiful portfolio piece if you like photos.
+- **🎨 Doodle Daily (20) / 📚 Page Garden (20):** best if you want a creative, cosy habit app (drawing or reading).
+- **🤝 Kind Deck (19):** easiest of all 25, so pick it for a one-week warm-up project.
 
 ## My suggestion
-Build **Focus Pet first** (easiest, fastest win). Then build **Walk the World or Cool-Off Cart** as your second portfolio app, since they reuse the same skills (`localStorage`, dates, CSS animation).
+The suggestion stays the same after 25 ideas: build **Focus Pet first** (easiest, fastest win). Then build **Walk the World or Cool-Off Cart** as your second portfolio app, since they reuse the same skills (`localStorage`, dates, CSS animation).
+
+If you'd rather build something **artistic** than a productivity app, swap the second app for **One Frame** or **Doodle Daily**. If you want a **tiny first project** before Focus Pet, do **Kind Deck** in one week.

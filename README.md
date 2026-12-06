@@ -10,14 +10,11 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Stage 2 — Full plan (draft for Focus Pet)** → [focus-pet-plan](02-plan/focus-pet-plan.md)
 - [x] **Stage 3 — Screens + full app workflow** → [screens](03-design/screens.md) · [workflow diagrams](03-design/workflow.md)
 - [x] **Batch 2 — 10 more ideas with full plans + screens** → [batch-2](batch-2/ideas.md)
-- [x] **Final comparison of all 15 ideas** → [comparison.md](comparison.md)
+- [x] **Batch 3 — 10 more ideas from 10 new fields** → [batch-3](batch-3/ideas.md)
+- [x] **Final comparison of all 25 ideas** → [comparison.md](comparison.md)
 - [ ] **You:** pick the idea to build (top 3 below), and we start the app in a new repo
 
-## Batch 3 — 10 more ideas from 10 new fields (in progress)
-
-→ [batch-3/ideas.md](batch-3/ideas.md) · [progress](batch-3/PROGRESS.md)
-
-## 🏆 Top 3 of all 15 ideas
+## 🏆 Top 3 of all 25 ideas
 
 Scored on: easy to build · wow · real problem · daily use · demo value (max 25). Full table and reasons: [comparison.md](comparison.md)
 
@@ -27,9 +24,28 @@ Scored on: easy to build · wow · real problem · daily use · demo value (max 
 | 🥈 | 🗺️ **Walk the World** | 22 | Your walks move you along the Silk Road and unlock postcards | [plan](batch-2/walk-the-world/plan.md) · [screens](batch-2/walk-the-world/screens.md) |
 | 🥉 | 🧊 **Cool-Off Cart** | 21 | Freeze a want for 72 h; skipped buys fill a savings jar | [plan](batch-2/cool-off-cart/plan.md) · [screens](batch-2/cool-off-cart/screens.md) |
 
-Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21.
+Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Easiest of all 25: 🤝 Kind Deck (~1 week).
+
+The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)).
 
 **Suggestion:** build Focus Pet first, then Walk the World or Cool-Off Cart as a second portfolio app.
+
+## Batch 3 — 10 more ideas from 10 new fields ✅
+
+| # | Idea | Field | Difficulty | Score |
+|---|---|---|---|---|
+| 1 | 🌱 [Poke the Soil](batch-3/poke-the-soil/plan.md) | Plants | ⭐⭐ | 17 |
+| 2 | 📚 [Page Garden](batch-3/page-garden/plan.md) | Reading | ⭐⭐ | 20 |
+| 3 | 👕 [Closet Count](batch-3/closet-count/plan.md) | Fashion | ⭐⭐ | 18 |
+| 4 | 🤝 [Kind Deck](batch-3/kind-deck/plan.md) | Kindness | ⭐ | 19 |
+| 5 | 🎨 [Doodle Daily](batch-3/doodle-daily/plan.md) | Art | ⭐⭐ | 20 |
+| 6 | 👵 [Ask Grandma](batch-3/ask-grandma/plan.md) | Family history | ⭐⭐ | 18 |
+| 7 | 🧽 [Fair Flat](batch-3/fair-flat/plan.md) | Home sharing | ⭐⭐⭐ | 19 |
+| 8 | 📷 [One Frame](batch-3/one-frame/plan.md) | Photography | ⭐⭐⭐ | 20 |
+| 9 | ✨ [Sky Tonight](batch-3/sky-tonight/plan.md) | Astronomy | ⭐⭐⭐ | 16 |
+| 10 | 💻 [Bug Snack](batch-3/bug-snack/plan.md) | Coding | ⭐⭐⭐ | 19 |
+
+Each folder has `plan.md`, `screens.md` (with mockup images) and `workflow.md` (diagrams). Research: [batch-3/research.md](batch-3/research.md) · [progress](batch-3/PROGRESS.md)
 
 ## Batch 2 — 10 more ideas from 10 fields ✅
 
