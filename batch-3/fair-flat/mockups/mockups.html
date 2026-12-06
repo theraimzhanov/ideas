@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fair Flat — screen mockups</title>
+<style>
+  :root{--bg:#F2F7F7;--ink:#14282B;--muted:#5D7376;--accent:#0E9F9A;--accent2:#F59E0B;--bad:#E25D5D;--card:#fff;--line:#DCE8E8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D5E6E5;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #14282B;box-shadow:0 16px 40px rgba(20,40,43,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(20,40,43,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .r{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.r:last-child{border:none}
+  .av{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;flex-shrink:0;font-size:15px}
+  .r .g{flex:1;min-width:0;font-size:13px}.r .g b{display:block;font-size:15px}.r .g small{color:var(--muted)}
+  .st{font-size:12px;font-weight:700;border-radius:999px;padding:5px 10px;white-space:nowrap}
+  .st.ok{background:#DDF5EC;color:#11845B}.st.wait{background:#FEF3DC;color:#A16207}
+  .me{outline:3px solid var(--accent);border-radius:14px;padding:9px 8px;margin:0 -8px}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th{font-size:11px;color:var(--muted);text-align:left;padding:6px 4px;font-weight:700}
+  td{padding:7px 4px;border-top:1px solid var(--line)}
+  td.now{background:#E3F6F5;font-weight:700}
+  .field{background:#fff;border:2px solid var(--line);border-radius:12px;padding:9px 12px;font-size:14px;display:flex;align-items:center;gap:8px}
+  .field small{color:var(--muted);font-size:11px;margin-left:auto}
+  .qr{width:180px;height:180px;margin:0 auto;background:#fff;padding:12px;border-radius:16px;box-shadow:0 4px 14px rgba(20,40,43,.12);display:grid;grid-template-columns:repeat(25,1fr)}
+  .qr i{display:block}.qr i.b{background:#14282B}
+  .link{background:#fff;border:2px dashed var(--line);border-radius:12px;padding:9px 10px;font-size:12px;font-family:ui-monospace,Menlo,monospace;color:var(--muted);word-break:break-all}
+  .msg{background:#DCF8C6;border-radius:14px 14px 4px 14px;padding:10px 12px;font-size:13px;align-self:flex-end;max-width:92%;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+  .msg a{color:#0E7490;word-break:break-all}
+  .hb{display:flex;align-items:center;gap:8px;font-size:13px;margin:8px 0}.hb .n{width:42px;flex-shrink:0;font-weight:700}
+  .hb .t{flex:1;display:flex;gap:3px}.hb .t span{flex:1;height:18px;border-radius:4px;background:var(--accent)}.hb .t span.m{background:var(--bad)}.hb .t span.o{background:#E5EEEE}
+  .hb .c{width:30px;text-align:right;font-weight:700}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🧽 Fair Flat — screen mockups (v1)</h1>
+<p class="sub">A fair chore rota for flatmates. Shared by a link or QR code: no accounts, no server. Every phone calculates the same rota.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-this-week"><div class="label">1 · This week</div>
+  <div class="phone">
+    <div class="top"><span>Flat 4B 🏠</span><span>Sun, 6 Dec</span></div>
+    <div class="title">Week 6 · 30 Nov – 6 Dec</div>
+    <div class="small">Last day! 2 chores still open.</div>
+    <div class="card">
+      <div class="r"><div class="av" style="background:#8B5CF6">A</div><div class="g"><b>Aida</b><small>🚿 Bathroom</small></div><span class="st ok">✓ Fri</span></div>
+      <div class="r me"><div class="av" style="background:#0E9F9A">B</div><div class="g"><b>Ben (you)</b><small>🗑️ Bins &amp; recycling</small></div><span class="st ok">✓ today</span></div>
+      <div class="r"><div class="av" style="background:#F59E0B">C</div><div class="g"><b>Chen</b><small>🧹 Floors</small></div><span class="st wait">open</span></div>
+      <div class="r"><div class="av" style="background:#EC4899">D</div><div class="g"><b>Dana</b><small>🍳 Kitchen</small></div><span class="st wait">open</span></div>
+    </div>
+    <div class="card small">📌 House rule: everyone washes their own dishes the same day.</div>
+    <div class="btn">📣 Send update to flat chat</div>
+    <div class="nav"><div class="on"><b>🏠</b>This week</div><div><b>🔁</b>Rota</div><div><b>⚖️</b>Fair?</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-rota"><div class="label">2 · Rota</div>
+  <div class="phone">
+    <div class="title">Who does what</div>
+    <div class="small">Everyone moves one chore down each Monday.</div>
+    <div class="card" style="padding:6px 8px">
+      <table>
+        <tr><th>Week</th><th>Aida</th><th>Ben</th><th>Chen</th><th>Dana</th></tr>
+        <tr><td class="now">6 · now</td><td class="now">🚿</td><td class="now">🗑️</td><td class="now">🧹</td><td class="now">🍳</td></tr>
+        <tr><td>7 · 7 Dec</td><td>🗑️</td><td>🧹</td><td>🍳</td><td>🚿</td></tr>
+        <tr><td>8 · 14 Dec</td><td>🧹</td><td>🍳</td><td>🚿</td><td>🗑️</td></tr>
+        <tr><td>9 · 21 Dec</td><td>🍳</td><td>🚿</td><td>🗑️</td><td>🧹</td></tr>
+      </table>
+    </div>
+    <div class="small">🍳 Kitchen · 🚿 Bathroom · 🗑️ Bins · 🧹 Floors</div>
+    <div class="card small">🔄 Can't do your week? <b style="color:var(--accent)">Ask for a swap</b>: it writes a message for the flat chat.</div>
+    <div class="nav"><div><b>🏠</b>This week</div><div class="on"><b>🔁</b>Rota</div><div><b>⚖️</b>Fair?</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="3-setup"><div class="label">3 · Set up the flat</div>
+  <div class="phone">
+    <div class="top"><span>Step 2 of 3</span><span>✕</span></div>
+    <div class="title">Who lives here?</div>
+    <div class="field"><span class="av" style="background:#8B5CF6;width:26px;height:26px;font-size:12px">A</span>Aida</div>
+    <div class="field"><span class="av" style="background:#0E9F9A;width:26px;height:26px;font-size:12px">B</span>Ben<small>this is me</small></div>
+    <div class="field"><span class="av" style="background:#F59E0B;width:26px;height:26px;font-size:12px">C</span>Chen</div>
+    <div class="field"><span class="av" style="background:#EC4899;width:26px;height:26px;font-size:12px">D</span>Dana</div>
+    <div class="small">＋ Add person</div>
+    <div class="sec" style="margin-top:4px">Next: chores</div>
+    <div class="small">🍳 Kitchen · 🚿 Bathroom · 🗑️ Bins · 🧹 Floors · ＋ your own</div>
+    <div style="flex:1"></div>
+    <div class="btn">Next →</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-share"><div class="label">4 · Share with flatmates</div>
+  <div class="phone">
+    <div class="title center">Share Flat 4B</div>
+    <div class="small center">Flatmates scan this or open the link. That's it: no sign-up.</div>
+    <div class="qr" id="qr"></div>
+    <div class="link">fairflat.github.io/#f=eyJuIjoiRmxhdCA0QiIsInAiOlsiQWlkYSIsIkJlbiIsIkNoZW4i…</div>
+    <div class="card small">🔒 Everything is <b style="color:var(--ink)">inside the link</b>: names, chores and start week. There's no server, so nothing is uploaded.</div>
+    <div style="flex:1"></div>
+    <div class="btn">📤 Share link</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-update"><div class="label">5 · Update the flat</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>Flat chat preview</span></div>
+    <div class="title">Send an update</div>
+    <div class="small">Your ticks travel in the link. When a flatmate opens it, their app adds them.</div>
+    <div style="flex:1"></div>
+    <div class="msg">✅ Ben: bins &amp; recycling done (Sun 6 Dec)<br>Week 6: 2 of 4 done · Chen 🧹 and Dana 🍳 still open<br><a>fairflat.github.io/#u=eyJ3Ijo2LCJkIjpbIkIiXX0</a></div>
+    <div style="flex:1"></div>
+    <div class="btn">📤 Share to chat</div>
+    <div class="btn ghost">Copy text</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-fair"><div class="label">6 · Is it fair?</div>
+  <div class="phone">
+    <div class="title">Is it fair? ⚖️</div>
+    <div class="small">Chores done in the last 6 weeks (from the updates you received).</div>
+    <div class="card">
+      <div class="hb"><span class="n">Aida</span><div class="t"><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="c">6/6</span></div>
+      <div class="hb"><span class="n">Ben</span><div class="t"><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="c">6/6</span></div>
+      <div class="hb"><span class="n">Chen</span><div class="t"><span></span><span></span><span></span><span></span><span></span><span class="o"></span></div><span class="c">5/6</span></div>
+      <div class="hb"><span class="n">Dana</span><div class="t"><span></span><span class="m"></span><span></span><span></span><span></span><span class="o"></span></div><span class="c">4/6</span></div>
+    </div>
+    <div class="small">🟩 done · 🟥 missed · ⬜ this week, still open</div>
+    <div class="card small">💬 Facts, not blame: Dana missed week 2. A friendly chat works better than a cold note on the fridge.</div>
+    <div class="nav"><div><b>🏠</b>This week</div><div><b>🔁</b>Rota</div><div class="on"><b>⚖️</b>Fair?</div></div>
+  </div></div>
+
+</div>
+<script>
+  // fake QR-like pattern for the mockup
+  const n=25,q=document.getElementById('qr');let s=7;
+  const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};
+  const finder=(r,c)=>{for(const [R,C] of [[0,0],[0,n-7],[n-7,0]]){const y=r-R,x=c-C;if(y>=0&&y<7&&x>=0&&x<7){return (y==0||y==6||x==0||x==6)||(y>=2&&y<=4&&x>=2&&x<=4)?1:0}}return -1};
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++){const f=finder(r,c);const i=document.createElement('i');if(f===1||(f===-1&&rnd()>.52))i.className='b';q.appendChild(i)}
+</script>
+</body>
+</html>
