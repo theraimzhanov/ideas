@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bug Snack — screen mockups</title>
+<style>
+  :root{--bg:#FFFBF2;--ink:#1E1B16;--muted:#77705F;--accent:#7C3AED;--ok:#16A34A;--bad:#DC2626;--card:#fff;--line:#EFE7D6;--code:#1E1E2E}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#EBE3D1;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1E1B16;box-shadow:0 16px 40px rgba(30,27,22,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(30,27,22,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .snacks{display:flex;gap:6px}.snacks span{flex:1;height:44px;border-radius:12px;background:#fff;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px}
+  .snacks span.d{background:#EDE4FF;border-color:var(--accent)}.snacks span.n{border-color:var(--accent);border-style:dashed}
+  .code{background:var(--code);border-radius:14px;padding:10px 0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9.8px;color:#CDD6F4;line-height:1.65}
+  .code div{display:block;padding:0 6px;white-space:pre}
+  .code .ln{display:inline-block;width:16px;color:#6C7086}
+  .code .k{color:#CBA6F7}.code .s{color:#A6E3A1}.code .n{color:#FAB387}.code .f{color:#89B4FA}.code .c{color:#6C7086}
+  .code .tap{background:rgba(250,179,135,.18);outline:2px solid #FAB387}
+  .code .bad{background:rgba(220,38,38,.25)}.code .good{background:rgba(22,163,74,.25)}
+  .opt{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px;font-family:ui-monospace,Menlo,monospace;font-size:15px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+  .opt.wrong{border-color:var(--bad);background:#FEF2F2;color:var(--bad)}.opt.right{border-color:var(--ok);background:#F0FDF4;color:var(--ok)}
+  .res{border-radius:14px;padding:11px 12px;font-size:13px}
+  .res.ok{background:#F0FDF4;color:#14532D}.res.no{background:#FEF2F2;color:#7F1D1D}
+  .res b{font-size:16px;display:block;margin-bottom:3px}
+  .out{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#11111B;color:#A6E3A1;border-radius:10px;padding:8px 10px}
+  .boxes{display:flex;gap:6px;align-items:flex-end;height:150px}
+  .boxes div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;font-size:11px;color:var(--muted);height:100%}
+  .boxes i{width:100%;border-radius:8px 8px 4px 4px;background:var(--accent);display:flex;align-items:flex-start;justify-content:center;color:#fff;font-style:normal;font-weight:800;font-size:13px;padding-top:4px}
+  .tp{display:flex;align-items:center;gap:8px;padding:7px 0;font-size:13px;border-bottom:1px solid var(--line)}.tp:last-child{border:none}
+  .tp span:first-child{width:96px;flex-shrink:0}
+  .tp .bar{flex:1;height:10px;background:#F1EBDD;border-radius:999px;overflow:hidden}.tp .bar i{display:block;height:100%;background:var(--accent)}
+  .tp b{width:42px;text-align:right;font-size:12px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>💻 Bug Snack — screen mockups (v1)</h1>
+<p class="sub">5 tiny JavaScript snacks a day: spot the bug or guess what it prints. Wrong answers come back sooner (Leitner boxes).</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>🔥 12 days</span></div>
+    <div class="title">Today's 5 snacks</div>
+    <div class="small">About 5 minutes. 2 done, 3 to go.</div>
+    <div class="snacks"><span class="d">✅</span><span class="d">✅</span><span class="n">🐛</span><span>🖨️</span><span>🐛</span></div>
+    <div class="card small">🐛 = tap the bug · 🖨️ = what does it print?</div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:6px">Today's mix</div>
+      <div class="small">3 from <b style="color:var(--ink)">Box 1</b> (you missed them recently) · 1 from Box 3 · 1 new snack from <b style="color:var(--ink)">Loops</b></div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn">Next snack →</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div class="on"><b>🍪</b>Today</div><div><b>📦</b>Boxes</div><div><b>🗺️</b>Topics</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-tap-bug"><div class="label">2 · Tap the bug</div>
+  <div class="phone">
+    <div class="top"><span>Snack 3 of 5</span><span>🔁 Loops</span></div>
+    <div class="title">Tap the line with the bug 🐛</div>
+    <div class="small">It should return the average of an array.</div>
+    <div class="code">
+      <div><span class="ln">1</span><span class="k">function</span> <span class="f">average</span>(arr) {</div>
+      <div><span class="ln">2</span>  <span class="k">let</span> sum = <span class="n">0</span>;</div>
+      <div class="tap"><span class="ln">3</span>  <span class="k">for</span> (<span class="k">let</span> i=<span class="n">0</span>; i&lt;=arr.length; i++) {</div>
+      <div><span class="ln">4</span>    sum += arr[i];</div>
+      <div><span class="ln">5</span>  }</div>
+      <div><span class="ln">6</span>  <span class="k">return</span> sum / arr.length;</div>
+      <div><span class="ln">7</span>}</div>
+      <div><span class="ln">8</span><span class="f">average</span>([<span class="n">1</span>, <span class="n">2</span>, <span class="n">3</span>]); <span class="c">// should be 2</span></div>
+    </div>
+    <div class="small center">👆 Line 3 selected</div>
+    <div style="flex:1"></div>
+    <div class="btn">Check</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-correct"><div class="label">3 · Correct!</div>
+  <div class="phone">
+    <div class="top"><span>Snack 3 of 5</span><span>📦 Box 1 → Box 2</span></div>
+    <div class="res ok"><b>✅ Yes, line 3!</b><code>i &lt;= arr.length</code> goes one step too far: <code>arr[3]</code> is <code>undefined</code>, and <code>6 + undefined</code> is <code>NaN</code>.</div>
+    <div class="code">
+      <div class="bad"><span class="ln">3</span>-   ...; i &lt;= arr.length; ...</div>
+      <div class="good"><span class="ln">3</span>+   ...; i &lt; arr.length; ...</div>
+    </div>
+    <div class="sec">▶ Run both</div>
+    <div class="out">before → NaN<br>after&nbsp; → 2</div>
+    <div class="small">Runs safely in a sandboxed iframe on your phone.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Next snack →</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-what-prints"><div class="label">4 · What prints?</div>
+  <div class="phone">
+    <div class="top"><span>Snack 4 of 5</span><span>🔢 Numbers</span></div>
+    <div class="title">What does it print? 🖨️</div>
+    <div class="code">
+      <div><span class="ln">1</span><span class="f">console</span>.<span class="f">log</span>(<span class="n">0.1</span> + <span class="n">0.2</span> === <span class="n">0.3</span>);</div>
+    </div>
+    <div class="opt wrong"><span>true</span><span>✗ you</span></div>
+    <div class="opt right"><span>false</span><span>✓</span></div>
+    <div class="opt"><span>NaN</span></div>
+    <div class="res no"><b>Not quite!</b>Computers store decimals in binary, so <code>0.1 + 0.2</code> is <code>0.30000000000000004</code>. Compare money in cents, or round first.</div>
+    <div class="small center">📦 Back to Box 1: you'll see it again tomorrow.</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-boxes"><div class="label">5 · Leitner boxes</div>
+  <div class="phone">
+    <div class="title">Your boxes 📦</div>
+    <div class="small">Right → the snack moves up a box and comes back later. Wrong → back to Box 1.</div>
+    <div class="card">
+      <div class="boxes">
+        <div><i style="height:30%">12</i>Box 1<br>every day</div>
+        <div><i style="height:45%">18</i>Box 2<br>2 days</div>
+        <div><i style="height:62%">25</i>Box 3<br>4 days</div>
+        <div><i style="height:50%">20</i>Box 4<br>8 days</div>
+        <div><i style="height:24%">9</i>Box 5<br>16 days</div>
+      </div>
+    </div>
+    <div class="card small">📈 84 of 150 snacks seen · <b style="color:var(--ink)">9 mastered</b> (Box 5).</div>
+    <div class="nav"><div><b>🍪</b>Today</div><div class="on"><b>📦</b>Boxes</div><div><b>🗺️</b>Topics</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-topics"><div class="label">6 · Topics</div>
+  <div class="phone">
+    <div class="title">Topics 🗺️</div>
+    <div class="small">6 topics × 25 snacks. New topics unlock when you've seen half of the one before.</div>
+    <div class="card">
+      <div class="tp"><span>📦 Variables</span><div class="bar"><i style="width:100%"></i></div><b>25/25</b></div>
+      <div class="tp"><span>🔢 Numbers</span><div class="bar"><i style="width:84%"></i></div><b>21/25</b></div>
+      <div class="tp"><span>🔤 Strings</span><div class="bar"><i style="width:76%"></i></div><b>19/25</b></div>
+      <div class="tp"><span>🔁 Loops</span><div class="bar"><i style="width:52%"></i></div><b>13/25</b></div>
+      <div class="tp"><span>🧩 Functions</span><div class="bar"><i style="width:24%"></i></div><b>6/25</b></div>
+      <div class="tp"><span>🔒 Arrays &amp; objects</span><div class="bar"><i style="width:0%"></i></div><b>0/25</b></div>
+    </div>
+    <div class="small">"Seen" = answered at least once. 25 + 21 + 19 + 13 + 6 = 84.</div>
+    <div class="nav"><div><b>🍪</b>Today</div><div><b>📦</b>Boxes</div><div class="on"><b>🗺️</b>Topics</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

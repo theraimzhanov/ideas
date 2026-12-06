@@ -7,5 +7,5 @@ One part per hourly tick. Each idea gets its own folder: `plan.md`, `screens.md`
 - [x] **Part 3** — Full plan + design: 👕 Closet Count, 🤝 Kind Deck → [closet-count](closet-count/plan.md) · [kind-deck](kind-deck/plan.md)
 - [x] **Part 4** — Full plan + design: 🎨 Doodle Daily, 👵 Ask Grandma → [doodle-daily](doodle-daily/plan.md) · [ask-grandma](ask-grandma/plan.md)
 - [x] **Part 5** — Full plan + design: 🧽 Fair Flat, 📷 One Frame → [fair-flat](fair-flat/plan.md) · [one-frame](one-frame/plan.md)
-- [ ] **Part 6** — Full plan + design: ✨ Sky Tonight, 💻 Bug Snack → `sky-tonight/`, `bug-snack/`
+- [x] **Part 6** — Full plan + design: ✨ Sky Tonight, 💻 Bug Snack → [sky-tonight](sky-tonight/plan.md) · [bug-snack](bug-snack/plan.md)
 - [ ] **Part 7** — Compare all 25 ideas (batches 1–3), update top 3 → `comparison.md` + main `README.md`

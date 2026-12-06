@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sky Tonight — screen mockups</title>
+<style>
+  :root{--bg:#0B1026;--ink:#E8ECFF;--muted:#8F98C2;--accent:#FFC857;--blue:#7AA2FF;--card:#151C3B;--line:#252E57}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#BFC6E0;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px;color:#0B1026}.sub{color:#3A426A;font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:#0B1026;letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:radial-gradient(ellipse at 50% 0%,#1C2550,var(--bg) 70%);border-radius:36px;border:10px solid #05070F;box-shadow:0 16px 40px rgba(5,7,15,.35);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#1B1300;border-radius:16px;padding:14px;text-align:center;font-weight:800;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .o{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.o:last-child{border:none}
+  .o .ic{width:40px;height:40px;border-radius:50%;background:#212A52;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+  .o .g{flex:1;min-width:0;font-size:13px}.o .g b{display:block;font-size:15px}.o .g small{color:var(--muted)}
+  .pill{font-size:11px;font-weight:800;border-radius:999px;padding:5px 9px;white-space:nowrap}
+  .pill.up{background:#1F4D3A;color:#7CF0B5}.pill.later{background:#3A2F14;color:var(--accent)}.pill.morn{background:#2A2E52;color:var(--blue)}
+  .dial{width:220px;height:220px;border-radius:50%;margin:4px auto;border:2px solid var(--line);position:relative;background:radial-gradient(circle,#18204A 0 60%,#0F1533 61%)}
+  .dial .d{position:absolute;font-size:12px;font-weight:800;color:var(--muted)}
+  .dial .needle{position:absolute;left:50%;top:50%;width:4px;height:96px;margin-left:-2px;background:linear-gradient(var(--accent),transparent);transform-origin:50% 0;transform:rotate(-33deg) translateY(0);border-radius:2px}
+  .dial .sat{position:absolute;font-size:26px}
+  .fists{display:flex;align-items:flex-end;gap:2px;justify-content:center;font-size:24px}
+  .big{font-size:60px;text-align:center}
+  .facts{display:flex;gap:8px}.facts div{flex:1;background:var(--card);border-radius:14px;padding:9px 4px;text-align:center;font-size:11px;color:var(--muted)}.facts b{display:block;font-size:16px;color:var(--ink)}
+  .ck{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .ck div{background:var(--card);border-radius:12px;padding:8px;font-size:12px;display:flex;gap:6px;align-items:center}
+  .ck div.d{background:#1F3A35;color:#BFF5DD}
+  .ck div.n{opacity:.55}
+  .bar{height:10px;background:#212A52;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+  .log{background:var(--card);border-radius:14px;padding:10px 12px;font-size:13px}.log b{display:block;font-size:14px}.log small{color:var(--muted)}
+  .moons{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:11px;color:var(--muted)}
+  .moons span{display:block;font-size:20px}
+  .moons .hl{background:#212A52;border-radius:8px;color:var(--ink)}
+  .red{background:#160000 !important}
+  .red *{color:#FF3B3B !important;border-color:#5A0A0A !important}
+  .red .card,.red .o .ic{background:#2A0303 !important}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#080C1E;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>✨ Sky Tonight — screen mockups (v1)</h1>
+<p class="sub">What you can really see tonight, even from a city. Real positions for Bishkek, Sun 6 Dec 2026, calculated with Astronomy Engine.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-tonight"><div class="label">1 · Tonight</div>
+  <div class="phone">
+    <div class="top"><span>📍 Bishkek</span><span>Sun 6 Dec · 19:00</span></div>
+    <div class="title">Tonight's sky</div>
+    <div class="small">Sunset 17:27 · dark enough now · 🌑 almost no Moon: great night!</div>
+    <div class="card">
+      <div class="o"><div class="ic">🪐</div><div class="g"><b>Saturn</b><small>SE · 4 fists high · steady yellow dot</small></div><span class="pill up">up now</span></div>
+      <div class="o"><div class="ic">✨</div><div class="g"><b>Orion</b><small>rises in the E · best after 22:00</small></div><span class="pill later">later</span></div>
+      <div class="o"><div class="ic">🟠</div><div class="g"><b>Jupiter</b><small>very bright · NE</small></div><span class="pill later">rises 23:03</span></div>
+      <div class="o"><div class="ic">🔴</div><div class="g"><b>Mars</b><small>orange · NE</small></div><span class="pill later">rises 23:36</span></div>
+      <div class="o"><div class="ic">💎</div><div class="g"><b>Venus</b><small>brightest "star" · E before sunrise</small></div><span class="pill morn">04:34</span></div>
+    </div>
+    <div class="nav"><div class="on"><b>🌌</b>Tonight</div><div><b>✅</b>Checklist</div><div><b>📓</b>Log</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-where"><div class="label">2 · Where to look</div>
+  <div class="phone">
+    <div class="top"><span>‹ Tonight</span><span>🪐 Saturn</span></div>
+    <div class="title center">Follow the arrow</div>
+    <div class="dial">
+      <span class="d" style="left:50%;top:6px;transform:translateX(-50%)">N</span>
+      <span class="d" style="right:8px;top:50%;transform:translateY(-50%)">E</span>
+      <span class="d" style="left:50%;bottom:6px;transform:translateX(-50%)">S</span>
+      <span class="d" style="left:8px;top:50%;transform:translateY(-50%)">W</span>
+      <div class="needle"></div>
+      <span class="sat" style="left:142px;top:166px">🪐</span>
+    </div>
+    <div class="small center">Face <b style="color:var(--ink)">south-east</b> (147°), then look up:</div>
+    <div class="fists">✊<br>✊<br>✊<br>✊</div>
+    <div class="small center">about <b style="color:var(--ink)">4 fists</b> above the horizon (43°). Hold your arm straight out: one fist ≈ 10°.</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-saturn"><div class="label">3 · Object card</div>
+  <div class="phone">
+    <div class="top"><span>‹ Tonight</span><span>☆ Checklist</span></div>
+    <div class="big">🪐</div>
+    <div class="title center">Saturn</div>
+    <div class="small center">A planet, not a star: it shines with a calm, steady light, while stars twinkle.</div>
+    <div class="facts"><div><b>0.6</b>brightness (mag)</div><div><b>SE · 43°</b>right now</div><div><b>02:38</b>sets</div></div>
+    <div class="card small">🔭 The rings need a small telescope (25× or more). With binoculars it looks like a slightly oval dot.</div>
+    <div class="card small">💡 Light from Saturn takes over an hour to reach you.</div>
+    <div style="flex:1"></div>
+    <div class="btn">✓ I saw it!</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-checklist"><div class="label">4 · City sky checklist</div>
+  <div class="phone">
+    <div class="title">City sky checklist</div>
+    <div class="small">20 things you can see from a city, no telescope.</div>
+    <div class="bar"><i style="width:40%"></i></div>
+    <div class="small"><b style="color:var(--ink)">8 of 20</b> seen · Saturn added today 🎉</div>
+    <div class="ck">
+      <div class="d">✅ 🌙 Full Moon</div><div class="d">✅ 🌒 Crescent Moon</div>
+      <div class="d">✅ 💎 Venus</div><div class="d">✅ 🟠 Jupiter</div>
+      <div class="d">✅ ✨ Orion</div><div class="d">✅ 🐻 Big Dipper</div>
+      <div class="d">✅ ⭐ Polaris</div><div class="d">✅ 🪐 Saturn</div>
+      <div>⬜ 🔴 Mars</div><div>⬜ 💫 Pleiades</div>
+      <div class="n">⬜ 🛰️ ISS (v2)</div><div class="n">⬜ ☄️ Meteor</div>
+    </div>
+    <div class="nav"><div><b>🌌</b>Tonight</div><div class="on"><b>✅</b>Checklist</div><div><b>📓</b>Log</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-moon"><div class="label">5 · Moon this month</div>
+  <div class="phone">
+    <div class="title">Moon this month</div>
+    <div class="small">Less Moon = darker sky = more stars.</div>
+    <div class="moons">
+      <div><span>🌗</span>Tue 1</div><div class="hl"><span>🌘</span>Sun 6<br>today</div><div><span>🌑</span>Wed 9</div><div><span>🌓</span>Thu 17</div><div><span>🌕</span>Thu 24</div><div><span>🌗</span>Thu 31</div><div><span>🌑</span>Fri 8 Jan</div>
+    </div>
+    <div class="card small">🌑 <b style="color:var(--ink)">New Moon on Wed 9 Dec</b>: the best nights for stars are 6–12 Dec.</div>
+    <div class="card small">🌕 <b style="color:var(--ink)">Full Moon on Thu 24 Dec</b>: too bright for faint stars, but perfect for looking at the Moon itself.</div>
+    <div class="card small">🌘 Tonight the Moon is a 6% sliver and only rises at 06:49, so the evening sky is dark.</div>
+    <div class="nav"><div class="on"><b>🌌</b>Tonight</div><div><b>✅</b>Checklist</div><div><b>📓</b>Log</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-red-mode"><div class="label">6 · Red night mode</div>
+  <div class="phone red">
+    <div class="top"><span>🔴 Night mode</span><span>Sun 6 Dec</span></div>
+    <div class="title">Observation log</div>
+    <div class="small">Red light keeps your eyes used to the dark.</div>
+    <div class="card" style="font-size:13px"><b style="display:block;font-size:14px">🪐 Saturn · 19:12</b>From the balcony, above the school roof. Steady, not twinkling!</div>
+    <div class="card" style="font-size:13px"><b style="display:block;font-size:14px">✨ Orion · Thu 3 Dec 22:40</b>Counted 9 stars. Belt very clear.</div>
+    <div class="card" style="font-size:13px"><b style="display:block;font-size:14px">🟠 Jupiter · Wed 2 Dec 01:10</b>Up late studying. So bright I thought it was a plane.</div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">＋ New note</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div><b>🌌</b>Tonight</div><div><b>✅</b>Checklist</div><div class="on"><b>📓</b>Log</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
