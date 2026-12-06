@@ -13,6 +13,10 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Final comparison of all 15 ideas** → [comparison.md](comparison.md)
 - [ ] **You:** pick the idea to build (top 3 below), and we start the app in a new repo
 
+## Batch 3 — 10 more ideas from 10 new fields (in progress)
+
+→ [batch-3/ideas.md](batch-3/ideas.md) · [progress](batch-3/PROGRESS.md)
+
 ## 🏆 Top 3 of all 15 ideas
 
 Scored on: easy to build · wow · real problem · daily use · demo value (max 25). Full table and reasons: [comparison.md](comparison.md)
