@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page Garden — screen mockups</title>
+<style>
+  :root{--bg:#FFF8EE;--ink:#2B2118;--muted:#7A6A5A;--accent:#D9534F;--leaf:#4C9A5B;--sky:#EAF4FF;--card:#fff;--line:#F0E3CF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F2E2C8;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2B2118;box-shadow:0 16px 40px rgba(43,33,24,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(43,33,24,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .bed{border-radius:16px;background:linear-gradient(var(--sky) 0 62%,#A9784F 62% 100%);height:120px;position:relative;display:flex;align-items:flex-end;justify-content:center;gap:4px;padding-bottom:36px;font-size:34px}
+  .bed .txt{position:absolute;bottom:8px;left:0;right:0;text-align:center;color:#fff;font-size:12px;font-weight:700}
+  .bed .sprout{opacity:.35}
+  .book{display:flex;gap:12px;align-items:center}
+  .cover{width:54px;height:80px;border-radius:4px 8px 8px 4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:10px;text-align:center;padding:4px;box-shadow:2px 3px 0 rgba(0,0,0,.15)}
+  .bar{height:8px;background:#F3E6D2;border-radius:999px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--leaf)}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .search{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
+  .res{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.res:last-child{border:none}
+  .res .cover{width:40px;height:58px;font-size:8px}
+  .res .g{flex:1;min-width:0;font-size:13px}.res .g b{display:block;font-size:14px}.res .g small{color:var(--muted)}
+  .add{font-size:22px;color:var(--accent);font-weight:800}
+  .ring{width:190px;height:190px;border-radius:50%;margin:6px auto;background:conic-gradient(var(--accent) 0 62%,#F3E6D2 62% 100%);display:flex;align-items:center;justify-content:center}
+  .ring div{width:156px;height:156px;border-radius:50%;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .ring b{font-size:42px;font-variant-numeric:tabular-nums}
+  .field{background:#fff;border:2px solid var(--accent);border-radius:12px;padding:10px 12px;font-size:22px;font-weight:800;text-align:center}
+  .shelf{background:#fff;border-radius:16px;padding:12px 10px 0;box-shadow:0 2px 8px rgba(43,33,24,.06)}
+  .spines{display:flex;align-items:flex-end;gap:4px;height:112px;border-bottom:8px solid #A9784F}
+  .sp{width:22px;border-radius:3px 3px 0 0;color:#fff;font-size:9px;font-weight:700;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;padding:4px 0;overflow:hidden;white-space:nowrap}
+  .q{background:#fff;border-radius:14px;padding:11px 12px;font-size:14px;font-style:italic;border-left:4px solid var(--accent)}
+  .q small{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:4px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>📚 Page Garden — screen mockups (v1)</h1>
+<p class="sub">Every 10 pages you read grows a flower. Finished books go on your bookshelf.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-garden"><div class="label">1 · Today's garden</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>🔥 5-day streak</span></div>
+    <div class="title">Today's garden</div>
+    <div class="bed"><span>🌷</span><span>🌼</span><span>🌷</span><span class="sprout">🌱</span><div class="txt">36 pages today · 3 flowers</div></div>
+    <div class="small center">4 more pages → the 🌱 sprout becomes flower #4</div>
+    <div class="card book">
+      <div class="cover" style="background:#2F5D50">THE HOBBIT</div>
+      <div style="flex:1;min-width:0"><b>The Hobbit</b><div class="small">J. R. R. Tolkien</div><div class="small">page 124 of 310 · 40%</div><div class="bar"><i style="width:40%"></i></div></div>
+    </div>
+    <div class="btn">⏱️ Read for 10 minutes</div>
+    <div class="btn ghost">✏️ Just log pages</div>
+    <div class="nav"><div class="on"><b>🌷</b>Garden</div><div><b>📚</b>Shelf</div><div><b>💬</b>Quotes</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-search"><div class="label">2 · Add a book</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Add a book</span></div>
+    <div class="search">🔎 hobbit</div>
+    <div class="small">Results from Open Library</div>
+    <div class="card">
+      <div class="res"><div class="cover" style="background:#2F5D50">THE HOBBIT</div><div class="g"><b>The Hobbit</b><small>J. R. R. Tolkien · 1937</small></div><span class="add">＋</span></div>
+      <div class="res"><div class="cover" style="background:#7B4B2A">HOBBIT GN</div><div class="g"><b>The Hobbit: Graphic Novel</b><small>J. R. R. Tolkien, Chuck Dixon · 1989</small></div><span class="add">＋</span></div>
+      <div class="res"><div class="cover" style="background:#46507A">LOTR 1</div><div class="g"><b>The Fellowship of the Ring</b><small>J. R. R. Tolkien · 1954</small></div><span class="add">＋</span></div>
+    </div>
+    <div class="small center">Can't find it? <b style="color:var(--accent)">Add it by hand</b> (title + number of pages)</div>
+    <div style="flex:1"></div>
+    <div class="small center">📶 Search needs internet. Your reading log works offline.</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-timer"><div class="label">3 · Reading timer</div>
+  <div class="phone">
+    <div class="top"><span>The Hobbit</span><span>started at p. 94</span></div>
+    <div style="flex:1"></div>
+    <div class="ring"><div><b>03:48</b><span class="small">left of 10:00</span></div></div>
+    <div class="small center">📵 Tip: put your phone face down. The timer will buzz when it ends.</div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">Keep reading after the timer</div>
+    <div class="btn">I'm done → log pages</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-log"><div class="label">4 · Log pages</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>The Hobbit</span></div>
+    <div class="title center">What page are you on now?</div>
+    <div class="field">124</div>
+    <div class="small center">You started at page 94</div>
+    <div class="card center" style="padding:16px">
+      <div style="font-size:34px">🌷🌼🌷</div>
+      <div style="font-size:18px;font-weight:800;margin-top:6px">+30 pages = 3 new flowers!</div>
+      <div class="small">in 22 minutes · today's total: 36 pages</div>
+    </div>
+    <div class="card small">💬 Found a line you love? <b style="color:var(--accent)">Save a quote</b></div>
+    <div style="flex:1"></div>
+    <div class="btn">Plant them 🌱</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-shelf"><div class="label">5 · Bookshelf</div>
+  <div class="phone">
+    <div class="title">My bookshelf</div>
+    <div class="stat"><div><b>9</b>of 12 books</div><div><b>2,614</b>pages in 2026</div><div><b>261</b>flowers</div></div>
+    <div class="shelf">
+      <div class="spines">
+        <div class="sp" style="height:96px;background:#C0504D">Little Prince</div>
+        <div class="sp" style="height:104px;background:#4F81BD">1984</div>
+        <div class="sp" style="height:88px;background:#9BBB59">Wonder</div>
+        <div class="sp" style="height:108px;background:#8064A2">Dune</div>
+        <div class="sp" style="height:92px;background:#4BACC6">Holes</div>
+        <div class="sp" style="height:100px;background:#F79646">Matilda</div>
+        <div class="sp" style="height:98px;background:#2C4D75">Animal Farm</div>
+        <div class="sp" style="height:106px;background:#772C2A">Coraline</div>
+        <div class="sp" style="height:94px;background:#5F7530">The Alchemist</div>
+      </div>
+      <div class="small" style="padding:8px 2px 10px">Tap a book to see its dates and your quotes.</div>
+    </div>
+    <div class="card small">🎯 3 books to go, 25 days left in the year. That's about 35 pages a day, a bit more than your usual 25. Try two 10-minute timers a day!</div>
+    <div class="nav"><div><b>🌷</b>Garden</div><div class="on"><b>📚</b>Shelf</div><div><b>💬</b>Quotes</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-quotes"><div class="label">6 · Quotes jar</div>
+  <div class="phone">
+    <div class="title">Quotes jar 🫙</div>
+    <div class="small">Lines you saved while reading. Only on this phone.</div>
+    <div class="q">"It does not do to leave a live dragon out of your calculations, if you live near him."<small>The Hobbit · ch. 12</small></div>
+    <div class="q">"It is only with the heart that one can see rightly."<small>The Little Prince · ch. 21</small></div>
+    <div class="q">"Never do anything by halves if you want to get away with it."<small>Matilda</small></div>
+    <div class="nav"><div><b>🌷</b>Garden</div><div><b>📚</b>Shelf</div><div class="on"><b>💬</b>Quotes</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

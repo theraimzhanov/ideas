@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Poke the Soil — screen mockups</title>
+<style>
+  :root{--bg:#F3F7EF;--ink:#1F2A1C;--muted:#66745F;--accent:#3E8E41;--water:#2D8CD8;--soil:#8A5A3B;--warn:#E0A030;--card:#fff;--line:#DDE6D5}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D9E6D0;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1B2618;box-shadow:0 16px 40px rgba(27,38,24,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(31,42,28,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .pl{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.pl:last-child{border:none}
+  .pl .ph{width:44px;height:44px;border-radius:12px;background:#E4F0DC;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+  .pl .g{flex:1;min-width:0;font-size:13px}.pl .g b{display:block;font-size:15px}.pl .g small{color:var(--muted)}
+  .pill{font-size:12px;font-weight:700;border-radius:999px;padding:5px 10px;white-space:nowrap}
+  .pill.go{background:var(--accent);color:#fff}.pill.soon{background:#EEF2EA;color:var(--muted)}
+  .big{font-size:64px;text-align:center}
+  .choice{display:flex;gap:8px}.choice div{flex:1;border-radius:16px;padding:14px 6px;text-align:center;font-weight:800;font-size:15px;background:#fff;border:2px solid var(--line)}
+  .choice span{display:block;font-size:30px;margin-bottom:4px}.choice small{display:block;font-weight:400;font-size:11px;color:var(--muted);margin-top:3px}
+  .finger{height:120px;border-radius:16px;background:linear-gradient(#7BAE5B 0 18%,#9C6B47 18% 100%);position:relative;overflow:hidden}
+  .finger .f{position:absolute;left:50%;top:-8px;width:34px;height:70px;margin-left:-17px;background:#F2C9A5;border-radius:0 0 17px 17px;border:2px solid #D9A57D}
+  .finger .m{position:absolute;left:62%;top:52px;font-size:11px;color:#fff;font-weight:700}
+  .finger .m:before{content:"";position:absolute;left:-30px;top:7px;width:24px;border-top:2px dashed #fff}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .dots{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted)}
+  .dot{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px}
+  .dot.d{background:#DCEBFA}.dot.m{background:#EFE3D9}
+  .field{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px}
+  .field small{display:block;font-size:11px;color:var(--muted);margin-bottom:2px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:7px 10px;border-radius:999px;border:2px solid var(--line);font-size:12px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#E8F3E3}
+  .tog{display:flex;align-items:center;justify-content:space-between;font-size:14px}
+  .sw{width:38px;height:22px;border-radius:999px;background:var(--accent);position:relative;flex-shrink:0}.sw:after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .tile{background:#fff;border-radius:14px;padding:10px;text-align:center;font-size:12px;color:var(--muted)}.tile .e{font-size:30px}.tile b{display:block;font-size:14px;color:var(--ink)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🌱 Poke the Soil — screen mockups (v1)</h1>
+<p class="sub">It never says "water now". It says "check the soil", and it learns each plant's real rhythm from your answers.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>🌱 4 plants</span></div>
+    <div class="title">2 plants to check</div>
+    <div class="small">Checking takes 5 seconds. Water only if the soil is dry.</div>
+    <div class="card">
+      <div class="pl"><div class="ph">🪴</div><div class="g"><b>Monty</b><small>Monstera · watered 29 Nov (7 days ago)</small></div><span class="pill go">Check</span></div>
+      <div class="pl"><div class="ph">🌿</div><div class="g"><b>Basil</b><small>Basil · watered 4 Dec (2 days ago)</small></div><span class="pill go">Check</span></div>
+    </div>
+    <div class="sec">Coming up</div>
+    <div class="card">
+      <div class="pl"><div class="ph">🍃</div><div class="g"><b>Potato</b><small>Pothos</small></div><span class="pill soon">Wed 9 Dec</span></div>
+      <div class="pl"><div class="ph">🌵</div><div class="g"><b>Sid</b><small>Snake plant</small></div><span class="pill soon">Tue 15 Dec</span></div>
+    </div>
+    <div class="nav"><div class="on"><b>🌱</b>Today</div><div><b>🪴</b>Plants</div><div><b>📊</b>Stats</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-poke"><div class="label">2 · Poke the soil</div>
+  <div class="phone">
+    <div class="top"><span>‹ Today</span><span>Monty 🪴</span></div>
+    <div class="title center">Poke the soil</div>
+    <div class="small center">Push one finger in, about 2 cm (up to your first knuckle).</div>
+    <div class="finger"><div class="f"></div><div class="m">2 cm</div></div>
+    <div class="title center" style="font-size:17px">How does it feel?</div>
+    <div class="choice">
+      <div><span>🏜️</span>Dry<small>crumbly, not cool</small></div>
+      <div><span>🤏</span>Damp<small>cool, a bit sticky</small></div>
+      <div><span>💦</span>Wet<small>soggy, muddy</small></div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="small center">No finger? A wooden chopstick works too: if it comes out clean, it's dry.</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-skip"><div class="label">3 · Damp → skip</div>
+  <div class="phone">
+    <div class="top"><span>‹ Today</span><span>Monty 🪴</span></div>
+    <div style="flex:1"></div>
+    <div class="big">✋💧</div>
+    <div class="title center">Don't water yet!</div>
+    <div class="small center">The soil is still damp, so the roots have enough water. Watering now is the #1 way plants die.</div>
+    <div class="card small center">🗓️ I'll ask you again on <b style="color:var(--ink)">Tue 8 Dec</b></div>
+    <div class="card small center">🎉 That's <b style="color:var(--ink)">8</b> times you didn't overwater in the last 30 days</div>
+    <div style="flex:1"></div>
+    <div class="btn">OK, next plant →</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-plant"><div class="label">4 · Plant card</div>
+  <div class="phone">
+    <div class="top"><span>‹ Plants</span><span>✏️ Edit</span></div>
+    <div style="display:flex;gap:12px;align-items:center">
+      <div style="width:70px;height:70px;border-radius:18px;background:#E4F0DC;display:flex;align-items:center;justify-content:center;font-size:42px">🪴</div>
+      <div><div class="title">Monty</div><div class="small">Monstera · since Sep 2026</div><div class="small">☀️ bright, no direct sun</div></div>
+    </div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:6px">Learned rhythm</div>
+      <div style="font-size:15px"><b>Dry about every 8 days</b></div>
+      <div class="small">From your last 4 "dry" answers (gaps 8, 8, 7 days). The starting guess for Monstera was 7.</div>
+    </div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:8px">Recent checks</div>
+      <div class="dots"><span class="dot d">💧</span>6 Nov <span class="dot m">✋</span>12 Nov <span class="dot d">💧</span>14 Nov</div>
+      <div class="dots" style="margin-top:6px"><span class="dot d">💧</span>22 Nov <span class="dot d">💧</span>29 Nov <span class="dot m">✋</span>today</div>
+    </div>
+    <div class="card small">📓 <b style="color:var(--ink)">28 Nov</b> · new leaf unrolling! 🍃</div>
+    <div class="nav"><div><b>🌱</b>Today</div><div class="on"><b>🪴</b>Plants</div><div><b>📊</b>Stats</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-add"><div class="label">5 · Add a plant</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>New plant</span></div>
+    <div class="title">Add a plant</div>
+    <div class="field"><small>Name</small>Potato</div>
+    <div class="small">What kind? (sets the first check, then it learns)</div>
+    <div class="chips"><span class="chip">🪴 Monstera · 7d</span><span class="chip on">🍃 Pothos · 7d</span><span class="chip">🌵 Snake plant · 14d</span><span class="chip">🌵 Cactus · 21d</span><span class="chip">🌿 Herbs · 2d</span><span class="chip">❓ Other · 5d</span></div>
+    <div class="small">Light</div>
+    <div class="chips"><span class="chip">🌑 Low</span><span class="chip on">⛅ Bright, no sun</span><span class="chip">☀️ Sunny</span></div>
+    <div class="card"><div class="tog"><span>Pot has a hole at the bottom</span><span class="sw"></span></div></div>
+    <div style="flex:1"></div>
+    <div class="btn">📷 Add photo &amp; save</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-stats"><div class="label">6 · Stats</div>
+  <div class="phone">
+    <div class="title">Last 30 days</div>
+    <div class="stat"><div><b>19</b>checks</div><div><b>11</b>💧 watered</div><div><b>8</b>✋ skipped</div></div>
+    <div class="card small">✋ <b style="color:var(--ink)">8 skips</b> = 8 times the soil was still damp and you didn't overwater. Nice!</div>
+    <div class="grid">
+      <div class="tile"><div class="e">🪴</div><b>Monty</b>dry every ~8 days</div>
+      <div class="tile"><div class="e">🌿</div><b>Basil</b>dry every ~2 days</div>
+      <div class="tile"><div class="e">🍃</div><b>Potato</b>dry every ~6 days</div>
+      <div class="tile"><div class="e">🌵</div><b>Sid</b>dry every ~17 days</div>
+    </div>
+    <div class="nav"><div><b>🌱</b>Today</div><div><b>🪴</b>Plants</div><div class="on"><b>📊</b>Stats</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
