@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ask Grandma — screen mockups</title>
+<style>
+  :root{--bg:#FAF6EF;--ink:#2E2A24;--muted:#7D7466;--accent:#7B5EA7;--rec:#E2483D;--gold:#C9A227;--card:#fff;--line:#EAE2D4}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E7DDCC;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2E2A24;box-shadow:0 16px 40px rgba(46,42,36,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(46,42,36,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .p{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.p:last-child{border:none}
+  .av{width:48px;height:48px;border-radius:50%;background:#EFE6F7;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
+  .p .g{flex:1;min-width:0;font-size:13px}.p .g b{display:block;font-size:15px}.p .g small{color:var(--muted)}
+  .cnt{font-size:12px;font-weight:700;color:var(--accent);background:#EFE6F7;border-radius:999px;padding:5px 9px;white-space:nowrap}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 10px;border-radius:999px;border:2px solid var(--line);font-size:12px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#F3EDFA}
+  .q{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.q:last-child{border:none}
+  .box{width:22px;height:22px;border-radius:7px;border:2px solid var(--line);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800}
+  .box.on{background:var(--accent);border-color:var(--accent)}
+  .qcard{background:#fff;border-radius:22px;padding:20px 16px;text-align:center;box-shadow:0 8px 22px rgba(46,42,36,.12);border-top:8px solid var(--gold)}
+  .qcard b{display:block;font-size:20px;line-height:1.3;margin:8px 0}
+  .recb{width:84px;height:84px;border-radius:50%;margin:0 auto;background:var(--rec);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(226,72,61,.15)}
+  .recb i{width:28px;height:28px;border-radius:6px;background:#fff}
+  .wave{display:flex;align-items:center;gap:3px;height:40px;justify-content:center}.wave span{width:4px;border-radius:2px;background:var(--rec)}
+  .audio{display:flex;align-items:center;gap:10px;background:#F3EDFA;border-radius:14px;padding:10px 12px;font-size:13px}
+  .audio .pl{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+  .audio .w{flex:1;display:flex;align-items:center;gap:2px;height:24px}.audio .w span{flex:1;background:var(--accent);opacity:.5;border-radius:2px}
+  .book{background:#FFFDF8;border-radius:6px;box-shadow:0 6px 18px rgba(46,42,36,.15);padding:18px 16px;font-family:Georgia,"Times New Roman",serif;font-size:13px;line-height:1.55;border-left:6px solid var(--accent)}
+  .book h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-family:-apple-system,"Segoe UI",sans-serif;margin-bottom:4px}
+  .book h2{font-size:18px;margin-bottom:8px}
+  .book em{display:block;color:var(--muted);margin-bottom:6px}
+  .yn{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.yn:last-child{border:none}
+  .yn span:first-child{flex:1}
+  .y{font-size:11px;font-weight:800;border-radius:8px;padding:5px 8px}.y.yes{background:#E3F4E8;color:#1E8A4C}.y.no{background:#FBE9E7;color:#C0392B}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>👵 Ask Grandma — screen mockups (v1)</h1>
+<p class="sub">Question cards for your next call, voice or text answers, and a family storybook you can print.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-family"><div class="label">1 · Family</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>＋ Person</span></div>
+    <div class="title">Whose stories?</div>
+    <div class="card">
+      <div class="p"><div class="av">👵</div><div class="g"><b>Grandma Nura</b><small>Mum's mum · last call Thu 3 Dec</small></div><span class="cnt">9 stories</span></div>
+      <div class="p"><div class="av">👴</div><div class="g"><b>Grandpa Asan</b><small>Dad's dad · last call 22 Nov</small></div><span class="cnt">4 stories</span></div>
+      <div class="p"><div class="av">👩</div><div class="g"><b>Mum</b><small>last call yesterday</small></div><span class="cnt">2 stories</span></div>
+    </div>
+    <div class="card small">💡 Calling Grandpa Asan soon? It's been 2 weeks. Pick 3 questions before you call.</div>
+    <div style="flex:1"></div>
+    <div class="btn">📞 Prepare a call</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div class="on"><b>👪</b>Family</div><div><b>📖</b>Storybook</div><div><b>❓</b>Do you know?</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-pick"><div class="label">2 · Pick 3 questions</div>
+  <div class="phone">
+    <div class="top"><span>‹ Family</span><span>for Grandpa Asan 👴</span></div>
+    <div class="title">Pick 3 questions</div>
+    <div class="chips"><span class="chip">🧒 Childhood</span><span class="chip on">💼 First job</span><span class="chip">💞 Love story</span><span class="chip">⛈️ Hard times</span><span class="chip">🍲 Recipes</span><span class="chip">🎲 Surprise me</span></div>
+    <div class="card">
+      <div class="q"><span class="box on">✓</span><span>What was your very first job, and how much did it pay?</span></div>
+      <div class="q"><span class="box on">✓</span><span>Who was the best boss you ever had? Why?</span></div>
+      <div class="q"><span class="box"></span><span>What did you want to be when you were my age?</span></div>
+      <div class="q"><span class="box on">✓</span><span>What's a mistake at work that taught you something?</span></div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn">Ready: 3 questions →</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-call"><div class="label">3 · During the call</div>
+  <div class="phone">
+    <div class="top"><span>Question 1 of 3</span><span>👴 Grandpa Asan</span></div>
+    <div class="qcard">
+      <div class="small">💼 First job</div>
+      <b>What was your very first job, and how much did it pay?</b>
+      <div class="small">Follow-up idea: "What did you buy with your first pay?"</div>
+    </div>
+    <div class="wave"><span style="height:12px"></span><span style="height:26px"></span><span style="height:18px"></span><span style="height:34px"></span><span style="height:22px"></span><span style="height:30px"></span><span style="height:14px"></span><span style="height:28px"></span><span style="height:20px"></span><span style="height:36px"></span><span style="height:16px"></span><span style="height:24px"></span></div>
+    <div class="center" style="font-weight:800;font-variant-numeric:tabular-nums">● 02:41</div>
+    <div class="recb"><i></i></div>
+    <div class="small center">🔊 Call on speaker. <b style="color:var(--ink)">Ask first:</b> "Can I record this for our family book?"</div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">Next question →</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-answer"><div class="label">4 · Saved answer</div>
+  <div class="phone">
+    <div class="top"><span>‹ Grandpa Asan</span><span>✏️ Edit</span></div>
+    <div class="sec">💼 First job · Sun 6 Dec</div>
+    <div class="title" style="font-size:18px">What was your very first job, and how much did it pay?</div>
+    <div class="audio"><span class="pl">▶</span><div class="w"><span style="height:40%"></span><span style="height:80%"></span><span style="height:55%"></span><span style="height:90%"></span><span style="height:35%"></span><span style="height:70%"></span><span style="height:50%"></span><span style="height:85%"></span><span style="height:45%"></span><span style="height:65%"></span><span style="height:30%"></span><span style="height:75%"></span></div><span>4:12</span></div>
+    <div class="card" style="font-size:14px;line-height:1.5">"I was 15. I carried bricks at a building site all summer. I gave my first pay to my mother, and she bought me my first real shoes."<div class="small" style="margin-top:6px">✍️ Your short summary (optional)</div></div>
+    <div class="card small">📷 Add an old photo · 🏷️ Tag: <b style="color:var(--ink)">work, 1960s</b></div>
+    <div style="flex:1"></div>
+    <div class="btn">Add to storybook</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-storybook"><div class="label">5 · Storybook</div>
+  <div class="phone">
+    <div class="title">Our family storybook</div>
+    <div class="small">16 stories · 3 people · 6 chapters</div>
+    <div class="book">
+      <h3>Chapter 2 · First jobs</h3>
+      <h2>Bricks and new shoes</h2>
+      <em>Grandpa Asan, told on 6 December 2026</em>
+      "I was 15. I carried bricks at a building site all summer. I gave my first pay to my mother, and she bought me my first real shoes."
+    </div>
+    <div class="btn ghost">🖨️ Print / save as PDF</div>
+    <div class="nav"><div><b>👪</b>Family</div><div class="on"><b>📖</b>Storybook</div><div><b>❓</b>Do you know?</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-quiz"><div class="label">6 · Do you know?</div>
+  <div class="phone">
+    <div class="title">Do you know…? 🤔</div>
+    <div class="small">20 yes/no questions about your family. Inspired by the "Do You Know?" scale (Duke &amp; Fivush).</div>
+    <div class="card">
+      <div class="yn"><span>…where your grandparents grew up?</span><span class="y yes">YES</span></div>
+      <div class="yn"><span>…how your parents met?</span><span class="y yes">YES</span></div>
+      <div class="yn"><span>…what jobs your grandparents had when young?</span><span class="y yes">YES</span></div>
+      <div class="yn"><span>…about an illness or something terrible that happened in your family?</span><span class="y no">NO</span></div>
+    </div>
+    <div class="card small center"><b style="color:var(--ink);font-size:18px">13 / 20</b><br>Up from 9 in October. Each "no" is a question for your next call.</div>
+    <div class="nav"><div><b>👪</b>Family</div><div><b>📖</b>Storybook</div><div class="on"><b>❓</b>Do you know?</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

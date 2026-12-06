@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Doodle Daily — screen mockups</title>
+<style>
+  :root{--bg:#FBFAF6;--ink:#222;--muted:#77736A;--accent:#FF6B35;--blue:#3D5AFE;--card:#fff;--line:#ECE8DF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#ECE6DA;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #222;box-shadow:0 16px 40px rgba(0,0,0,.22);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .prompt{background:#fff;border-radius:20px;padding:20px 16px;text-align:center;border:3px dashed #222;transform:rotate(-1.5deg)}
+  .prompt .k{font-size:12px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+  .prompt b{display:block;font-size:26px;margin:8px 0;font-family:"Comic Sans MS","Chalkboard SE","Segoe Print",cursive}
+  .ring{width:180px;height:180px;border-radius:50%;margin:6px auto;background:conic-gradient(var(--accent) 0 35%,#F1ECE2 35% 100%);display:flex;align-items:center;justify-content:center}
+  .ring div{width:148px;height:148px;border-radius:50%;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .ring b{font-size:40px;font-variant-numeric:tabular-nums}
+  .tip{background:#FFF1E8;border-radius:14px;padding:10px 12px;font-size:13px}
+  .paper{background:#fff;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center}
+  .wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+  .wall span{aspect-ratio:1;border-radius:6px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+  .wall span svg{width:80%;height:80%}
+  .wall span.rest{background:#F1ECE2;font-size:14px}
+  .wall span.today{outline:3px solid var(--accent)}
+  .wall span i{position:absolute;left:3px;top:1px;font-size:8px;font-style:normal;color:var(--muted)}
+  .vs{display:flex;gap:10px}.vs>div{flex:1;text-align:center;font-size:12px;color:var(--muted)}
+  .vs .paper{height:150px;margin-bottom:6px}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  svg .s{fill:none;stroke:#222;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<h1>🎨 Doodle Daily — screen mockups (v1)</h1>
+<p class="sub">One random prompt, a 10-minute timer, any pencil. A wall of drawings shows how much you improve.</p>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="mug" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M14 18h26v24a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z M40 24h5a6 6 0 0 1 0 12h-5 M20 10c0-3 4-3 4-6 M30 10c0-3 4-3 4-6"/></symbol>
+    <symbol id="mugbad" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M16 16l24 3-2 28-20-1z M40 26c8 0 8 10 0 10"/></symbol>
+    <symbol id="shoe" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M8 40h44c2 0 2-6-2-7l-14-4-6-10h-8l-2 8H10c-3 0-3 13 0 13z M24 25l4 3 M28 21l4 3"/></symbol>
+    <symbol id="cloud" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M14 40a8 8 0 0 1 2-16 12 12 0 0 1 23-3 9 9 0 0 1 7 19z M24 30h.1 M34 30h.1 M26 35c3 2 6 2 8 0"/></symbol>
+    <symbol id="cat" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M16 22l4-10 6 7h8l6-7 4 10v14a14 14 0 0 1-28 0z M24 30h.1 M36 30h.1 M28 36h4 M10 34h8 M42 34h8"/></symbol>
+    <symbol id="plant" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M20 38h20l-3 14H23z M30 38V20 M30 28c-8 0-12-6-12-12 8 0 12 6 12 12 M30 24c6 0 10-5 10-10-6 0-10 5-10 10"/></symbol>
+    <symbol id="hand" viewBox="0 0 60 60"><path fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M20 50V28 M20 30V14a3 3 0 0 1 6 0v14 M26 26V10a3 3 0 0 1 6 0v16 M32 26V12a3 3 0 0 1 6 0v16 M38 28v-8a3 3 0 0 1 6 0v14c0 10-6 16-14 16h-6c-4 0-8-4-10-8l-6-10a3 3 0 0 1 5-3l5 6"/></symbol>
+  </defs>
+</svg>
+
+<div class="row">
+
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today's prompt</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>Day 30 🎉</span></div>
+    <div class="title">Today's prompt</div>
+    <div class="prompt"><div class="k">Day-30 special</div><b>Your mug (again!)</b><div class="small">Same prompt as your day 1. Let's see how far you've come.</div></div>
+    <div class="small center">Any pencil, any paper. 10 minutes. No erasing.</div>
+    <div style="flex:1"></div>
+    <div class="btn">✏️ Start 10 minutes</div>
+    <div class="btn ghost">🔀 Different prompt (1 left)</div>
+    <div class="small center">😴 Rest days used this week: 1 of 2</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div class="on"><b>✏️</b>Today</div><div><b>🖼️</b>Wall</div><div><b>📊</b>Progress</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-timer"><div class="label">2 · Drawing</div>
+  <div class="phone">
+    <div class="top"><span>Your mug (again!)</span><span>⏸</span></div>
+    <div style="flex:1"></div>
+    <div class="ring"><div><b>06:30</b><span class="small">left of 10:00</span></div></div>
+    <div class="tip">👀 <b>Tip:</b> look at the mug more than at your paper. Draw the shapes you <i>see</i>, not the ones you know.</div>
+    <div class="tip">🚫 No eraser today. Wobbly lines are part of it.</div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">I'm done early</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-photo"><div class="label">3 · Snap it</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Day 30</span></div>
+    <div class="title center">Time's up! 📸</div>
+    <div class="small center">Take a photo of your drawing</div>
+    <div class="paper" style="height:250px;transform:rotate(1deg)"><svg width="190" height="190"><use href="#mug"/></svg></div>
+    <div class="small center">✂️ Cropped and straightened automatically</div>
+    <div style="flex:1"></div>
+    <div class="btn">Put it on my wall</div>
+    <div class="btn ghost">Retake</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-wall"><div class="label">4 · My wall</div>
+  <div class="phone">
+    <div class="title">My wall</div>
+    <div class="small">7 Nov – 6 Dec · 26 drawings · 4 rest days</div>
+    <div class="wall">
+      <span><i>1</i><svg><use href="#mugbad"/></svg></span><span><i>2</i><svg><use href="#cloud"/></svg></span><span><i>3</i><svg><use href="#hand"/></svg></span><span><i>4</i><svg><use href="#plant"/></svg></span><span><i>5</i><svg><use href="#cat"/></svg></span><span class="rest">😴</span>
+      <span><i>7</i><svg><use href="#shoe"/></svg></span><span><i>8</i><svg><use href="#cloud"/></svg></span><span><i>9</i><svg><use href="#plant"/></svg></span><span><i>10</i><svg><use href="#hand"/></svg></span><span><i>11</i><svg><use href="#cat"/></svg></span><span><i>12</i><svg><use href="#mug"/></svg></span>
+      <span class="rest">😴</span><span><i>14</i><svg><use href="#shoe"/></svg></span><span><i>15</i><svg><use href="#cloud"/></svg></span><span><i>16</i><svg><use href="#plant"/></svg></span><span><i>17</i><svg><use href="#cat"/></svg></span><span><i>18</i><svg><use href="#hand"/></svg></span>
+      <span><i>19</i><svg><use href="#shoe"/></svg></span><span class="rest">😴</span><span><i>21</i><svg><use href="#cloud"/></svg></span><span><i>22</i><svg><use href="#plant"/></svg></span><span><i>23</i><svg><use href="#cat"/></svg></span><span><i>24</i><svg><use href="#hand"/></svg></span>
+      <span><i>25</i><svg><use href="#shoe"/></svg></span><span><i>26</i><svg><use href="#cloud"/></svg></span><span class="rest">😴</span><span><i>28</i><svg><use href="#plant"/></svg></span><span><i>29</i><svg><use href="#cat"/></svg></span><span class="today"><i>30</i><svg><use href="#mug"/></svg></span>
+    </div>
+    <div class="small center">Tap a drawing to see the prompt and date</div>
+    <div class="nav"><div><b>✏️</b>Today</div><div class="on"><b>🖼️</b>Wall</div><div><b>📊</b>Progress</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-then-now"><div class="label">5 · Then vs now</div>
+  <div class="phone">
+    <div class="title center">Day 1 vs Day 30</div>
+    <div class="small center">"Your mug"</div>
+    <div class="vs">
+      <div><div class="paper" style="transform:rotate(-2deg)"><svg width="110" height="110"><use href="#mugbad"/></svg></div>Sat 7 Nov</div>
+      <div><div class="paper" style="transform:rotate(2deg)"><svg width="110" height="110"><use href="#mug"/></svg></div>Today</div>
+    </div>
+    <div class="card small center">The handle, the steam, the rounded bottom: you're <b style="color:var(--ink)">looking</b> more carefully now. 👏</div>
+    <div style="flex:1"></div>
+    <div class="btn">Save as one image</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-progress"><div class="label">6 · Progress</div>
+  <div class="phone">
+    <div class="title">Progress</div>
+    <div class="stat"><div><b>26</b>drawings</div><div><b>4h 20m</b>drawing time</div><div><b>30</b>days</div></div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:6px">Favourite prompts</div>
+      <div class="small">🐱 Cats (5×) · ☁️ Clouds (5×) · 🪴 Plants (5×)</div>
+    </div>
+    <div class="card small">😴 Rest days are allowed: 2 a week. Missing a day never resets your progress, because your wall is still there.</div>
+    <div class="card small">🗓️ Next "then vs now": <b style="color:var(--ink)">Tue 5 Jan</b> (day 60)</div>
+    <div class="nav"><div><b>✏️</b>Today</div><div><b>🖼️</b>Wall</div><div class="on"><b>📊</b>Progress</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
