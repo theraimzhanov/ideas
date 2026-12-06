@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Closet Count — screen mockups</title>
+<style>
+  :root{--bg:#F7F5F2;--ink:#1D1B26;--muted:#6E6A7C;--accent:#1F6FEB;--accent2:#F25F5C;--ok:#2BA36B;--card:#fff;--line:#E6E2DC}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E4DFD8;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1D1B26;box-shadow:0 16px 40px rgba(29,27,38,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(29,27,38,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .it{background:#fff;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;color:var(--muted);border:2px solid transparent;position:relative;min-width:0}
+  .it .e{font-size:30px;display:block}.it b{display:block;font-size:12px;color:var(--ink);line-height:1.2}
+  .it.on{border-color:var(--accent);background:#EAF2FF}
+  .it.on:after{content:"✓";position:absolute;top:4px;right:6px;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;line-height:18px;font-weight:800}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 10px;border-radius:999px;border:2px solid var(--line);font-size:12px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#EAF2FF}
+  .big{font-size:56px;text-align:center}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .bar{height:10px;background:#EEE9E2;border-radius:999px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--accent)}
+  .li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.li:last-child{border:none}
+  .li .ph{width:42px;height:42px;border-radius:12px;background:#F1EEE9;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+  .li .g{flex:1;min-width:0;font-size:13px}.li .g b{display:block;font-size:14px}.li .g small{color:var(--muted)}
+  .mini{font-size:11px;font-weight:700;border-radius:10px;padding:6px 8px;background:#EAF2FF;color:var(--accent);white-space:nowrap}
+  .mini.r{background:#FDECEC;color:var(--accent2)}
+  .cal{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+  .cal span{height:20px;border-radius:5px;background:#EEE9E2;font-size:9px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+  .cal span.d{background:var(--ok);color:#fff}.cal span.t{background:var(--accent);color:#fff}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>👕 Closet Count — screen mockups (v1)</h1>
+<p class="sub">Tap what you wore today. See cost per wear, the clothes you forgot, and how much of your closet you really use.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today I wore…</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>⏱ 10 seconds</span></div>
+    <div class="title">What did you wear today?</div>
+    <div class="chips"><span class="chip on">Recent</span><span class="chip">Tops</span><span class="chip">Bottoms</span><span class="chip">Shoes</span><span class="chip">Outer</span></div>
+    <div class="grid">
+      <div class="it on"><span class="e">🧥</span><b>Blue hoodie</b></div>
+      <div class="it"><span class="e">👕</span><b>White tee</b></div>
+      <div class="it"><span class="e">👔</span><b>Check shirt</b></div>
+      <div class="it on"><span class="e">👖</span><b>Black jeans</b></div>
+      <div class="it"><span class="e">👖</span><b>Blue jeans</b></div>
+      <div class="it"><span class="e">🩳</span><b>Gym shorts</b></div>
+      <div class="it on"><span class="e">👟</span><b>White sneakers</b></div>
+      <div class="it"><span class="e">🥾</span><b>Boots</b></div>
+      <div class="it on"><span class="e">🧥</span><b>Denim jacket</b></div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn">Save today's outfit (4)</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div class="on"><b>👕</b>Today</div><div><b>🚪</b>Closet</div><div><b>🎯</b>Challenge</div><div><b>📊</b>Stats</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-closet"><div class="label">2 · My closet</div>
+  <div class="phone">
+    <div class="top"><span>41 items</span><span>＋ Add</span></div>
+    <div class="title">My closet</div>
+    <div class="chips"><span class="chip">All</span><span class="chip on">Outer</span><span class="chip">Tops</span><span class="chip">Bottoms</span><span class="chip">Shoes</span></div>
+    <div class="small">Sorted by cost per wear (lowest = best value)</div>
+    <div class="card">
+      <div class="li"><div class="ph">🧥</div><div class="g"><b>Blue hoodie</b><small>$35 · worn 58×</small></div><span class="mini">$0.60</span></div>
+      <div class="li"><div class="ph">🧥</div><div class="g"><b>Denim jacket</b><small>$60 · worn 12×</small></div><span class="mini">$5.00</span></div>
+      <div class="li"><div class="ph">🧥</div><div class="g"><b>Rain jacket</b><small>$45 · worn 6×</small></div><span class="mini">$7.50</span></div>
+      <div class="li"><div class="ph">🧥</div><div class="g"><b>Wool coat</b><small>$120 · worn 4×</small></div><span class="mini r">$30.00</span></div>
+    </div>
+    <div class="nav"><div><b>👕</b>Today</div><div class="on"><b>🚪</b>Closet</div><div><b>🎯</b>Challenge</div><div><b>📊</b>Stats</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="3-item"><div class="label">3 · Item</div>
+  <div class="phone">
+    <div class="top"><span>‹ Closet</span><span>✏️ Edit</span></div>
+    <div class="big" style="font-size:72px">🧥</div>
+    <div class="title center">Denim jacket</div>
+    <div class="small center">Bought Sep 2026 · $60</div>
+    <div class="stat"><div><b>12</b>wears</div><div><b>$5.00</b>per wear</div><div><b>Today</b>last worn</div></div>
+    <div class="card">
+      <div class="sec">Goal: under $2 per wear</div>
+      <div class="bar"><i style="width:40%"></i></div>
+      <div class="small" style="margin-top:6px">12 of 30 wears · <b style="color:var(--ink)">18 more</b> and it costs under $2 each time.</div>
+    </div>
+    <div class="card small">📅 Worn today ✓ · before that: Wed 2 Dec</div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">Move to donate / sell pile</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-forgotten"><div class="label">4 · Forgotten clothes</div>
+  <div class="phone">
+    <div class="title">Forgotten clothes 🕸️</div>
+    <div class="small">Not worn in 60+ days. Give each one a chance, or let it go.</div>
+    <div class="card">
+      <div class="li"><div class="ph">👗</div><div class="g"><b>Red dress</b><small>last worn 14 Aug · $40</small></div></div>
+      <div class="li"><div class="ph">👔</div><div class="g"><b>Striped shirt</b><small>never worn · $28</small></div></div>
+      <div class="li"><div class="ph">👞</div><div class="g"><b>Formal shoes</b><small>last worn 3 Sep · $55</small></div></div>
+      <div class="li"><div class="ph">🧣</div><div class="g"><b>Green scarf</b><small>never worn · $15</small></div></div>
+    </div>
+    <div class="small center">+ 10 more · 14 forgotten in total</div>
+    <div class="btn">👀 Wear one this week</div>
+    <div class="btn ghost">🎁 Donate / sell pile (3)</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div><b>👕</b>Today</div><div class="on"><b>🚪</b>Closet</div><div><b>🎯</b>Challenge</div><div><b>📊</b>Stats</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-challenge"><div class="label">5 · Shop your closet</div>
+  <div class="phone">
+    <div class="title">Shop your closet 🛍️</div>
+    <div class="small">30 days: no new clothes. Rediscover what you already have.</div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:8px">Day 12 of 30</div>
+      <div class="cal">
+        <span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d">6</span><span class="d">7</span><span class="d">8</span><span class="d">9</span><span class="d">10</span>
+        <span class="d">11</span><span class="t">12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+        <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+      </div>
+    </div>
+    <div class="stat"><div><b>0</b>new clothes</div><div><b>19</b>different items worn</div><div><b>4</b>forgotten ones rescued</div></div>
+    <div class="card small">💡 Today's idea: wear the <b style="color:var(--ink)">green scarf</b> with your denim jacket.</div>
+    <div class="nav"><div><b>👕</b>Today</div><div><b>🚪</b>Closet</div><div class="on"><b>🎯</b>Challenge</div><div><b>📊</b>Stats</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-stats"><div class="label">6 · Stats</div>
+  <div class="phone">
+    <div class="title">Your closet in numbers</div>
+    <div class="card">
+      <div class="sec">Worn in the last 60 days</div>
+      <div style="font-size:30px;font-weight:900;margin-top:4px">27 <span class="small" style="font-size:14px;font-weight:400">of 41 items · 66%</span></div>
+      <div class="bar"><i style="width:66%"></i></div>
+      <div class="small" style="margin-top:6px">14 items (34%) are sleeping. That's about a third, like in the surveys, but this is <b style="color:var(--ink)">your own</b> number.</div>
+    </div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:4px">Most worn</div>
+      <div class="li"><div class="ph">🧥</div><div class="g"><b>Blue hoodie</b><small>58 wears</small></div><span class="mini">$0.60</span></div>
+      <div class="li"><div class="ph">👖</div><div class="g"><b>Black jeans</b><small>51 wears</small></div><span class="mini">$0.98</span></div>
+    </div>
+    <div class="nav"><div><b>👕</b>Today</div><div><b>🚪</b>Closet</div><div><b>🎯</b>Challenge</div><div class="on"><b>📊</b>Stats</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kind Deck — screen mockups</title>
+<style>
+  :root{--bg:#FFF6F3;--ink:#2A1E2E;--muted:#7C6B78;--accent:#E8577E;--gold:#F2B84B;--ok:#2BA36B;--card:#fff;--line:#F3DDE2}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F6D9DF;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2A1E2E;box-shadow:0 16px 40px rgba(42,30,46,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:13px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--muted);border:2px solid var(--line)}
+  .btn.ok{background:var(--ok)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(42,30,46,.06)}
+  .sec{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .deck{position:relative;height:250px;margin:6px auto 0;width:180px}
+  .deck div{position:absolute;inset:0;border-radius:20px;background:repeating-linear-gradient(45deg,#E8577E 0 12px,#EC6F90 12px 24px);border:6px solid #fff;box-shadow:0 8px 20px rgba(232,87,126,.3)}
+  .deck div:nth-child(1){transform:rotate(-7deg)}.deck div:nth-child(2){transform:rotate(5deg)}
+  .deck div:nth-child(3){display:flex;align-items:center;justify-content:center;font-size:56px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.chip{padding:7px 10px;border-radius:999px;border:2px solid var(--line);font-size:12px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#FDEBF0}
+  .kcard{background:#fff;border-radius:22px;padding:22px 18px;box-shadow:0 10px 26px rgba(42,30,46,.12);border-top:10px solid var(--gold);text-align:center;display:flex;flex-direction:column;gap:10px}
+  .kcard .e{font-size:52px}.kcard b{font-size:20px;line-height:1.25}
+  .tag{align-self:center;font-size:12px;font-weight:700;color:#9A6B00;background:#FFF2D6;border-radius:999px;padding:5px 10px}
+  .field{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;min-height:70px}
+  .moods{display:flex;gap:8px;justify-content:center}.moods span{width:48px;height:48px;border-radius:14px;background:#fff;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:26px}.moods span.on{border-color:var(--accent);background:#FDEBF0}
+  .li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.li:last-child{border:none}
+  .ck{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff}
+  .ck.d{background:var(--ok);border-color:var(--ok)}
+  .li .g{flex:1;min-width:0}.li .g small{display:block;color:var(--muted);font-size:11px}
+  .prog{display:flex;gap:6px}.prog span{flex:1;height:10px;border-radius:999px;background:#F3DDE2}.prog span.d{background:var(--accent)}
+  .j{background:#fff;border-radius:14px;padding:10px 12px;font-size:13px}.j b{display:block;font-size:14px}.j small{color:var(--muted)}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:9px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .hb{display:flex;align-items:center;gap:8px;font-size:12px;margin:6px 0}.hb span:first-child{width:96px;flex-shrink:0}.hb i{display:block;height:12px;border-radius:999px;background:var(--accent)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🤝 Kind Deck — screen mockups (v1)</h1>
+<p class="sub">Draw one card a day, or play a weekly Kindness Day: 5 small kind acts on one day.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-draw"><div class="label">1 · Draw a card</div>
+  <div class="phone">
+    <div class="top"><span>Sun, 6 Dec</span><span>💛 9 this week</span></div>
+    <div class="title center">Today's kind act</div>
+    <div class="small center">Who do you want to be kind to?</div>
+    <div class="chips"><span class="chip on">💛 Close people</span><span class="chip">🙂 Strangers</span><span class="chip">🌍 Planet</span><span class="chip">🎲 Any</span></div>
+    <div class="deck"><div></div><div></div><div>🤝</div></div>
+    <div style="flex:1"></div>
+    <div class="btn">Tap to draw a card</div>
+    <div style="height:58px"></div>
+    <div class="nav"><div class="on"><b>🃏</b>Draw</div><div><b>☀️</b>Kindness Day</div><div><b>📔</b>Journal</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-card"><div class="label">2 · Your card</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>2 redraws left</span></div>
+    <div style="flex:1"></div>
+    <div class="kcard">
+      <span class="tag">💛 Close people · ~2 min</span>
+      <div class="e">💬</div>
+      <b>Text a friend one thing you really admire about them.</b>
+      <div class="small">Be specific: "the way you…" is better than "you're great".</div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn ok">✓ I did it!</div>
+    <div class="btn ghost">↻ Draw another</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-reflect"><div class="label">3 · How did it go?</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>💬 Text a friend…</span></div>
+    <div style="font-size:52px;text-align:center">🎉</div>
+    <div class="title center">Nice one!</div>
+    <div class="small center">How do you feel now?</div>
+    <div class="moods"><span>😐</span><span>🙂</span><span class="on">😊</span><span>🥹</span></div>
+    <div class="small">One line for your journal (optional)</div>
+    <div class="field">Told Aida her drawings always make me smile. She replied with 10 hearts 😄</div>
+    <div style="flex:1"></div>
+    <div class="btn">Save to journal</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-kindness-day"><div class="label">4 · Kindness Day</div>
+  <div class="phone">
+    <div class="title">☀️ Kindness Day</div>
+    <div class="small">5 acts on one day, once a week. In one study, this boosted happiness more than spreading 5 acts over the week.</div>
+    <div class="prog"><span class="d"></span><span class="d"></span><span class="d"></span><span></span><span></span></div>
+    <div class="small"><b style="color:var(--ink)">3 of 5</b> done today</div>
+    <div class="card">
+      <div class="li"><span class="ck d">✓</span><div class="g">Text a friend what you admire<small>💛 close people</small></div></div>
+      <div class="li"><span class="ck d">✓</span><div class="g">Make tea for your flatmate<small>💛 close people</small></div></div>
+      <div class="li"><span class="ck d">✓</span><div class="g">Thank the cleaner or the bus driver by name<small>🙂 strangers</small></div></div>
+      <div class="li"><span class="ck"></span><div class="g">Share your notes with a classmate<small>🙂 strangers</small></div></div>
+      <div class="li"><span class="ck"></span><div class="g">Call grandma, just to chat<small>💛 close people</small></div></div>
+    </div>
+    <div class="nav"><div><b>🃏</b>Draw</div><div class="on"><b>☀️</b>Kindness Day</div><div><b>📔</b>Journal</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-journal"><div class="label">5 · Journal</div>
+  <div class="phone">
+    <div class="title">Kindness journal</div>
+    <div class="small">Only on this phone.</div>
+    <div class="j"><b>💬 Text a friend what you admire</b>Told Aida her drawings always make me smile. She replied with 10 hearts 😄<br><small>Today · 😊</small></div>
+    <div class="j"><b>🍵 Make tea for your flatmate</b>He was stressed about his exam. We talked for 20 min.<br><small>Today · 🥹</small></div>
+    <div class="j"><b>🌍 Pick up 5 pieces of litter</b>Took 3 minutes on the way to class.<br><small>Thu 3 Dec · 🙂</small></div>
+    <div class="nav"><div><b>🃏</b>Draw</div><div><b>☀️</b>Kindness Day</div><div class="on"><b>📔</b>Journal</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-week"><div class="label">6 · This week</div>
+  <div class="phone">
+    <div class="title">This week 💛</div>
+    <div class="stat"><div><b>9</b>kind acts</div><div><b>3/5</b>Kindness Day today</div><div><b>😊</b>most common mood</div></div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:4px">Who you were kind to</div>
+      <div class="hb"><span>💛 Close people</span><i style="width:100px"></i><span>5</span></div>
+      <div class="hb"><span>🙂 Strangers</span><i style="width:60px"></i><span>3</span></div>
+      <div class="hb"><span>🌍 Planet</span><i style="width:20px"></i><span>1</span></div>
+    </div>
+    <div class="card small">💡 In a study with university students, kindness to <b style="color:var(--ink)">close people</b> gave the biggest wellbeing boost. Nice balance!</div>
+    <div class="nav"><div><b>🃏</b>Draw</div><div><b>☀️</b>Kindness Day</div><div class="on"><b>📔</b>Journal</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
