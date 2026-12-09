@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Layer Up — screen mockups</title>
+<style>
+  :root{--bg:#F2F6FB;--ink:#16202E;--muted:#657186;--accent:#2563EB;--cold:#3B82F6;--ok:#16A34A;--warm:#F97316;--line:#DFE6EF;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D8E1EC;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #16202E;box-shadow:0 16px 40px rgba(22,32,46,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(22,32,46,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .hero{background:linear-gradient(160deg,#BFDBFE,#E0E7FF);border-radius:22px;padding:12px;display:flex;align-items:center;gap:6px}
+  .hero .w{flex:1}.hero .w b{display:block;font-size:40px;line-height:1}.hero .w span{font-size:12px;color:#334155}
+  .out{font-size:22px;font-weight:800}
+  .times{display:flex;gap:8px}.times div{flex:1;background:#fff;border-radius:12px;padding:8px;text-align:center;font-size:12px;color:var(--muted)}.times b{display:block;font-size:18px;color:var(--ink)}
+  .times .c{outline:2px solid var(--cold)}
+  .rain{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.4}
+  .rain span{font-size:28px}
+  .um{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;font-size:28px;text-align:center}
+  .um i{font-style:normal;opacity:.25}.um i.r{opacity:1}
+  .rate{display:flex;flex-direction:column;gap:8px}.rate div{border-radius:16px;padding:14px;font-size:16px;font-weight:800;display:flex;align-items:center;gap:10px;background:#fff;border:3px solid var(--line)}
+  .rate div span{font-size:26px}.rate .on{border-color:var(--ok);background:#F0FDF4}
+  .five{display:flex;justify-content:space-between}.five div{width:48px;background:#fff;border-radius:12px;padding:8px 2px;text-align:center;font-size:11px;color:var(--muted)}
+  .five b{display:block;font-size:14px;color:var(--ink)}.five .e{font-size:24px;display:block;margin:4px 0}
+  .field{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.field:last-child{border:none}
+  .tog{width:38px;height:22px;border-radius:999px;background:#CBD5E1;position:relative;flex-shrink:0}.tog::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🧥 Layer Up — screen mockups (v1)</h1>
+<p class="sub">Forecast → one outfit for the times you're outside. It learns your own "cold line" (here 11 °C instead of 8 °C, offset +3). Forecast data: Open-Meteo.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec · 7:30</span><span>📍 My city</span></div>
+    <div class="hero">
+      <svg width="120" height="150" viewBox="0 0 120 150">
+        <circle cx="60" cy="24" r="15" fill="#F4D2B5"/>
+        <path d="M44 18 q16 -22 32 0 l0 -4 q-16 -16 -32 0z" fill="#DC2626"/><circle cx="60" cy="4" r="5" fill="#FCA5A5"/>
+        <rect x="47" y="38" width="26" height="8" rx="3" fill="#F59E0B"/>
+        <path d="M32 46 h56 l8 70 h-72z" fill="#1E3A8A"/>
+        <path d="M32 50 l-12 52 h10 l10 -38z M88 50 l12 52 h-10 l-10 -38z" fill="#1E3A8A"/>
+        <line x1="60" y1="48" x2="60" y2="114" stroke="#93C5FD" stroke-width="2"/>
+        <g fill="#93C5FD"><circle cx="66" cy="62" r="2.5"/><circle cx="66" cy="78" r="2.5"/><circle cx="66" cy="94" r="2.5"/></g>
+        <rect x="42" y="116" width="14" height="28" rx="4" fill="#334155"/><rect x="64" y="116" width="14" height="28" rx="4" fill="#334155"/>
+      </svg>
+      <div class="w"><span>feels like</span><b>6°</b><span>at 8:00 (coldest)</span><div class="out" style="margin-top:8px">Coat + hat</div></div>
+    </div>
+    <div class="times"><div class="c">8:00 · walk<b>6°</b>feels like</div><div>13:00<b>11°</b>inside</div><div>17:30 · walk<b>9°</b>feels like</div></div>
+    <div class="rain"><span>🌂</span><div><b>Small umbrella in your bag</b><br>30%: rain on about <b>3 of 10</b> days like this.</div></div>
+    <div class="card small" style="color:var(--ink)">💡 Most people would wear a jacket today. <b>You</b> get cold earlier, so: coat. <span style="color:var(--accent);font-weight:700">Why?</span></div>
+    <div class="nav"><div class="on"><b>🧥</b>Today</div><div><b>📈</b>Me</div><div><b>📅</b>5 days</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-rain"><div class="label">2 · What does 30% mean?</div>
+  <div class="phone">
+    <div class="top"><span>‹ Today</span><span>Rain</span></div>
+    <div class="title">"30% chance of rain"</div>
+    <div class="card" style="font-size:14px;line-height:1.5">Imagine <b>10 days</b> with weather just like today.<br>On about <b>3</b> of them, it rains in your city.</div>
+    <div class="card"><div class="um"><i class="r">🌧️</i><i class="r">🌧️</i><i class="r">🌧️</i><i>☁️</i><i>☁️</i><i>☁️</i><i>☁️</i><i>☁️</i><i>☁️</i><i>☁️</i></div></div>
+    <div class="card" style="font-size:13px;line-height:1.5">❌ It does <b>not</b> mean "rain for 30% of the day".<br>❌ It does <b>not</b> mean "30% of the city gets rain".</div>
+    <div class="sec">My umbrella rule</div>
+    <div class="card">
+      <div class="field"><span>50% or more</span><b>☂️ Take an umbrella</b></div>
+      <div class="field"><span>20–49%</span><b>🌂 Small one in your bag</b></div>
+      <div class="field"><span>under 20%</span><b>🙂 Leave it</b></div>
+    </div>
+  </div></div>
+
+  <div class="wrap" data-name="3-evening"><div class="label">3 · Evening check</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec · 21:00</span><span>1 tap</span></div>
+    <div class="title">How was today?</div>
+    <div class="card" style="font-size:14px;line-height:1.5">You wore a <b>coat + hat</b>.<br>It felt like <b>6 °C</b> this morning and <b>9 °C</b> this evening.</div>
+    <div class="rate">
+      <div><span>🥶</span>Too cold</div>
+      <div class="on"><span>🙂</span>Just right ✓</div>
+      <div><span>🥵</span>Too warm</div>
+    </div>
+    <div class="small">Wore something else? <b style="color:var(--accent)">Change outfit</b> · Ill or wet today? <b style="color:var(--accent)">Skip</b></div>
+    <div style="flex:1"></div>
+    <div class="card small center" style="color:var(--ink)">✓ 14 answers so far. Your line moves at most 1 °C a week.</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-me"><div class="label">4 · Why this outfit?</div>
+  <div class="phone">
+    <div class="top"><span>Last 14 answers</span><span>offset +3 °C</span></div>
+    <div class="title">You get cold earlier</div>
+    <div class="card"><svg width="248" height="150" viewBox="0 0 248 150">
+      <line x1="10" y1="120" x2="240" y2="120" stroke="#CBD5E1"/>
+      <g font-size="9" fill="#657186"><text x="10" y="136">0°</text><text x="62" y="136">4°</text><text x="114" y="136">8°</text><text x="166" y="136">12°</text><text x="218" y="136">16°</text></g>
+      <line x1="114" y1="14" x2="114" y2="120" stroke="#94A3B8" stroke-dasharray="4 3"/><text x="80" y="12" font-size="9" fill="#657186">most people 8°</text>
+      <line x1="153" y1="14" x2="153" y2="120" stroke="#2563EB" stroke-width="2"/><text x="157" y="24" font-size="10" font-weight="700" fill="#2563EB">you 11°</text>
+      <g fill="#3B82F6"><circle cx="127" cy="40" r="6"/><circle cx="140" cy="52" r="6"/><circle cx="146" cy="36" r="6"/><circle cx="166" cy="46" r="6"/></g>
+      <g fill="#16A34A"><circle cx="88" cy="74" r="6"/><circle cx="101" cy="86" r="6"/><circle cx="62" cy="70" r="6"/><circle cx="75" cy="92" r="6"/><circle cx="192" cy="80" r="6"/><circle cx="179" cy="66" r="6"/><circle cx="205" cy="92" r="6"/><circle cx="49" cy="84" r="6"/></g>
+      <g fill="#F97316"><circle cx="218" cy="104" r="6"/><circle cx="231" cy="96" r="6"/></g>
+    </svg>
+    <div style="display:flex;gap:12px;font-size:11px;color:var(--muted);margin-top:4px"><span>🔵 too cold 4</span><span>🟢 just right 8</span><span>🟠 too warm 2</span></div></div>
+    <div class="card" style="font-size:13px;line-height:1.5">You said <b>"too cold" 4 times</b> between 9 and 12 °C in a hoodie or jacket. So all your outfit lines move up by <b>3 °C</b>.</div>
+    <div class="card">
+      <div class="field"><span>Coat + hat</span><b>below 7 °C</b></div>
+      <div class="field"><span>Jacket</span><b>7–14 °C</b></div>
+      <div class="field"><span>Hoodie</span><b>14–19 °C</b></div>
+    </div>
+    <div class="nav"><div><b>🧥</b>Today</div><div class="on"><b>📈</b>Me</div><div><b>📅</b>5 days</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-five-days"><div class="label">5 · Next 5 days</div>
+  <div class="phone">
+    <div class="top"><span>10 – 14 Dec</span><span>at 8:00, feels like</span></div>
+    <div class="title">Next 5 days</div>
+    <div class="five">
+      <div>Thu<span class="e">🧥</span><b>5°</b>coat</div>
+      <div>Fri<span class="e">🧥</span><b>3°</b>coat</div>
+      <div>Sat<span class="e">🧥</span><b>-1°</b>coat</div>
+      <div>Sun<span class="e">🧥</span><b>2°</b>coat</div>
+      <div>Mon<span class="e">🧥</span><b>8°</b>jacket</div>
+    </div>
+    <div class="five">
+      <div><b>10%</b>🙂</div><div><b>60%</b>☂️</div><div><b>40%</b>🌂</div><div><b>5%</b>🙂</div><div><b>20%</b>🌂</div>
+    </div>
+    <div class="card" style="font-size:13px;line-height:1.5">☂️ <b>Friday</b>: rain on about 6 of 10 days like this. Take an umbrella.<br>🧤 <b>Saturday</b>: below 0 °C, add gloves.</div>
+    <div class="small">Forecast, not a promise. Data: Open-Meteo (CC BY 4.0).</div>
+    <div class="nav"><div><b>🧥</b>Today</div><div><b>📈</b>Me</div><div class="on"><b>📅</b>5 days</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-settings"><div class="label">6 · Settings</div>
+  <div class="phone">
+    <div class="title">⚙️ Settings</div>
+    <div class="card">
+      <div class="field"><span>📍 City</span><b>My city</b></div>
+      <div class="field"><span>🚶 Outside at</span><b>8:00 · 17:30</b></div>
+      <div class="field"><span>🚲 I bike (wind counts more)</span><span class="tog"></span></div>
+      <div class="field"><span>🌙 Evening check</span><b>21:00</b></div>
+    </div>
+    <div class="sec">My cold line</div>
+    <div class="card">
+      <div class="field"><span>Learned offset</span><b>+3 °C</b></div>
+      <div class="field"><span>Reset learning</span><b style="color:var(--accent)">Reset</b></div>
+    </div>
+    <div class="small">Only your city is saved, not your exact location. Severe weather? Check your official weather service.</div>
+    <div class="nav"><div><b>🧥</b>Today</div><div><b>📈</b>Me</div><div><b>📅</b>5 days</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

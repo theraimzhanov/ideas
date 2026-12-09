@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Admin Hour — screen mockups</title>
+<style>
+  :root{--bg:#F4F6FA;--ink:#1B2333;--muted:#6B7385;--accent:#4338CA;--urg:#DC2626;--soon:#D97706;--ok:#16A34A;--hp:#E11D48;--line:#E2E6EE;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCE0EA;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1B2333;box-shadow:0 16px 40px rgba(27,35,51,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .phone.dark{background:#1B1F3B;color:#fff}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .dark .top{color:#A5ABCB}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .dark .small{color:#A5ABCB}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:6px 12px;box-shadow:0 2px 8px rgba(27,35,51,.07);color:var(--ink)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .t{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.25}.t:last-child{border:none}
+  .t .g{flex:1;font-weight:700}.t .g small{display:block;font-weight:400;font-size:10.5px;color:var(--muted)}
+  .t .m{font-size:11px;color:var(--muted);white-space:nowrap}
+  .tag{min-width:50px;text-align:center;font-size:10px;font-weight:800;border-radius:999px;padding:2px 7px;color:#fff;white-space:nowrap}
+  .tag.u{background:var(--urg)}.tag.s{background:var(--soon)}.tag.n{background:#94A3B8}
+  .next{background:var(--accent);color:#fff;border-radius:16px;padding:11px 14px;display:flex;align-items:center;gap:10px;font-size:13px}
+  .next b{font-size:15px;display:block}
+  .field{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.field:last-child{border:none}
+  .input{background:#fff;border:2px solid var(--accent);border-radius:12px;padding:12px;font-size:15px;font-weight:600}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:700;background:#fff;border:2px solid var(--line)}
+  .chips span.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .boss{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .hpbar{width:100%;height:16px;border-radius:9px;background:#3A3F66;overflow:hidden}.hpbar i{display:block;height:100%;background:linear-gradient(90deg,#FB7185,var(--hp));border-radius:9px}
+  .hp{display:flex;justify-content:space-between;width:100%;font-size:12px;font-weight:800}
+  .q{display:flex;align-items:center;gap:10px;background:#272C52;border-radius:12px;padding:10px;font-size:13px}
+  .q .ck{width:24px;height:24px;border-radius:7px;border:2px solid #6C72A8;flex-shrink:0;position:relative}
+  .q.done{opacity:.6}.q.done .ck{background:var(--ok);border-color:var(--ok)}.q.done .ck::after{content:"✓";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
+  .q.now{background:#3B3F8F;outline:2px solid #818CF8}
+  .q .g{flex:1;font-weight:700}.q .g small{display:block;font-weight:400;color:#A5ABCB;font-size:11px}
+  .q .m{font-size:12px;font-weight:800;color:#FDA4AF}
+  .timer{font-size:34px;font-weight:800;text-align:center}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#272C52;border-radius:14px;padding:10px 6px;text-align:center}
+  .stat b{display:block;font-size:22px}.stat small{font-size:11px;color:#A5ABCB}
+  .hit{position:absolute;font-size:22px;font-weight:900;color:#FDE047}
+  .tog{width:38px;height:22px;border-radius:999px;background:var(--accent);position:relative;flex-shrink:0}.tog::after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>📋 Admin Hour — screen mockups (v1)</h1>
+<p class="sub">Every boring task in one stack; one 30-minute "boss fight" a week (Sunday 18:00). Reminders only when a deadline is 3 days away.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-stack"><div class="label">1 · The stack</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>9 tasks · 2 h</span></div>
+    <div class="title">📋 My admin stack</div>
+    <div class="next"><span style="font-size:24px">⚔️</span><div><b>Admin Hour: Sun 18:00</b>30 min · 3 tasks planned</div></div>
+    <div class="card">
+      <div class="t"><span class="tag u">3 days</span><div class="g">Return library book<small>by Sat 12 Dec</small></div><span class="m">10 min</span></div>
+      <div class="t"><span class="tag s">5 days</span><div class="g">Pay phone bill (€12)<small>by 14 Dec · monthly</small></div><span class="m">5 min</span></div>
+      <div class="t"><span class="tag s">7 days</span><div class="g">Cancel music free trial<small>by 16 Dec</small></div><span class="m">5 min</span></div>
+      <div class="t"><span class="tag s">11 days</span><div class="g">Scholarship form<small>by 20 Dec · 2 parts</small></div><span class="m">40 min</span></div>
+      <div class="t"><span class="tag n">22 days</span><div class="g">Update CV<small>internship · by 31 Dec</small></div><span class="m">30 min</span></div>
+      <div class="t"><span class="tag n">23 days</span><div class="g">Pay rent (€250)<small>1 Jan · monthly</small></div><span class="m">5 min</span></div>
+      <div class="t"><span class="tag n">37 days</span><div class="g">Renew student card<small>by 15 Jan · yearly</small></div><span class="m">10 min</span></div>
+      <div class="t"><span class="tag n">no date</span><div class="g">Dentist + insurance form<small>2 tasks</small></div><span class="m">15 min</span></div>
+    </div>
+    <div class="nav"><div class="on"><b>📋</b>Stack</div><div><b>⚔️</b>Admin Hour</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-add"><div class="label">2 · Quick add</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Add a task</span></div>
+    <div class="title">Get it out of your head</div>
+    <div class="input">Cancel music free trial</div>
+    <div class="sec">Deadline</div>
+    <div class="chips"><span>none</span><span>this week</span><span class="on">📅 Wed 16 Dec</span></div>
+    <div class="sec">How long?</div>
+    <div class="chips"><span class="on">5 min</span><span>10 min</span><span>20 min</span><span>40 min</span></div>
+    <div class="sec">Repeat</div>
+    <div class="chips"><span class="on">no</span><span>monthly</span><span>yearly</span></div>
+    <div style="flex:1"></div>
+    <div class="small">⚠️ Don't type card numbers, passwords or ID numbers here.</div>
+    <div class="btn">Add to stack</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-boss"><div class="label">3 · Admin Hour starts</div>
+  <div class="phone dark">
+    <div class="top"><span>Sun 13 Dec · 18:00</span><span>⚔️ week 4</span></div>
+    <div class="title center">The Paper Pile appears!</div>
+    <div class="boss"><svg width="170" height="150" viewBox="0 0 170 150">
+      <rect x="35" y="40" width="100" height="100" rx="10" fill="#F8FAFC" transform="rotate(-5 85 90)"/>
+      <rect x="30" y="30" width="110" height="105" rx="10" fill="#E2E8F0" transform="rotate(4 85 82)"/>
+      <rect x="32" y="26" width="106" height="110" rx="10" fill="#fff"/>
+      <g stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"><line x1="48" y1="100" x2="122" y2="100"/><line x1="48" y1="114" x2="108" y2="114"/></g>
+      <circle cx="66" cy="60" r="11" fill="#1B1F3B"/><circle cx="104" cy="60" r="11" fill="#1B1F3B"/><circle cx="69" cy="57" r="3" fill="#fff"/><circle cx="107" cy="57" r="3" fill="#fff"/>
+      <path d="M54 44 l20 8 M116 44 l-20 8" stroke="#1B1F3B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M66 84 q19 -12 38 0" stroke="#1B1F3B" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M20 70 l12 6 M150 70 l-12 6" stroke="#E11D48" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+      <div class="hp"><span>❤️ 30 / 30</span><span>= 30 minutes</span></div><div class="hpbar"><i style="width:100%"></i></div></div>
+    <div class="sec" style="color:#A5ABCB">Tonight's 3 tasks</div>
+    <div class="q"><span class="ck"></span><div class="g">Pay phone bill (€12)<small>due 14 Dec</small></div><span class="m">−5</span></div>
+    <div class="q"><span class="ck"></span><div class="g">Cancel music free trial<small>due 16 Dec</small></div><span class="m">−5</span></div>
+    <div class="q"><span class="ck"></span><div class="g">Scholarship form, part 1 of 2<small>due 20 Dec</small></div><span class="m">−20</span></div>
+    <div class="btn" style="background:#E11D48">⚔️ Start (30:00)</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-fight"><div class="label">4 · The fight</div>
+  <div class="phone dark">
+    <div class="top"><span>Sun 13 Dec · 18:12</span><span>⚔️ week 4</span></div>
+    <div class="timer">17:48</div>
+    <div class="boss"><svg width="130" height="114" viewBox="0 0 170 150">
+      <rect x="32" y="26" width="106" height="110" rx="10" fill="#fff" transform="rotate(-8 85 81)"/>
+      <circle cx="66" cy="58" r="11" fill="#1B1F3B"/><circle cx="104" cy="58" r="11" fill="#1B1F3B"/>
+      <path d="M58 52 l16 12 M74 52 l-16 12" stroke="#fff" stroke-width="4"/>
+      <path d="M66 92 q19 10 38 0" stroke="#1B1F3B" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </svg>
+      <div class="hp"><span>❤️ 20 / 30</span><span>2 hits!</span></div><div class="hpbar"><i style="width:66.7%"></i></div></div>
+    <span class="hit" style="right:40px;top:110px">−5!</span>
+    <div class="q done"><span class="ck"></span><div class="g">Pay phone bill (€12)<small>done 18:04 · next: 14 Jan</small></div><span class="m">−5</span></div>
+    <div class="q done"><span class="ck"></span><div class="g">Cancel music free trial<small>done 18:09</small></div><span class="m">−5</span></div>
+    <div class="q now"><span class="ck"></span><div class="g">Scholarship form, part 1 of 2<small>now: personal details + upload ID</small></div><span class="m">−20</span></div>
+    <div class="small center">Need more time? <b style="color:#C7D2FE">+10 min</b></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-victory"><div class="label">5 · Victory</div>
+  <div class="phone dark">
+    <div class="top"><span>Sun 13 Dec · 18:28</span><span>⚔️ week 4</span></div>
+    <div class="center" style="font-size:64px;margin-top:6px">💥</div>
+    <div class="title center" style="font-size:24px">Paper Pile defeated!</div>
+    <div class="hp"><span>❤️ 0 / 30</span><span></span></div><div class="hpbar"><i style="width:0"></i></div>
+    <div class="stat"><div><b>3</b><small>tasks done</small></div><div><b>28</b><small>minutes</small></div><div><b>4</b><small>weeks in a row</small></div></div>
+    <div class="card" style="font-size:13px;line-height:1.5;background:#272C52;color:#fff">📋 Stack now: <b>6 tasks</b> (1 h 20)<br>🔜 Next Admin Hour: Sun 20 Dec 18:00<br>📝 Scholarship part 2 is first in line</div>
+    <div style="flex:1"></div>
+    <div class="btn" style="background:#fff;color:var(--accent)">Back to my evening 🎉</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-settings"><div class="label">6 · Repeats & settings</div>
+  <div class="phone">
+    <div class="title">⚙️ Settings</div>
+    <div class="sec">My Admin Hour</div>
+    <div class="card">
+      <div class="field"><span>Day and time</span><b>Sunday 18:00</b></div>
+      <div class="field"><span>Length</span><b>30 min</b></div>
+      <div class="field"><span>Urgent reminder</span><b>3 days before</b></div>
+      <div class="field"><span>Add to calendar (.ics)</span><span class="tog"></span></div>
+    </div>
+    <div class="sec">Repeating tasks</div>
+    <div class="card">
+      <div class="field"><span>🏠 Pay rent</span><b>every 1st</b></div>
+      <div class="field"><span>📱 Phone bill</span><b>every 14th</b></div>
+      <div class="field"><span>🎓 Renew student card</span><b>every 15 Jan</b></div>
+    </div>
+    <div class="btn light">+ Student starter list (12 tasks)</div>
+    <div class="nav"><div><b>📋</b>Stack</div><div><b>⚔️</b>Admin Hour</div><div class="on"><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
