@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Type to Learn — screen mockups</title>
+<style>
+  :root{--bg:#F7F8FC;--ink:#1B2236;--muted:#6E7790;--accent:#2563EB;--ok:#16A34A;--bad:#DC2626;--line:#E3E7F0;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D9E0EF;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:22px;border:10px solid #1B2236;box-shadow:0 16px 40px rgba(27,34,54,.25);padding:20px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:14px;padding:12px;text-align:center;font-weight:700;font-size:15px}
+  .btn.ghost{background:#fff;color:var(--accent);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:12px;padding:10px 12px;box-shadow:0 2px 8px rgba(27,34,54,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .goal{display:flex;align-items:center;gap:12px}.goal .r{width:54px;height:54px;border-radius:50%;background:conic-gradient(var(--accent) 0 60%,var(--line) 60% 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0}.goal .r b{width:42px;height:42px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}
+  .nt{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.nt:last-child{border:none}.nt .e{width:34px;height:34px;border-radius:9px;background:#EEF2FD;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}.nt .g{flex:1;font-weight:700}.nt .g small{display:block;font-weight:400;color:var(--muted);font-size:11px}
+  .paste{background:#fff;border:2px dashed #BFCBE6;border-radius:12px;padding:10px;font-size:12px;line-height:1.5;color:#3A4257;height:170px;overflow:hidden}
+  .field{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px}.field small{display:block;font-size:10.5px;color:var(--muted);font-weight:700;text-transform:uppercase}
+  .ls{display:flex;gap:6px}.ls span{flex:1;background:#fff;border-radius:10px;padding:8px 2px;text-align:center;font-size:11px;color:var(--muted);border:2px solid var(--line)}.ls b{display:block;font-size:15px;color:var(--ink)}
+  .live{display:flex;gap:8px}.live div{flex:1;background:#fff;border-radius:12px;padding:6px;text-align:center;font-size:10.5px;color:var(--muted)}.live b{display:block;font-size:18px;color:var(--ink)}
+  .sent{background:#fff;border-radius:12px;padding:12px;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:14.5px;line-height:1.6;letter-spacing:.2px}
+  .sent .ok{color:var(--ok)}.sent .bad{color:#fff;background:var(--bad);border-radius:3px}.sent .cur{background:#DCE7FE;border-bottom:3px solid var(--accent)}.sent .rest{color:#9AA3B8}
+  .kb{background:#E9EDF5;border-radius:12px;padding:7px 5px;display:flex;flex-direction:column;gap:4px}
+  .kr{display:flex;gap:3px}.kr span{width:22px;height:26px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#333;font-family:"SF Mono",Menlo,monospace}
+  .kr .space{width:150px;margin:0 auto;background:#fff;color:#999;font-size:9px}
+  .p1{background:#FBCFE8}.p2{background:#FED7AA}.p3{background:#FEF08A}.p4{background:#BBF7D0}.p5{background:#99F6E4}.p6{background:#BFDBFE}.p7{background:#DDD6FE}.p8{background:#E5E7EB}
+  .hm{background:#fff}
+  .hl{outline:3px solid var(--accent);transform:scale(1.18);box-shadow:0 2px 6px rgba(37,99,235,.4)}
+  .hands{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}
+  .big{display:grid;grid-template-columns:1fr 1fr;gap:8px}.big div{background:#fff;border-radius:12px;padding:9px 10px;font-size:11px;color:var(--muted)}.big b{display:block;font-size:22px;color:var(--ink)}.big .up b{color:var(--ok)}
+  .wk{display:flex;gap:6px;flex-wrap:wrap}.wk span{background:#FDECEC;color:var(--bad);border-radius:8px;padding:5px 9px;font-family:"SF Mono",Menlo,monospace;font-weight:800;font-size:13px}.wk small{font-family:-apple-system,Arial;font-weight:600;font-size:10px;color:#A55}
+  .gap{background:#fff;border-radius:12px;padding:12px;font-size:15px;line-height:1.6}.gap .hole{display:inline-block;min-width:110px;border-bottom:3px solid var(--accent);color:var(--accent);font-family:"SF Mono",Menlo,monospace;font-weight:700}
+  .gapok{background:#E8F7EE;border-radius:12px;padding:9px 11px;font-size:12.5px;border-left:5px solid var(--ok)}
+  .done{background:#fff;border-radius:12px;padding:9px 12px;font-size:12.5px;line-height:1.55;color:#3A4257}.done s{color:#9AA3B8}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:10px 0 12px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:19px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>⌨️ Type to Learn — screen mockups (v1)</h1>
+<p class="sub">Typing practice on your own class notes. Shown as a laptop app window (narrow view); it needs a real keyboard.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-notes"><div class="label">1 · My notes</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>⌨️ 31 WPM</span></div>
+    <div class="title">Type to Learn</div>
+    <div class="card goal"><div class="r"><b>6/10</b></div><div><b>Today: 6 of 10 minutes</b><div class="small">One more lesson to reach your goal.</div></div></div>
+    <div class="sec">Your notes</div>
+    <div class="card">
+      <div class="nt"><span class="e">🧬</span><span class="g">Biology: cells<small>412 words · 4 lessons · 1 done</small></span><span>▶</span></div>
+      <div class="nt"><span class="e">🏛️</span><span class="g">History: Silk Road<small>655 words · 6 lessons · 6 done ✓</small></span><span>↺</span></div>
+      <div class="nt"><span class="e">🌍</span><span class="g">Geography: rivers<small>298 words · 3 lessons · new</small></span><span>▶</span></div>
+    </div>
+    <div class="btn ghost">＋ Paste new notes</div>
+    <div class="nav"><div class="on"><b>📒</b>Notes</div><div><b>🕳️</b>Gaps</div><div><b>📈</b>Progress</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-paste"><div class="label">2 · Paste notes</div>
+  <div class="phone">
+    <div class="top"><span>← Back</span><span>New notes</span></div>
+    <div class="field"><small>Title</small>Biology: cells</div>
+    <div class="paste">The cell is the basic unit of life. Every living thing is made of cells. The <b>nucleus</b> holds the cell's DNA. The <b>mitochondria</b> is the powerhouse of the cell: it turns food into energy. Plant cells have a <b>cell wall</b> and <b>chloroplasts</b>; animal cells do not. The cell membrane controls what goes in and out…</div>
+    <div class="small">✓ Cleaned: 3 bullets, 2 curly quotes</div>
+    <div class="sec">Split into lessons</div>
+    <div class="ls"><span><b>1</b>5 sent.</span><span><b>2</b>4 sent.</span><span><b>3</b>5 sent.</span><span><b>4</b>4 sent.</span></div>
+    <div class="small center">412 words · 18 sentences → 4 lessons (~400 characters each)</div>
+    <div style="flex:1"></div>
+    <div class="btn">Save notes</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-typing"><div class="label">3 · Typing</div>
+  <div class="phone">
+    <div class="top"><span>✕ Biology: cells</span><span>Lesson 2 · 1/4</span></div>
+    <div class="live"><div><b>29</b>WPM</div><div><b>97%</b>accuracy</div><div><b>1:12</b>time</div></div>
+    <div class="sent"><span class="ok">The cell is the basic unit of l</span><span class="cur">i</span><span class="rest">fe. Every living thing is made of cells.</span></div>
+    <div class="small">Next key: <b>i</b> · right <b>middle</b> finger</div>
+    <div class="kb"><div class="kr" style="padding-left:0px"><span class="p1">q</span><span class="p2">w</span><span class="p3">e</span><span class="p4">r</span><span class="p4">t</span><span class="p5">y</span><span class="p5">u</span><span class="p6 hl">i</span><span class="p7">o</span><span class="p8">p</span></div><div class="kr" style="padding-left:9px"><span class="p1">a</span><span class="p2">s</span><span class="p3">d</span><span class="p4">f</span><span class="p4">g</span><span class="p5">h</span><span class="p5">j</span><span class="p6">k</span><span class="p7">l</span><span class="p8">;</span></div><div class="kr" style="padding-left:18px"><span class="p1">z</span><span class="p2">x</span><span class="p3">c</span><span class="p4">v</span><span class="p4">b</span><span class="p5">n</span><span class="p5">m</span><span class="p6">,</span><span class="p7">.</span><span class="p8">/</span></div><div class="kr"><span class="space">space</span></div></div>
+    <div class="hands"><span>🩷 pinky · 🧡 ring · 💛 middle · 💚 index</span><span>left hand</span></div>
+    <div class="hands"><span>🩵 index · 💙 middle · 💜 ring · 🩶 pinky</span><span>right hand</span></div>
+  </div></div>
+
+  <div class="wrap" data-name="4-result"><div class="label">4 · Lesson done</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Lesson 2 of 4</span></div>
+    <div class="title">Lesson 2 done 🎉</div>
+    <div class="big"><div class="up"><b>31</b>words per minute<br>(+2 vs last time)</div><div class="up"><b>98%</b>accuracy<br>412 of 419 keys</div><div><b>7</b>mistakes</div><div><b>2:42</b>time</div></div>
+    <div class="sec">Your weak keys this week</div>
+    <div class="wk"><span>e <small>14×</small></span><span>r <small>9×</small></span><span>, <small>8×</small></span><span>o <small>6×</small></span><span>t <small>5×</small></span></div>
+    <div class="done">You just typed: <i>"The nucleus holds the cell's DNA. The mitochondria is the powerhouse of the cell…"</i></div>
+    <div style="flex:1"></div>
+    <div style="display:flex;gap:8px"><div class="btn ghost" style="flex:1;font-size:13px">🕳️ Gap mode</div><div class="btn" style="flex:1;font-size:13px">Next lesson</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-gap"><div class="label">5 · Fill the gap</div>
+  <div class="phone">
+    <div class="top"><span>✕ Biology: cells</span><span>Gap 3 of 8</span></div>
+    <div class="title">Type the missing word</div>
+    <div class="gap">The <span class="hole">mitochondria</span> is the powerhouse of the cell: it turns food into energy.</div>
+    <div class="gapok">✓ <b>Right!</b> Typed from memory in 4 s.</div>
+    <div class="gap" style="color:#9AA3B8">Plant cells have a cell wall and <span class="hole" style="color:#9AA3B8;border-color:#C9D3EA">&nbsp;</span>; animal cells do not.</div>
+    <div class="small">Gap words come from your notes: long words, numbers and words you made <b>bold</b>.</div>
+    <div class="live"><div><b>3/3</b>right so far</div><div><b>1</b>near miss: "nucleous"<br>(1 letter off, counted)</div></div>
+    <div class="nav"><div><b>📒</b>Notes</div><div class="on"><b>🕳️</b>Gaps</div><div><b>📈</b>Progress</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-progress"><div class="label">6 · Progress</div>
+  <div class="phone">
+    <div class="top"><span>Last 14 days</span><span>📈</span></div>
+    <div class="title">18 → 31 WPM</div>
+    <div class="card"><svg viewBox="0 0 250 120" width="100%"><line x1="14" x2="246" y1="104.0" y2="104.0" stroke="#E5E9F2"/><text x="0" y="108.0" font-size="9" fill="#7A8399" font-family="Arial">15</text><line x1="14" x2="246" y1="78.4" y2="78.4" stroke="#E5E9F2"/><text x="0" y="82.4" font-size="9" fill="#7A8399" font-family="Arial">20</text><line x1="14" x2="246" y1="52.9" y2="52.9" stroke="#E5E9F2"/><text x="0" y="56.9" font-size="9" fill="#7A8399" font-family="Arial">25</text><line x1="14" x2="246" y1="27.3" y2="27.3" stroke="#E5E9F2"/><text x="0" y="31.3" font-size="9" fill="#7A8399" font-family="Arial">30</text><polyline points="14.0,88.7 31.4,83.6 48.8,83.6 66.2,73.3 83.5,68.2 100.9,68.2 118.3,58.0 135.7,52.9 153.1,58.0 170.5,47.8 187.8,42.7 205.2,37.6 222.6,32.4 240.0,22.2" fill="none" stroke="#2563EB" stroke-width="2.5"/><circle cx="14.0" cy="88.7" r="2.6" fill="#2563EB"/><circle cx="31.4" cy="83.6" r="2.6" fill="#2563EB"/><circle cx="48.8" cy="83.6" r="2.6" fill="#2563EB"/><circle cx="66.2" cy="73.3" r="2.6" fill="#2563EB"/><circle cx="83.5" cy="68.2" r="2.6" fill="#2563EB"/><circle cx="100.9" cy="68.2" r="2.6" fill="#2563EB"/><circle cx="118.3" cy="58.0" r="2.6" fill="#2563EB"/><circle cx="135.7" cy="52.9" r="2.6" fill="#2563EB"/><circle cx="153.1" cy="58.0" r="2.6" fill="#2563EB"/><circle cx="170.5" cy="47.8" r="2.6" fill="#2563EB"/><circle cx="187.8" cy="42.7" r="2.6" fill="#2563EB"/><circle cx="205.2" cy="37.6" r="2.6" fill="#2563EB"/><circle cx="222.6" cy="32.4" r="2.6" fill="#2563EB"/><circle cx="240.0" cy="22.2" r="2.6" fill="#2563EB"/><text x="14" y="118" font-size="9" fill="#7A8399" font-family="Arial">26 Nov</text><text x="246" y="118" font-size="9" fill="#7A8399" font-family="Arial" text-anchor="end">9 Dec</text></svg></div>
+    <div class="sec">Weak keys (darker = more mistakes)</div>
+    <div class="kb"><div class="kr" style="padding-left:0px"><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">q</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">w</span><span class="hm" style="background:rgba(226,74,60,1.00);color:#fff">e</span><span class="hm" style="background:rgba(226,74,60,0.64);color:#fff">r</span><span class="hm" style="background:rgba(226,74,60,0.36);color:#444">t</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">y</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">u</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">i</span><span class="hm" style="background:rgba(226,74,60,0.43);color:#444">o</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">p</span></div><div class="kr" style="padding-left:9px"><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">a</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">s</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">d</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">f</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">g</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">h</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">j</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">k</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">l</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">;</span></div><div class="kr" style="padding-left:18px"><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">z</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">x</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">c</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">v</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">b</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">n</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">m</span><span class="hm" style="background:rgba(226,74,60,0.57);color:#fff">,</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">.</span><span class="hm" style="background:rgba(226,74,60,0.00);color:#444">/</span></div><div class="kr"><span class="space">space</span></div></div>
+    <div class="big"><div><b>2</b>notes typed</div><div><b>8</b>lessons done</div></div>
+    <div class="nav"><div><b>📒</b>Notes</div><div><b>🕳️</b>Gaps</div><div class="on"><b>📈</b>Progress</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
