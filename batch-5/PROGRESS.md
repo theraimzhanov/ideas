@@ -3,7 +3,7 @@
 One part per hourly tick (see [CATCH-UP.md](../CATCH-UP.md)). Each idea gets its own folder: `plan.md`, `screens.md`, `workflow.md`, `mockups/` (HTML + PNG), same format as batch 3.
 
 - [x] **Part 1** — Research 10 new fields + 10 ideas → [research.md](research.md) · [ideas.md](ideas.md)
-- [ ] **Part 2** — Full plan + design: 💧 Bottle Lines, 👀 Far Look
+- [x] **Part 2** — Full plan + design: 💧 Bottle Lines, 👀 Far Look → [bottle-lines](bottle-lines/plan.md) · [far-look](far-look/plan.md)
 - [ ] **Part 3** — Full plan + design: 🦒 Giraffe Neck, 🚌 Stop Cards
 - [ ] **Part 4** — Full plan + design: 📦 Maybe Box, 🩹 CPR Beat
 - [ ] **Part 5** — Full plan + design: 🎁 Gift Whisper, 🔧 Fixed It!
