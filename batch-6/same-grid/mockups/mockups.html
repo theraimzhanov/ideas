@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Same Grid — screen mockups</title>
+<style>
+  :root{--bg:#F8FAFC;--ink:#0F172A;--muted:#64748B;--accent:#0D9488;--ok:#16A34A;--bad:#DC2626;--line:#E2E8F0;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D9E2EC;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #0F172A;box-shadow:0 16px 40px rgba(15,23,42,.25);padding:22px 14px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(15,23,42,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  /* nonogram */
+  .ng{display:grid;grid-template-columns:34px repeat(10,var(--cs));grid-template-rows:56px repeat(10,var(--cs));margin:0 auto;width:max-content}
+  .corner{}
+  .cc{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:11px;font-weight:800;line-height:1.25;padding-bottom:3px;color:var(--ink)}
+  .rc{display:flex;align-items:center;justify-content:flex-end;font-size:11px;font-weight:800;padding-right:5px;white-space:nowrap;color:var(--ink)}
+  .cc.dn,.rc.dn{color:#B6C2D1}
+  .cell{border:1px solid #CBD5E1;margin:-0.5px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;color:#94A3B8}
+  .cell.f{background:#0F172A}
+  .cell.bl{border-right:2px solid #64748B}.cell.bb{border-bottom:2px solid #64748B}
+  .cell.sol.roof{background:#DC2626;border-color:#B91C1C}.cell.sol.wall{background:#F59E0B;border-color:#D97706}
+  .sz{display:flex;gap:8px}.sz div{flex:1;border-radius:16px;padding:12px;text-align:center;background:#fff;box-shadow:0 2px 8px rgba(15,23,42,.07)}
+  .sz div b{display:block;font-size:18px}.sz div.on{outline:3px solid var(--accent)}
+  .bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}
+  .tog{display:flex;background:#E2E8F0;border-radius:12px;padding:3px}.tog span{padding:6px 14px;border-radius:10px;font-size:13px;font-weight:800;color:var(--muted)}.tog span.on{background:#0F172A;color:#fff}
+  .big{font-size:30px;font-weight:800}.unit{font-size:14px;color:var(--muted);font-weight:600}
+  .share{background:#fff;border-radius:16px;padding:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.6;box-shadow:0 2px 8px rgba(15,23,42,.07);white-space:pre}
+  .chat{background:#DCF8C6;border-radius:14px 14px 4px 14px;padding:9px 11px;font-size:12.5px;align-self:flex-end;max-width:82%;line-height:1.45}
+  .chat.l{background:#fff;border-radius:14px 14px 14px 4px;align-self:flex-start}
+  .kpi{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kpi div{background:#fff;border-radius:12px;padding:9px;text-align:center;box-shadow:0 2px 8px rgba(15,23,42,.07)}
+  .kpi b{display:block;font-size:22px}.kpi small{font-size:11px;color:var(--muted)}
+  .wk{display:flex;justify-content:space-between;align-items:flex-end;height:100px;padding:0 2px}
+  .wk .c{display:flex;flex-direction:column;align-items:center;gap:3px;width:30px;font-size:11px;color:var(--muted)}
+  .wk .c i{display:block;width:20px;border-radius:6px 6px 2px 2px;background:var(--accent)}
+  .wk .c i.e{background:#E2E8F0}
+  .wk .c b{font-size:10px;color:var(--ink)}
+  .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;font-size:12px}
+  .cal .h{font-size:10.5px;color:var(--muted);font-weight:700}
+  .cal .d{aspect-ratio:1;border-radius:10px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;box-shadow:0 1px 4px rgba(15,23,42,.06)}
+  .cal .d small{font-size:9px;font-weight:600;color:var(--muted)}
+  .cal .d.ok{background:#CCFBF1}.cal .d.miss{background:#FEE2E2}.cal .d.today{outline:2px solid var(--accent)}.cal .d.fut{opacity:.35}.cal .d.blank{background:transparent;box-shadow:none}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🧩 Same Grid — screen mockups (v1)</h1>
+<p class="sub">Puzzle #42 (Wed 9 Dec 2026): the same 10×10 picture grid on every phone, picked from the date. Real clues, checked by a solver.</p>
+<div class="row">
+
+  <!-- 1 TODAY -->
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>Wed 9 Dec · 09:38</span><span>🔥 11 → 12?</span></div>
+    <div class="center"><div class="small">Everyone gets the same grid today</div><div class="big">🧩 #42</div></div>
+    <div class="sz"><div><b>5×5</b><span class="small">Easy</span><div style="font-size:13px;margin-top:4px;color:var(--ok);font-weight:700">✅ 0:48</div></div><div class="on"><b>10×10</b><span class="small">Normal</span><div style="font-size:13px;margin-top:4px;font-weight:700">not played</div></div></div>
+    <div class="card" style="font-size:13px;line-height:1.55"><b>How it works</b><br>Numbers = groups of filled squares in that row or column, in order. Fill them right and a picture appears.</div>
+    <div class="card small center">No brain-training promises. It's just a nice 3–5 minutes. 😊</div>
+    <div class="small center">Next grid in 14:22</div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">▶ Play 10×10</div>
+    <div class="nav"><div class="on"><b>🧩</b>Today</div><div><b>📊</b>Stats</div><div><b>🗓️</b>Archive</div></div>
+  </div></div>
+
+  <!-- 2 PLAY -->
+  <div class="wrap" data-name="2-play"><div class="label">2 · Solving</div>
+  <div class="phone">
+    <div class="top"><span>#42 · 10×10</span><span>⏱️ 2:05</span></div>
+    <div class="bar"><span>❌ 0 mistakes</span><span class="small">37 / 64 filled</span></div>
+    <div class="ng" style="--cs:22px"><div class="corner"></div><div class="cc dn"><span>1</span></div><div class="cc"><span>7</span></div><div class="cc"><span>8</span></div><div class="cc"><span>5</span><span>3</span></div><div class="cc"><span>8</span></div><div class="cc"><span>8</span></div><div class="cc"><span>5</span><span>3</span></div><div class="cc"><span>8</span></div><div class="cc"><span>7</span></div><div class="cc dn"><span>1</span></div><div class="rc">2</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell bl"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="rc">4</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell bl"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="rc">6</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell bl"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="rc dn">8</div><div class="cell x">✕</div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f bl"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell x">✕</div><div class="rc dn">10</div><div class="cell f bb"></div><div class="cell f bb"></div><div class="cell f bb"></div><div class="cell f bb"></div><div class="cell f bl bb"></div><div class="cell f bb"></div><div class="cell f bb"></div><div class="cell f bb"></div><div class="cell f bb"></div><div class="cell f bb"></div><div class="rc dn">8</div><div class="cell x">✕</div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f bl"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell x">✕</div><div class="rc">2 2 2</div><div class="cell x">✕</div><div class="cell f"></div><div class="cell f"></div><div class="cell x">✕</div><div class="cell f bl"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="rc dn">8</div><div class="cell x">✕</div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f bl"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell f"></div><div class="cell x">✕</div><div class="rc">3 3</div><div class="cell x">✕</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell bl"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell x">✕</div><div class="rc">3 3</div><div class="cell x">✕</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell bl"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell x">✕</div></div>
+    <div class="card small" style="line-height:1.45">💡 Row 5 says <b>10</b> in a row of 10, so fill it all. Grey clues = that line is done.</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto"><div class="tog"><span class="on">■ Fill</span><span>✕ Cross</span></div><div class="btn light" style="padding:9px 14px">↶ Undo</div></div>
+  </div></div>
+
+  <!-- 3 SOLVED -->
+  <div class="wrap" data-name="3-solved"><div class="label">3 · Solved!</div>
+  <div class="phone">
+    <div class="top"><span>#42 · 10×10</span><span>🎉</span></div>
+    <div class="title center">It's a house! 🏠</div>
+    <div class="ng" style="--cs:22px"><div class="corner"></div><div class="cc dn"><span>1</span></div><div class="cc dn"><span>7</span></div><div class="cc dn"><span>8</span></div><div class="cc dn"><span>5</span><span>3</span></div><div class="cc dn"><span>8</span></div><div class="cc dn"><span>8</span></div><div class="cc dn"><span>5</span><span>3</span></div><div class="cc dn"><span>8</span></div><div class="cc dn"><span>7</span></div><div class="cc dn"><span>1</span></div><div class="rc dn">2</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell sol roof bl"></div><div class="cell sol roof"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="rc dn">4</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell sol roof"></div><div class="cell sol roof bl"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="rc dn">6</div><div class="cell"></div><div class="cell"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell sol roof bl"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell"></div><div class="cell"></div><div class="rc dn">8</div><div class="cell"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell sol roof bl"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell sol roof"></div><div class="cell"></div><div class="rc dn">10</div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bl bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="cell sol roof bb"></div><div class="rc dn">8</div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall bl"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell"></div><div class="rc dn">2 2 2</div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell"></div><div class="cell sol wall bl"></div><div class="cell sol wall"></div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell"></div><div class="rc dn">8</div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall bl"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell"></div><div class="rc dn">3 3</div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell bl"></div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell"></div><div class="rc dn">3 3</div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell bl"></div><div class="cell"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell sol wall"></div><div class="cell"></div></div>
+    <div style="display:flex;gap:8px"><div class="card center" style="flex:1"><div class="big">3:12</div><div class="small">time</div></div><div class="card center" style="flex:1"><div class="big">0</div><div class="small">mistakes</div></div><div class="card center" style="flex:1"><div class="big">🔥12</div><div class="small">streak</div></div></div>
+    <div class="btn" style="margin-top:auto">📤 Share result</div>
+  </div></div>
+
+  <!-- 4 SHARE -->
+  <div class="wrap" data-name="4-share"><div class="label">4 · Share (no spoilers)</div>
+  <div class="phone">
+    <div class="top"><span>Copied to clipboard ✓</span><span></span></div>
+    <div class="share">🧩 Same Grid #42 · 10×10
+⏱️ 3:12 · ❌ 0 · 🔥 12
+5×5 ✅ 0:48</div>
+    <div class="small center">The picture is never in the share text.</div>
+    <div class="sec">Group chat</div>
+    <div class="chat l"><b>Dana</b><br>🧩 Same Grid #42 · 10×10<br>⏱️ 4:05 · ❌ 2 · 🔥 3</div>
+    <div class="chat">🧩 Same Grid #42 · 10×10<br>⏱️ 3:12 · ❌ 0 · 🔥 12<br>5×5 ✅ 0:48</div>
+    <div class="chat l"><b>Emil</b><br>how?? row 7 took me forever 😅</div>
+    <div class="btn" style="margin-top:auto">📤 Share again</div>
+  </div></div>
+
+  <!-- 5 STATS -->
+  <div class="wrap" data-name="5-stats"><div class="label">5 · Stats</div>
+  <div class="phone">
+    <div class="top"><span>Since #1 (29 Oct)</span><span>10×10</span></div>
+    <div class="kpi"><div><b>🔥 12</b><small>day streak</small></div><div><b>38 / 42</b><small>days played</small></div><div><b>3:56</b><small>this week's average</small></div><div><b>2:51</b><small>best time</small></div></div>
+    <div class="sec">This week</div>
+    <div class="card">
+      <div class="wk">
+        <div class="c"><b>4:40</b><i style="height:70px"></i>Mon</div>
+        <div class="c"><b>3:56</b><i style="height:59px"></i>Tue</div>
+        <div class="c"><b>3:12</b><i style="height:48px"></i>Wed</div>
+        <div class="c"><b>–</b><i class="e" style="height:4px"></i>Thu</div>
+        <div class="c"><b>–</b><i class="e" style="height:4px"></i>Fri</div>
+        <div class="c"><b>–</b><i class="e" style="height:4px"></i>Sat</div>
+        <div class="c"><b>–</b><i class="e" style="height:4px"></i>Sun</div>
+      </div>
+    </div>
+    <div class="card small" style="line-height:1.5">Getting faster: Mon → Wed −1:28. Mistakes this week: 1.</div>
+    <div class="nav"><div><b>🧩</b>Today</div><div class="on"><b>📊</b>Stats</div><div><b>🗓️</b>Archive</div></div>
+  </div></div>
+
+  <!-- 6 ARCHIVE -->
+  <div class="wrap" data-name="6-archive"><div class="label">6 · Archive</div>
+  <div class="phone">
+    <div class="top"><span>December 2026</span><span>‹ ›</span></div>
+    <div class="title">Past grids 🗓️</div>
+    <div class="cal">
+      <div class="h">Mo</div><div class="h">Tu</div><div class="h">We</div><div class="h">Th</div><div class="h">Fr</div><div class="h">Sa</div><div class="h">Su</div>
+      <div class="d blank"></div><div class="d ok">1<small>#34</small></div><div class="d ok">2<small>#35</small></div><div class="d ok">3<small>#36</small></div><div class="d ok">4<small>#37</small></div><div class="d ok">5<small>#38</small></div><div class="d ok">6<small>#39</small></div><div class="d ok">7<small>#40</small></div><div class="d ok">8<small>#41</small></div><div class="d ok today">9<small>#42</small></div><div class="d fut">10</div><div class="d fut">11</div><div class="d fut">12</div><div class="d fut">13</div>
+    </div>
+    <div class="small" style="display:flex;gap:12px"><span>🟩 solved</span><span>🟥 missed</span></div>
+    <div class="card small" style="line-height:1.5">Since #1 (29 Oct): 38 of 42 played. Missed #4, #9, #17 and #30 (27 Nov), so the streak restarted on 28 Nov.<br>Past grids can be played any time, but they don't change the streak.</div>
+    <div class="btn light" style="margin-top:auto;margin-bottom:62px">▶ Play a missed grid (#30)</div>
+    <div class="nav"><div><b>🧩</b>Today</div><div><b>📊</b>Stats</div><div class="on"><b>🗓️</b>Archive</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

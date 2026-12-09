@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two-Mic Pod — screen mockups</title>
+<style>
+  :root{--bg:#F5F3FF;--ink:#1E1B3A;--muted:#6B6890;--accent:#6D28D9;--rec:#E11D48;--ok:#16A34A;--line:#E4E0F5;--card:#fff;--amber:#F59E0B}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DDD8F0;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1E1B3A;box-shadow:0 16px 40px rgba(30,27,58,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .phone.onair{background:#1E1B3A;color:#fff}.phone.onair .top,.phone.onair .small{color:#B7B3D6}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .btn.rec{background:var(--rec)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(30,27,58,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .fmt{border-radius:16px;padding:12px;color:#fff}
+  .fmt b{font-size:16px;display:block}.fmt small{font-size:12px;opacity:.9}
+  .fmt.on{outline:3px solid var(--ink);outline-offset:-3px}
+  .hosts{display:flex;gap:8px}.hosts div{flex:1;background:#fff;border-radius:14px;padding:8px;text-align:center;font-weight:700;font-size:13px;box-shadow:0 2px 8px rgba(30,27,58,.07)}
+  .hosts div span{font-size:28px;display:block}
+  .meter{height:16px;border-radius:9px;background:#E9E5F8;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,#22C55E,#22C55E 70%,#F59E0B)}
+  .chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:4px 0}
+  .onairtag{display:inline-flex;align-items:center;gap:6px;background:var(--rec);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px}
+  .onairtag i{width:8px;height:8px;border-radius:50%;background:#fff}
+  .clock{font-size:46px;font-weight:900;text-align:center;font-variant-numeric:tabular-nums}
+  .qcard{background:#fff;color:var(--ink);border-radius:18px;padding:16px;font-size:18px;font-weight:700;text-align:center;line-height:1.35}
+  .qcard .n{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.08em;display:block;margin-bottom:6px}
+  .chips{display:flex;gap:4px}.chips i{flex:1;height:6px;border-radius:4px;background:#3B3766}.chips i.d{background:#A78BFA}.chips i.c{background:#fff}
+  .wave{display:flex;align-items:center;gap:2px;height:70px;padding:0 2px;position:relative}
+  .wave i{flex:1;background:#A78BFA;border-radius:2px}
+  .handle{position:absolute;top:-4px;bottom:-4px;width:4px;background:var(--amber);border-radius:2px}
+  .chap{display:flex;justify-content:space-between;font-size:12.5px;padding:4px 0;border-bottom:1px solid var(--line)}.chap:last-child{border:none}
+  .cover{width:200px;height:200px;margin:0 auto;border-radius:18px;background:linear-gradient(135deg,#6D28D9,#E11D48);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:0 8px 20px rgba(109,40,217,.35)}
+  .cover .em{font-size:52px}.cover b{font-size:20px}.cover small{font-size:12px;opacity:.9}
+  .ep{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.ep:last-child{border:none}
+  .ep .th{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;flex-shrink:0}
+  .ep b{font-size:13.5px;display:block}.ep small{font-size:11.5px;color:var(--muted)}
+  .ep .pl{margin-left:auto;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🎙️ Two-Mic Pod — screen mockups (v1)</h1>
+<p class="sub">Example: Aida 🦊 + Bek 🐼 record "Rate my week" episode 4: 6 cards, 5:12 raw → 5:10 after trim, ≈1.2 MB.</p>
+<div class="row">
+
+  <!-- 1 SETUP -->
+  <div class="wrap" data-name="1-setup"><div class="label">1 · Pick a show</div>
+  <div class="phone">
+    <div class="top"><span>Two-Mic Pod</span><span>episode 4</span></div>
+    <div class="title">Today's show 🎙️</div>
+    <div class="fmt on" style="background:#6D28D9"><b>📅 Rate my week</b><small>6 cards · ~5 min · scores + stories</small></div>
+    <div class="fmt" style="background:#E11D48"><b>🤥 Two truths & a lie</b><small>4 rounds · guess the lie</small></div>
+    <div class="fmt" style="background:#0E7490"><b>⏱️ Explain it in 60 s</b><small>6 topics · a 60 s timer each</small></div>
+    <div class="sec">Hosts</div>
+    <div class="hosts"><div><span>🦊</span>Aida</div><div><span>🐼</span>Bek</div></div>
+    <div class="chk">✅ Both hosts agree to be recorded</div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">Next: mic check →</div>
+    <div class="nav"><div class="on"><b>🎙️</b>Record</div><div><b>📻</b>Episodes</div></div>
+  </div></div>
+
+  <!-- 2 CHECK -->
+  <div class="wrap" data-name="2-check"><div class="label">2 · Mic check</div>
+  <div class="phone">
+    <div class="top"><span>Rate my week #4</span><span>🦊 🐼</span></div>
+    <div class="title">Both say "hi!" 👋</div>
+    <div class="card" style="text-align:center;font-size:44px;padding:16px">📱<div class="small">phone in the middle, ~30 cm from both</div></div>
+    <div class="sec">Level</div>
+    <div class="meter"><i style="width:72%"></i></div>
+    <div class="chk">✅ 🦊 Aida heard</div>
+    <div class="chk">✅ 🐼 Bek heard</div>
+    <div class="card" style="font-size:13px;line-height:1.5">🎵 <b>Jingle</b>: 6 s at the start and the end<br><span class="small">▶ tap to preview</span></div>
+    <div class="btn rec" style="margin-top:auto">● Start recording</div>
+  </div></div>
+
+  <!-- 3 RECORD -->
+  <div class="wrap" data-name="3-record"><div class="label">3 · On air</div>
+  <div class="phone onair">
+    <div class="top"><span class="onairtag"><i></i>ON AIR</span><span>chapter 4</span></div>
+    <div class="clock">2:05</div>
+    <div class="chips"><i class="d"></i><i class="d"></i><i class="c"></i><i></i><i></i><i></i></div>
+    <div class="qcard"><span class="n">CARD 3 OF 6</span>What was the weirdest thing you ate this week? Rate it 1–10.</div>
+    <div class="small center">Card 3 started at 1:47 · 18 s ago</div>
+    <div class="meter" style="background:#3B3766"><i style="width:64%"></i></div>
+    <div class="small center">🆘 Stuck? "Help" shows an easy follow-up</div>
+    <div class="btn" style="margin-top:auto;background:#fff;color:var(--ink)">Next card → (chapter)</div>
+    <div style="display:flex;gap:8px"><div class="btn light" style="flex:1;background:transparent;color:#fff;border-color:#5B5790">⏸ Pause</div><div class="btn rec" style="flex:1">■ Stop</div></div>
+  </div></div>
+
+  <!-- 4 TRIM -->
+  <div class="wrap" data-name="4-trim"><div class="label">4 · Trim &amp; chapters</div>
+  <div class="phone">
+    <div class="top"><span>Rate my week #4</span><span>raw 5:12</span></div>
+    <div class="card" style="padding:10px 8px">
+      <div class="wave"><i style="height:3px"></i><i style="height:3px"></i><i style="height:32px"></i><i style="height:21px"></i><i style="height:37px"></i><i style="height:53px"></i><i style="height:15px"></i><i style="height:16px"></i><i style="height:46px"></i><i style="height:7px"></i><i style="height:35px"></i><i style="height:49px"></i><i style="height:15px"></i><i style="height:44px"></i><i style="height:25px"></i><i style="height:14px"></i><i style="height:17px"></i><i style="height:39px"></i><i style="height:12px"></i><i style="height:16px"></i><i style="height:27px"></i><i style="height:17px"></i><i style="height:47px"></i><i style="height:39px"></i><i style="height:15px"></i><i style="height:48px"></i><i style="height:19px"></i><i style="height:9px"></i><i style="height:52px"></i><i style="height:52px"></i><i style="height:49px"></i><i style="height:15px"></i><i style="height:48px"></i><i style="height:49px"></i><i style="height:37px"></i><i style="height:15px"></i><i style="height:9px"></i><i style="height:14px"></i><i style="height:47px"></i><i style="height:20px"></i><i style="height:30px"></i><i style="height:38px"></i><i style="height:21px"></i><i style="height:46px"></i><i style="height:19px"></i><i style="height:10px"></i><i style="height:47px"></i><i style="height:55px"></i><i style="height:23px"></i><i style="height:18px"></i><i style="height:49px"></i><i style="height:48px"></i><i style="height:52px"></i><i style="height:24px"></i><i style="height:11px"></i><i style="height:18px"></i><i style="height:47px"></i><i style="height:57px"></i><i style="height:16px"></i><i style="height:48px"></i><i style="height:15px"></i><i style="height:51px"></i><i style="height:3px"></i><i style="height:3px"></i><div class="handle" style="left:2px"></div><div class="handle" style="right:5px"></div></div>
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px"><span>0:00</span><span>cut 0:02 →</span><span>5:12</span></div>
+    </div>
+    <div class="card" style="padding:4px 12px">
+      <div class="chap"><span>🎵 Jingle</span><b>0:00</b></div>
+      <div class="chap"><span>1 · Rate your sleep</span><b>0:06</b></div>
+      <div class="chap"><span>2 · Best moment</span><b>0:58</b></div>
+      <div class="chap"><span>3 · Weirdest food</span><b>1:47</b></div>
+      <div class="chap"><span>4 · Something you learned</span><b>2:40</b></div>
+      <div class="chap"><span>5 · Worst moment</span><b>3:31</b></div>
+      <div class="chap"><span>6 · Next week's plan</span><b>4:20</b></div>
+      <div class="chap"><span>🎵 Jingle</span><b>5:06</b></div>
+    </div>
+    <div class="small center">After trim: <b>5:10</b> · chapters stay the same</div>
+    <div class="btn" style="margin-top:auto">✂️ Trim &amp; make cover</div>
+  </div></div>
+
+  <!-- 5 EXPORT -->
+  <div class="wrap" data-name="5-export"><div class="label">5 · Cover &amp; share</div>
+  <div class="phone">
+    <div class="top"><span>Ready! 🎉</span><span>9 Dec 2026</span></div>
+    <div class="cover"><div class="em">🦊🐼</div><b>Rate my week</b><small>#4 · 5:10 · Aida &amp; Bek</small></div>
+    <div class="card" style="padding:4px 12px">
+      <div class="chap"><span>🎧 Audio (webm/opus)</span><b>≈1.2 MB</b></div>
+      <div class="chap"><span>🖼️ Cover (PNG)</span><b>1080 × 1080</b></div>
+      <div class="chap"><span>📑 Chapters</span><b>8</b></div>
+    </div>
+    <div class="small center">Saved on this phone. Share only where both of you agree.</div>
+    <div class="btn" style="margin-top:auto">📤 Share</div>
+    <div class="btn light">⬇️ Download both files</div>
+  </div></div>
+
+  <!-- 6 EPISODES -->
+  <div class="wrap" data-name="6-episodes"><div class="label">6 · Episodes</div>
+  <div class="phone">
+    <div class="top"><span>Aida 🦊 + Bek 🐼</span><span>4 episodes</span></div>
+    <div class="title">Our show 📻</div>
+    <div class="card" style="padding:2px 12px">
+      <div class="ep"><div class="th" style="background:#6D28D9">#4</div><div><b>Rate my week</b><small>9 Dec · 5:10</small></div><div class="pl">▶</div></div>
+      <div class="ep"><div class="th" style="background:#0E7490">#3</div><div><b>Explain it in 60 s</b><small>2 Dec · 5:05</small></div><div class="pl">▶</div></div>
+      <div class="ep"><div class="th" style="background:#E11D48">#2</div><div><b>Two truths &amp; a lie</b><small>25 Nov · 5:31</small></div><div class="pl">▶</div></div>
+      <div class="ep"><div class="th" style="background:#6D28D9">#1</div><div><b>Rate my week</b><small>18 Nov · 4:02</small></div><div class="pl">▶</div></div>
+    </div>
+    <div class="card center"><div class="small">In total</div><b style="font-size:24px">19:48</b> <span class="small">of your own show</span></div>
+    <div class="nav"><div><b>🎙️</b>Record</div><div class="on"><b>📻</b>Episodes</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
