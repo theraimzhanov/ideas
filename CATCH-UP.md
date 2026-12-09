@@ -6,7 +6,7 @@ Same format as batches 2 and 3: research with sources and evidence ratings → 1
 
 | Batch | Theme | 10 fields | Progress |
 |---|---|---|---|
-| 4 | 🏫 School subjects & thinking | Math · History · Geography · Chemistry · Human body · Physics · Public speaking · Writing · Typing · News & media literacy | [batch-4/PROGRESS.md](batch-4/PROGRESS.md) |
+| 4 | 🏫 School subjects & thinking | Math · History · Geography · Chemistry · Human body · Physics · Public speaking · Writing · Typing · News & media literacy | ✅ done, best: 🖼️ Mistake Museum 21 · [batch-4/PROGRESS.md](batch-4/PROGRESS.md) |
 | 5 | 🏠 Everyday life | Hydration · Eyes & screens · Posture · Commute · Decluttering · First aid · Birthdays & gifts · Repair & DIY · Life admin · Weather & what to wear | [batch-5/PROGRESS.md](batch-5/PROGRESS.md) |
 | 6 | 🎉 Fun & community | Board games · Team sports · Volunteering · Museums & local culture · Dance · Improv & acting · Podcasts · Puzzles & logic · Birdwatching · Collecting | [batch-6/PROGRESS.md](batch-6/PROGRESS.md) |
 

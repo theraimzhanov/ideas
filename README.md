@@ -12,10 +12,10 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Batch 2 — 10 more ideas with full plans + screens** → [batch-2](batch-2/ideas.md)
 - [x] **Batch 3 — 10 more ideas from 10 new fields** → [batch-3](batch-3/ideas.md)
 - [x] **Final comparison of all 25 ideas** → [comparison.md](comparison.md)
-- [ ] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (in progress)
+- [ ] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (in progress: batch 4 ✅)
 - [ ] **You:** pick the idea to build (top 3 below), and we start the app in a new repo
 
-## 🏆 Top 3 of all 25 ideas
+## 🏆 Top 3 of all 35 ideas
 
 Scored on: easy to build · wow · real problem · daily use · demo value (max 25). Full table and reasons: [comparison.md](comparison.md)
 
@@ -25,11 +25,28 @@ Scored on: easy to build · wow · real problem · daily use · demo value (max 
 | 🥈 | 🗺️ **Walk the World** | 22 | Your walks move you along the Silk Road and unlock postcards | [plan](batch-2/walk-the-world/plan.md) · [screens](batch-2/walk-the-world/screens.md) |
 | 🥉 | 🧊 **Cool-Off Cart** | 21 | Freeze a want for 72 h; skipped buys fill a savings jar | [plan](batch-2/cool-off-cart/plan.md) · [screens](batch-2/cool-off-cart/screens.md) |
 
-Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Easiest of all 25: 🤝 Kind Deck (~1 week).
+Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Best of batch 4: 🖼️ Mistake Museum (21). Easiest of all 35: 🤝 Kind Deck (~1 week).
 
-The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)).
+The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)). Batch 4 (school subjects) did not change it either: its best idea, Mistake Museum, scores 21 but loses to Cool-Off Cart on Wow + Demo (8 vs 10) ([why](comparison.md#batch-4-school-subjects-why-none-reached-the-top-3)).
 
 **Suggestion:** build Focus Pet first, then Walk the World or Cool-Off Cart as a second portfolio app.
+
+## Batch 4 — 10 school-subject ideas ✅
+
+| # | Idea | Field | Difficulty | Score |
+|---|---|---|---|---|
+| 1 | 🖼️ [Mistake Museum](batch-4/mistake-museum/plan.md) | Math | ⭐⭐ | 21 |
+| 2 | 🏛️ [Timeline Drop](batch-4/timeline-drop/plan.md) | History | ⭐⭐ | 18 |
+| 3 | 🎯 [Map Darts](batch-4/map-darts/plan.md) | Geography | ⭐⭐⭐ | 18 |
+| 4 | ⚖️ [Atom Balance](batch-4/atom-balance/plan.md) | Chemistry | ⭐⭐⭐ | 16 |
+| 5 | 🫀 [Body Pin](batch-4/body-pin/plan.md) | Human body | ⭐⭐ | 17 |
+| 6 | 🍎 [Guess & Drop](batch-4/guess-and-drop/plan.md) | Physics | ⭐⭐⭐ | 17 |
+| 7 | 🎤 [Speak Ladder](batch-4/speak-ladder/plan.md) | Public speaking | ⭐⭐⭐ | 18 |
+| 8 | ✍️ [Sprint Page](batch-4/sprint-page/plan.md) | Writing | ⭐⭐ | 19 |
+| 9 | ⌨️ [Type to Learn](batch-4/type-to-learn/plan.md) | Typing | ⭐⭐ | 19 |
+| 10 | 📰 [Ad or News?](batch-4/ad-or-news/plan.md) | News & media literacy | ⭐⭐ | 20 |
+
+Each folder has `plan.md`, `screens.md` (with mockup images) and `workflow.md` (diagrams). Research: [batch-4/research.md](batch-4/research.md) · [progress](batch-4/PROGRESS.md)
 
 ## Batch 3 — 10 more ideas from 10 new fields ✅
 
