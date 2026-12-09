@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Guess &amp; Drop — screen mockups</title>
+<style>
+  :root{--bg:#F5F9F2;--ink:#1F2D1A;--muted:#6C7A66;--accent:#2F7D32;--warn:#F2A33A;--bad:#D9534F;--line:#DCE7D5;--card:#fff;--sky:#E5F2FB}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#D8E8CF;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1F2D1A;box-shadow:0 16px 40px rgba(31,45,26,.25);padding:22px 18px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.ghost{background:#fff;color:var(--accent);border:2px solid var(--line)}
+  .two{display:flex;gap:8px}.two .btn{flex:1;font-size:13px;padding:11px 6px}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(31,45,26,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .tc{display:flex;gap:10px;align-items:center}.tc .ic{width:40px;height:40px;border-radius:12px;background:#E8F3E2;display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0}
+  .tc .g{flex:1;font-size:13.5px;font-weight:700}.tc .g small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+  .tc .st{font-size:16px}
+  .q{font-size:15px;font-weight:700;line-height:1.35}
+  .opts{display:flex;gap:7px}.opt{flex:1;background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 4px;text-align:center;font-size:12px;font-weight:700}.opt .e{font-size:26px;display:block;margin-bottom:4px}
+  .opt.on{border-color:var(--accent);background:#E8F3E2;color:var(--accent)}
+  .opt.right{border-color:var(--accent)}.opt.wrong{border-color:var(--bad);background:#FBEAEA;color:var(--bad)}
+  .slider{position:relative;height:30px;margin:2px 8px}.slider .rail{position:absolute;left:0;right:0;top:12px;height:7px;border-radius:9px;background:var(--line)}.slider .fill{position:absolute;left:0;top:12px;height:7px;border-radius:9px;background:var(--warn)}.slider .k{position:absolute;top:4px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:#fff;border:4px solid var(--warn)}
+  .ticks{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin:0 2px}
+  .scene{position:relative;height:300px;border-radius:16px;background:linear-gradient(var(--sky),#F8FCFF);overflow:hidden;box-shadow:0 2px 8px rgba(31,45,26,.1)}
+  .scene .floor{position:absolute;left:0;right:0;bottom:0;height:26px;background:#C8B89A;border-top:3px solid #A8946F}
+  .scene .ruler{position:absolute;left:20px;top:30px;bottom:26px;width:22px;border-right:2px solid #9DB0BD}
+  .scene .ruler span{position:absolute;right:4px;white-space:nowrap;font-size:9.5px;color:#6E8494;transform:translateY(-50%)}
+  .scene .ruler i{position:absolute;right:-2px;width:8px;height:2px;background:#9DB0BD}
+  .ball{position:absolute;border-radius:50%;transform:translate(-50%,-50%)}
+  .faded{opacity:.18}
+  .bow{width:40px;height:40px;background:radial-gradient(circle at 35% 30%,#556,#111);}
+  .ten{width:18px;height:18px;background:radial-gradient(circle at 35% 30%,#F4FF7A,#C6D600)}
+  .scene .shelf{position:absolute;top:22px;left:60px;right:30px;height:6px;background:#8C7B5E;border-radius:3px}
+  .watch{position:absolute;right:10px;top:200px;background:#1F2D1A;color:#fff;border-radius:10px;padding:5px 8px;font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+  .watch small{display:block;font-size:9px;font-weight:600;color:#B8C7B0}
+  .scene .tag{position:absolute;font-size:10px;font-weight:700;color:#455}
+  .ctrl{display:flex;gap:7px}.ctrl span{flex:1;background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 2px;text-align:center;font-size:12px;font-weight:700}.ctrl span.on{border-color:var(--accent);color:var(--accent)}
+  .verdict{background:#FFF1DD;border-radius:14px;padding:10px 12px;font-size:13px;border-left:5px solid var(--warn)}
+  .ex{font-size:13.5px;line-height:1.45}
+  .formula{background:#1F2D1A;color:#E9F5E1;border-radius:12px;padding:9px;text-align:center;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:13px}
+  .home{background:#E8F3E2;border-radius:12px;padding:8px 10px;font-size:12.5px}
+  .grid2{display:grid;grid-template-columns:62px 1fr 1fr;gap:6px;font-size:11.5px;align-items:stretch}
+  .grid2 .h{font-weight:800;color:var(--muted);text-align:center;align-self:end}
+  .grid2 .r{font-weight:800;color:var(--muted);display:flex;align-items:center}
+  .grid2 .c{border-radius:12px;padding:10px 4px;text-align:center;color:#fff;font-weight:700}.grid2 .c b{display:block;font-size:24px}
+  .li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.li:last-child{border:none}
+  .li .e{font-size:22px;width:28px;text-align:center}.li .g{flex:1;font-weight:700}.li .g small{display:block;font-weight:400;color:var(--muted);font-size:11px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🍎 Guess &amp; Drop — screen mockups (v1)</h1>
+<p class="sub">Predict first, then watch a small simulation in slow motion. Confident-but-wrong answers go to your "Surprised me" collection.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-today"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>🔥 8 days</span></div>
+    <div class="title">Today's 3 cards</div>
+    <div class="card tc"><div class="ic">🎳</div><div class="g">Bowling ball vs tennis ball<small>Falling · new</small></div><span class="st">▶</span></div>
+    <div class="card tc"><div class="ic">🏒</div><div class="g">A puck on ice<small>Pushing &amp; moving · your weakest topic</small></div><span class="st">⏳</span></div>
+    <div class="card tc"><div class="ic">🪢</div><div class="g">The string breaks<small>Circles · 😮 repeat from last week</small></div><span class="st">⏳</span></div>
+    <div class="btn">Start · about 3 minutes</div>
+    <div class="sec">Topics</div>
+    <div class="card" style="font-size:12.5px;line-height:1.9">⬇️ Falling 5/6 · ➡️ Pushing 2/6 · 🧊 Sliding 3/6<br>🔄 Circles 3/6 · 🔦 Light 0/6 <span class="small">(18 of 30 seen)</span></div>
+    <div class="nav"><div class="on"><b>🃏</b>Today</div><div><b>📊</b>My guessing</div><div><b>😮</b>Surprised</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-predict"><div class="label">2 · Predict</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Card 1 of 3 · Falling</span></div>
+    <div class="q">A bowling ball (7 kg) and a tennis ball (58 g) are dropped from <b>2 m</b> at the same time. Which lands first?</div>
+    <div class="opts"><div class="opt on"><span class="e">🎳</span>Bowling ball</div><div class="opt"><span class="e">🎾</span>Tennis ball</div><div class="opt"><span class="e">🤝</span>Same time</div></div>
+    <div class="sec">How sure are you?</div>
+    <div class="slider"><div class="rail"></div><div class="fill" style="width:60%"></div><div class="k" style="left:60%"></div></div>
+    <div class="ticks"><span>50% guess</span><span><b style="color:var(--ink)">80%</b></span><span>100% sure</span></div>
+    <div class="small">No air resistance in this one (it's tiny for these balls).</div>
+    <div style="flex:1"></div>
+    <div class="btn">Lock my guess 🔒</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-watch"><div class="label">3 · Watch</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Slow motion · ¼ speed</span></div>
+    <div class="scene">
+      
+      <div class="ruler"><span style="top:0%">2 m</span><i style="top:0"></i><span style="top:50%">1 m</span><i style="top:50%"></i><span style="top:100%">0</span></div>
+      <div class="ball bow faded" style="left:110px;top:30px"></div><div class="ball ten faded" style="left:190px;top:30px"></div>
+      <div class="ball bow" style="left:110px;top:135px"></div><div class="ball ten" style="left:190px;top:135px"></div>
+      <div class="tag" style="left:96px;top:160px">7 kg</div><div class="tag" style="left:177px;top:150px">58 g</div>
+      <div class="watch"><small>STOPWATCH</small>0.42 s</div>
+      <div class="floor"></div>
+    </div>
+    <div class="small center">Both have fallen 0.86 m. They stay side by side…</div>
+    <div class="ctrl"><span>⏮ Replay</span><span class="on">🐢 Slow</span><span>▶ Normal</span></div>
+    <div style="flex:1"></div>
+    <div class="btn ghost">Skip to the end</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-explain"><div class="label">4 · Explain</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Card 1 of 3</span></div>
+    <div class="opts"><div class="opt wrong"><span class="e">🎳</span>Your guess</div><div class="opt"><span class="e">🎾</span>Tennis ball</div><div class="opt right"><span class="e">🤝</span>✓ Same time</div></div>
+    <div class="verdict">😮 <b>Confident and wrong</b> (80% sure). Added to <b>Surprised me</b>. That's the best kind of mistake to learn from!</div>
+    <div class="ex">Gravity pulls <b>harder</b> on the heavy ball, but the heavy ball is also <b>harder to speed up</b>. The two effects cancel: everything falls with the same acceleration, <b>9.8 m/s²</b>.</div>
+    <div class="formula">t = √(2h / g) = √(4 / 9.8) ≈ 0.64 s</div>
+    <div class="home">🏠 <b>Try it at home:</b> drop a ball and a shoe from knee height at the same time. Listen for one "thud" or two.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Next card →</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-my-guessing"><div class="label">5 · My guessing</div>
+  <div class="phone">
+    <div class="top"><span>24 answers</span><span>📊</span></div>
+    <div class="title">How good are your guesses?</div>
+    <div class="grid2">
+      <div></div><div class="h">✓ Right</div><div class="h">✗ Wrong</div>
+      <div class="r">Sure<br>(70%+)</div><div class="c" style="background:#2F7D32"><b>10</b>knew it</div><div class="c" style="background:#D9534F"><b>5</b>😮 surprised</div>
+      <div class="r">Unsure</div><div class="c" style="background:#8CBF7A"><b>6</b>lucky or learning</div><div class="c" style="background:#E7A6A3"><b>3</b>honest guess</div>
+    </div>
+    <div class="card" style="font-size:13px">When you're <b>sure</b>, you're right <b>10 of 15</b> times (67%). Physics often fools our gut, so the 5 surprises are worth re-watching.</div>
+    <div class="nav"><div><b>🃏</b>Today</div><div class="on"><b>📊</b>My guessing</div><div><b>😮</b>Surprised</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-surprised"><div class="label">6 · Surprised me</div>
+  <div class="phone">
+    <div class="top"><span>Your collection</span><span>😮 5</span></div>
+    <div class="title">Surprised me</div>
+    <div class="small">Cards you were sure about and got wrong. Re-watch them; they come back after 7 days.</div>
+    <div class="card">
+      <div class="li"><span class="e">🎳</span><span class="g">Bowling ball vs tennis ball<small>Today · you said: bowling ball</small></span><span>▶</span></div>
+      <div class="li"><span class="e">🪢</span><span class="g">The string breaks<small>2 Dec · you said: it keeps curving</small></span><span>▶</span></div>
+      <div class="li"><span class="e">🏒</span><span class="g">A puck on ice<small>1 Dec · you said: it slows down by itself</small></span><span>▶</span></div>
+      <div class="li"><span class="e">🔫</span><span class="g">Dropped vs shot sideways<small>28 Nov · you said: dropped lands first</small></span><span>▶</span></div>
+      <div class="li"><span class="e">🧊</span><span class="g">Heavy box vs light box sliding<small>25 Nov · you said: heavy stops first</small></span><span>▶</span></div>
+    </div>
+    <div class="nav"><div><b>🃏</b>Today</div><div><b>📊</b>My guessing</div><div class="on"><b>😮</b>Surprised</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
