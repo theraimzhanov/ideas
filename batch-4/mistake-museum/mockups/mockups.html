@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mistake Museum — screen mockups</title>
+<style>
+  :root{--bg:#FBF8F1;--ink:#1E2A27;--muted:#6E7A74;--accent:#1F5A4F;--gold:#C9A227;--line:#E7E1D2;--card:#fff;--soft:#E7F0EC}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCE7E2;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1E2A27;box-shadow:0 16px 40px rgba(30,42,39,.25);padding:22px 18px;display:flex;flex-direction:column;gap:11px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800;font-family:Georgia,serif}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--line)}
+  .btn.gold{background:var(--gold)}
+  .card{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 2px 8px rgba(30,42,39,.06)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 9px}
+  .fr{aspect-ratio:1/1.1;border:6px solid #B9B3A6;background:#fff;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Comic Sans MS","Bradley Hand",cursive;font-size:11px;color:#3A4C8A;position:relative;box-shadow:inset 0 0 0 2px #fff,0 3px 6px rgba(0,0,0,.12);padding:4px;text-align:center;line-height:1.3}
+  .fr.g{border-color:var(--gold);box-shadow:inset 0 0 0 2px #fff,0 3px 10px rgba(201,162,39,.45)}
+  .fr .pl{position:absolute;bottom:-17px;font-family:-apple-system,Arial,sans-serif;font-size:9px;color:var(--muted);white-space:nowrap}
+  .fr s{color:#C0392B}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 9px;border-radius:999px;border:2px solid var(--line);font-size:11.5px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:var(--soft)}
+  .field{background:#fff;border:2px solid var(--line);border-radius:12px;padding:9px 11px;font-size:13px}
+  .field small{display:block;font-size:10.5px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+  .photo{height:120px;border-radius:12px;background:#fff;border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;font-family:"Comic Sans MS","Bradley Hand",cursive;color:#3A4C8A;font-size:15px;flex-direction:column;gap:4px}
+  .big{border:12px solid #B9B3A6;background:#fff;padding:18px 10px;text-align:center;font-family:"Comic Sans MS","Bradley Hand",cursive;color:#3A4C8A;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+  .big.g{border-color:var(--gold);box-shadow:0 0 0 3px #F3E3A1,0 8px 24px rgba(201,162,39,.5)}
+  .hide{background:repeating-linear-gradient(45deg,#EFEBE0 0 10px,#F6F3EA 10px 20px);border-radius:12px;padding:16px;text-align:center;font-size:13px;color:var(--muted);font-weight:700}
+  .note{background:#FFF7DC;border-left:5px solid var(--gold);border-radius:10px;padding:9px 11px;font-size:13px}
+  .dots{display:flex;gap:6px;justify-content:center}.dots span{width:16px;height:16px;border-radius:50%;background:var(--line)}.dots span.w{background:var(--gold)}
+  .li{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.li:last-child{border:none}
+  .li .d{width:60px;color:var(--muted);font-size:12px;flex-shrink:0}.li .g{flex:1}
+  .hb{display:flex;align-items:center;gap:8px;font-size:12.5px;margin:7px 0}.hb span:first-child{width:112px;flex-shrink:0}.hb i{display:block;height:13px;border-radius:999px;background:var(--accent)}.hb.top1 i{background:var(--gold)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🖼️ Mistake Museum — screen mockups (v1)</h1>
+<p class="sub">Photograph a wrong answer, label the mistake, and "restore" it by solving it again after 1, 3 and 7 days. Three wins in a row = a gold frame.</p>
+<div class="row">
+
+  <!-- 1 -->
+  <div class="wrap" data-name="1-gallery"><div class="label">1 · My museum</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>🖼️ Museum</span></div>
+    <div class="title">My Mistake Museum</div>
+    <div class="stat"><div><b>23</b>exhibits</div><div><b>15</b>gold frames</div><div><b>2</b>to restore today</div></div>
+    <div class="btn">✨ Restore today's 2</div>
+    <div class="sec">Newest exhibits</div>
+    <div class="grid" style="margin-bottom:14px">
+      <div class="fr">0.2 × 0.3 =<br><s>0.6</s><span class="pl">#23 · Arithmetic</span></div>
+      <div class="fr">−5 − (−2) =<br><s>−7</s><span class="pl">#22 · Sign</span></div>
+      <div class="fr">½ + ⅓ =<br><s>2/5</s><span class="pl">#21 · Fractions</span></div>
+      <div class="fr g">25% of 80<br><s>25</s><span class="pl">#20 · Misread</span></div>
+      <div class="fr">−3(x−4)=18<br><s>x = 10</s><span class="pl">#19 · Sign</span></div>
+      <div class="fr g">7 × 8 =<br><s>54</s><span class="pl">#18 · Arithmetic</span></div>
+    </div>
+    <div class="small center">Grey frame = being restored · Gold = restored ✨</div>
+    <div class="nav"><div class="on"><b>🖼️</b>Museum</div><div><b>➕</b>Add</div><div><b>🚪</b>Rooms</div></div>
+  </div></div>
+
+  <!-- 2 -->
+  <div class="wrap" data-name="2-add"><div class="label">2 · Add an exhibit</div>
+  <div class="phone">
+    <div class="top"><span>← Back</span><span>Exhibit #24</span></div>
+    <div class="title">New exhibit</div>
+    <div class="photo">(x + 3)² = <s style="color:#C0392B">x² + 9</s><span style="font-family:Arial;font-size:11px;color:var(--muted)">📷 Photo from today's quiz · Retake</span></div>
+    <div class="sec">What went wrong?</div>
+    <div class="chips"><span class="chip">➖ Sign</span><span class="chip">½ Fractions</span><span class="chip">🪜 Skipped step</span><span class="chip">👀 Misread</span><span class="chip">🔢 Arithmetic</span><span class="chip on">💡 Method</span></div>
+    <div class="field"><small>Correct answer</small>x² + 6x + 9</div>
+    <div class="field"><small>Next time I will…</small>Write (x+3)(x+3) and multiply every term.</div>
+    <div class="small">First check: <b>tomorrow, Thu 10 Dec</b></div>
+    <div class="btn">Hang it in the museum</div>
+  </div></div>
+
+  <!-- 3 -->
+  <div class="wrap" data-name="3-restore"><div class="label">3 · Restore</div>
+  <div class="phone">
+    <div class="top"><span>1 of 2 today</span><span>✕</span></div>
+    <div class="small">Exhibit #19 · ➖ Sign error · added 25 Nov</div>
+    <div class="dots"><span class="w"></span><span class="w"></span><span></span></div>
+    <div class="small center">2 wins in a row · one more for a gold frame</div>
+    <div class="big">Solve:<br>−3(x − 4) = 18</div>
+    <div class="hide">🙈 Answer hidden<br><span style="font-weight:400">Solve it on paper first, no peeking</span></div>
+    <div class="note">📝 <b>Your note:</b> Distribute the minus to BOTH terms in the bracket.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Show answer</div>
+  </div></div>
+
+  <!-- 4 -->
+  <div class="wrap" data-name="4-restored"><div class="label">4 · Restored!</div>
+  <div class="phone">
+    <div class="top"><span>1 of 2 today</span><span>✕</span></div>
+    <div class="big g" style="font-size:17px">−3(x − 4) = 18<br>−3x + 12 = 18<br>x = −2 ✓</div>
+    <div class="dots"><span class="w"></span><span class="w"></span><span class="w"></span></div>
+    <div class="title center">✨ Gold frame!</div>
+    <div class="small center">3 wins in a row. Exhibit #19 is restored.<br>You now have <b>16 of 23</b> in gold.</div>
+    <div class="card">
+      <div class="li"><span class="d">26 Nov</span><span class="g">Not yet → again tomorrow</span><span>✗</span></div>
+      <div class="li"><span class="d">27 Nov</span><span class="g">Got it → next in 3 days</span><span>✓</span></div>
+      <div class="li"><span class="d">30 Nov</span><span class="g">Got it → next in 7 days</span><span>✓</span></div>
+      <div class="li"><span class="d">9 Dec</span><span class="g">Got it → restored</span><span>✨</span></div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn">Next exhibit (1 left)</div>
+  </div></div>
+
+  <!-- 5 -->
+  <div class="wrap" data-name="5-rooms"><div class="label">5 · Rooms</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>🚪 Rooms</span></div>
+    <div class="title">Your mistake rooms</div>
+    <div class="small">Each room is one kind of mistake. Bigger room = a habit worth fixing.</div>
+    <div class="card">
+      <div class="hb top1"><span>➖ Sign error</span><i style="width:126px"></i><b>7</b></div>
+      <div class="hb"><span>🔢 Arithmetic slip</span><i style="width:90px"></i><b>5</b></div>
+      <div class="hb"><span>🪜 Skipped a step</span><i style="width:72px"></i><b>4</b></div>
+      <div class="hb"><span>½ Fractions</span><i style="width:54px"></i><b>3</b></div>
+      <div class="hb"><span>👀 Misread</span><i style="width:36px"></i><b>2</b></div>
+      <div class="hb"><span>💡 Method</span><i style="width:36px"></i><b>2</b></div>
+    </div>
+    <div class="small center">23 exhibits in 6 rooms</div>
+    <div class="note">🏆 <b>Your #1 habit: sign errors.</b> 5 of 7 are already gold. Tip from your notes: "distribute the minus to both terms".</div>
+    <div class="nav"><div><b>🖼️</b>Museum</div><div><b>➕</b>Add</div><div class="on"><b>🚪</b>Rooms</div></div>
+  </div></div>
+
+  <!-- 6 -->
+  <div class="wrap" data-name="6-exhibit"><div class="label">6 · Exhibit story</div>
+  <div class="phone">
+    <div class="top"><span>← Museum</span><span>Exhibit #21</span></div>
+    <div class="big" style="font-size:18px">½ + ⅓ = <s style="color:#C0392B">2/5</s></div>
+    <div class="small center">½ Fractions · added Fri 4 Dec</div>
+    <div class="dots"><span></span><span></span><span></span></div>
+    <div class="small center">0 wins in a row · due <b>today</b></div>
+    <div class="note">📝 Find a common bottom number first: 3/6 + 2/6.</div>
+    <div class="sec">History</div>
+    <div class="card">
+      <div class="li"><span class="d">4 Dec</span><span class="g">Added to the museum</span><span>🖼️</span></div>
+      <div class="li"><span class="d">5 Dec</span><span class="g">Got it → next in 3 days</span><span>✓</span></div>
+      <div class="li"><span class="d">8 Dec</span><span class="g">Not yet → again tomorrow</span><span>✗</span></div>
+      <div class="li"><span class="d">9 Dec</span><span class="g">Due today</span><span>⏳</span></div>
+    </div>
+    <div style="flex:1"></div>
+    <div class="btn">Restore now</div>
+  </div></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Timeline Drop — screen mockups</title>
+<style>
+  :root{--bg:#FAF5EC;--ink:#2B211A;--muted:#7D6E60;--accent:#A4452C;--ok:#2E8B57;--bad:#C0392B;--line:#EADFCC;--card:#fff;--ren:#E9D7F5;--age:#D6EAF8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#EBDDC8;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2B211A;box-shadow:0 16px 40px rgba(43,33,26,.25);padding:22px 18px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800;font-family:Georgia,serif}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(43,33,26,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .deck{display:flex;gap:10px;align-items:center}.deck .ic{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+  .deck .g{flex:1;font-size:14px;font-weight:700}.deck .g small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+  .bar{height:7px;border-radius:9px;background:var(--line);margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+  .tl{position:relative;display:flex;flex-direction:column;gap:8px;padding-left:22px}
+  .tl:before{content:"";position:absolute;left:7px;top:4px;bottom:4px;width:3px;background:var(--line);border-radius:3px}
+  .ev{position:relative;background:#fff;border-radius:12px;padding:9px 10px;font-size:13px;font-weight:700;box-shadow:0 2px 6px rgba(43,33,26,.08);display:flex;align-items:center;gap:8px}
+  .ev:before{content:"";position:absolute;left:-20px;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+  .ev .h{color:#C4B6A3;font-size:15px;letter-spacing:-2px}.ev .t{flex:1}.ev .y{font-weight:800;font-size:12px;color:var(--muted)}
+  .ev.drag{transform:rotate(-2deg) translateX(8px);box-shadow:0 10px 22px rgba(43,33,26,.25);border:2px solid var(--accent)}
+  .ev.slot{background:transparent;border:2px dashed var(--accent);box-shadow:none;color:var(--accent);font-weight:600;justify-content:center}
+  .ev.ok{border-left:6px solid var(--ok)}.ev.bad{border-left:6px solid var(--bad)}
+  .ev .m{font-size:15px}
+  .endlab{font-size:11px;color:var(--muted);font-weight:700;padding-left:22px}
+  .score{display:flex;gap:8px}.score div{flex:1;background:#fff;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;color:var(--muted)}.score b{display:block;font-size:20px;color:var(--ink)}
+  .note{background:#FFF4E0;border-left:5px solid #E0A33A;border-radius:10px;padding:8px 10px;font-size:12.5px}
+  .slider{position:relative;height:60px;margin:6px 6px 0}
+  .slider .rail{position:absolute;left:0;right:0;top:26px;height:8px;border-radius:9px;background:linear-gradient(90deg,var(--ren),var(--age))}
+  .slider .k{position:absolute;top:16px;width:28px;height:28px;margin-left:-14px;border-radius:50%;background:var(--accent);border:4px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+  .slider .r{position:absolute;top:10px;width:4px;height:40px;margin-left:-2px;background:var(--ok);border-radius:3px}
+  .slider .gap{position:absolute;top:28px;height:4px;background:repeating-linear-gradient(90deg,var(--bad) 0 5px,transparent 5px 9px)}
+  .slider .tk{position:absolute;top:50px;font-size:10.5px;color:var(--muted);margin-left:-14px}
+  .bigyear{font-size:44px;font-weight:800;text-align:center;font-family:Georgia,serif;color:var(--accent)}
+  .field{background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 11px;font-size:13px}
+  .field small{display:block;font-size:10.5px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+  .two{display:flex;gap:8px}.two .field{flex:1}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 9px;border-radius:999px;border:2px solid var(--line);font-size:11.5px;font-weight:700;color:var(--muted);background:#fff}.chip.on{border-color:var(--accent);color:var(--accent);background:#FBEAE4}
+  .boxes{display:flex;gap:6px;align-items:flex-end;height:110px;padding:0 4px}
+  .boxes div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;font-size:10.5px;color:var(--muted);height:100%}
+  .boxes i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:var(--accent)}.boxes b{color:var(--ink);font-size:13px}
+  .era{display:flex;align-items:center;gap:8px;font-size:12px;margin:6px 0}.era span:first-child{width:74px;flex-shrink:0;font-weight:700}
+  .era .seg{flex:1;display:flex;height:14px;border-radius:9px;overflow:hidden}.era .seg i{display:block;height:100%}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🏛️ Timeline Drop — screen mockups (v1)</h1>
+<p class="sub">5 event cards a day: drag them into order, then see the real years. Cards in the wrong place come back sooner (Leitner boxes).</p>
+<div class="row">
+
+  <!-- 1 -->
+  <div class="wrap" data-name="1-decks"><div class="label">1 · Decks</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>🔥 6 days</span></div>
+    <div class="title">Timeline Drop</div>
+    <div class="card" style="background:#2B211A;color:#fff">
+      <div class="small" style="color:#D9CBB8">TODAY'S ROUND</div>
+      <div style="font-size:16px;font-weight:800;margin:3px 0 8px">World history 1400–1600</div>
+      <div class="small" style="color:#D9CBB8">3 cards due + 2 new · about 2 minutes</div>
+    </div>
+    <div class="btn">▶ Deal 5 cards</div>
+    <div class="sec">Your decks</div>
+    <div class="card deck"><div class="ic" style="background:var(--ren)">🏰</div><div class="g">World history 1400–1600<small>24 cards · 3 mastered</small><div class="bar"><i style="width:42%"></i></div></div></div>
+    <div class="card deck"><div class="ic" style="background:var(--age)">✈️</div><div class="g">20th century<small>30 cards · not started</small><div class="bar"><i style="width:0"></i></div></div></div>
+    <div class="card deck"><div class="ic" style="background:#E3F1DF">🏔️</div><div class="g">My course: Kyrgyz history<small>18 cards · made by you</small><div class="bar"><i style="width:28%"></i></div></div></div>
+    <div class="nav"><div class="on"><b>🃏</b>Decks</div><div><b>➕</b>Make</div><div><b>📊</b>Progress</div></div>
+  </div></div>
+
+  <!-- 2 -->
+  <div class="wrap" data-name="2-order"><div class="label">2 · Drag into order</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>World history 1400–1600</span></div>
+    <div class="title">What came first?</div>
+    <div class="small">Drag the cards. Earliest at the top.</div>
+    <div class="endlab">⬆ EARLIEST</div>
+    <div class="tl">
+      <div class="ev"><span class="h">⋮⋮</span><span class="t">Gutenberg's printing press</span></div>
+      <div class="ev"><span class="h">⋮⋮</span><span class="t">Fall of Constantinople</span></div>
+      <div class="ev slot">drop here</div>
+      <div class="ev drag"><span class="h">⋮⋮</span><span class="t">Luther's 95 Theses</span></div>
+      <div class="ev"><span class="h">⋮⋮</span><span class="t">Columbus reaches the Americas</span></div>
+      <div class="ev"><span class="h">⋮⋮</span><span class="t">Magellan–Elcano voyage returns</span></div>
+    </div>
+    <div class="endlab">⬇ LATEST</div>
+    <div style="flex:1"></div>
+    <div class="btn">Check my order</div>
+  </div></div>
+
+  <!-- 3 -->
+  <div class="wrap" data-name="3-result"><div class="label">3 · Result</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Round result</span></div>
+    <div class="score"><div><b>9/10</b>pairs in order</div><div><b>3/5</b>in the right place</div></div>
+    <div class="tl">
+      <div class="ev ok"><span class="t">Gutenberg's printing press</span><span class="y">c. 1440</span><span class="m">✓</span></div>
+      <div class="ev ok"><span class="t">Fall of Constantinople</span><span class="y">1453</span><span class="m">✓</span></div>
+      <div class="ev bad"><span class="t">Luther's 95 Theses</span><span class="y">1517</span><span class="m">✗</span></div>
+      <div class="ev bad"><span class="t">Columbus reaches the Americas</span><span class="y">1492</span><span class="m">✗</span></div>
+      <div class="ev ok"><span class="t">Magellan–Elcano voyage returns</span><span class="y">1522</span><span class="m">✓</span></div>
+    </div>
+    <div class="note">🔁 <b>Swap:</b> Columbus (1492) came <b>25 years before</b> Luther (1517). Both go back to Box 1 and come back tomorrow.</div>
+    <div class="small">✓ 3 cards move up one box.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Year bonus →</div>
+  </div></div>
+
+  <!-- 4 -->
+  <div class="wrap" data-name="4-year"><div class="label">4 · Year bonus</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Bonus · 1 card</span></div>
+    <div class="title">When did it happen?</div>
+    <div class="card" style="font-weight:800;font-size:15px">📜 Gutenberg's printing press</div>
+    <div class="small center">Your guess</div>
+    <div class="bigyear">1480</div>
+    <div class="slider">
+      <div class="rail"></div>
+      <div class="gap" style="left:20%;width:20%"></div>
+      <div class="r" style="left:20%"></div>
+      <div class="k" style="left:40%"></div>
+      <div class="tk" style="left:0%">1400</div><div class="tk" style="left:50%">1500</div><div class="tk" style="left:100%">1600</div>
+    </div>
+    <div class="card center" style="margin-top:12px"><b style="font-size:17px">About 40 years off</b><div class="small">Real: c. 1440 · +60 points</div></div>
+    <div class="note">💡 <b>Why it matters:</b> books became cheap, so ideas (like Luther's) spread fast.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Done · 🔥 7 days</div>
+  </div></div>
+
+  <!-- 5 -->
+  <div class="wrap" data-name="5-make"><div class="label">5 · Make a card</div>
+  <div class="phone">
+    <div class="top"><span>← Back</span><span>My course: Kyrgyz history</span></div>
+    <div class="title">New card</div>
+    <div class="field"><small>Event</small>Talas battle</div>
+    <div class="two"><div class="field"><small>Year</small>751</div><div class="field"><small>Era</small>CE ▾</div></div>
+    <div class="field"><small>Why it matters (one line)</small>Abbasid and Tang armies met near Talas; Islam later spread in the region.</div>
+    <div class="sec">Colour band</div>
+    <div class="chips"><span class="chip">Ancient</span><span class="chip on">Middle Ages</span><span class="chip">Modern</span></div>
+    <div class="btn">Add card (19 in deck)</div>
+    <div class="card" style="font-size:12.5px">🔗 <b>Share this deck</b><div class="small">One link with all 19 cards; a friend opens it and gets a copy. No account.</div></div>
+  </div></div>
+
+  <!-- 6 -->
+  <div class="wrap" data-name="6-progress"><div class="label">6 · Progress</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>📊 Progress</span></div>
+    <div class="title">World history 1400–1600</div>
+    <div class="sec">Leitner boxes · 24 cards</div>
+    <div class="card">
+      <div class="boxes">
+        <div><b>6</b><i style="height:72px;background:#D9A08F"></i>Box 1<br>daily</div>
+        <div><b>5</b><i style="height:60px;background:#C97A62"></i>Box 2<br>2 days</div>
+        <div><b>6</b><i style="height:72px;background:#B65E45"></i>Box 3<br>4 days</div>
+        <div><b>4</b><i style="height:48px;background:#A4452C"></i>Box 4<br>8 days</div>
+        <div><b>3</b><i style="height:36px;background:var(--ok)"></i>Box 5<br>16 days</div>
+      </div>
+    </div>
+    <div class="sec">By century</div>
+    <div class="card">
+      <div class="era"><span>1400s · 10</span><div class="seg"><i style="width:40%;background:var(--ok)"></i><i style="width:40%;background:#E0A33A"></i><i style="width:20%;background:#D9A08F"></i></div></div>
+      <div class="era"><span>1500s · 14</span><div class="seg"><i style="width:21.4%;background:var(--ok)"></i><i style="width:50%;background:#E0A33A"></i><i style="width:28.6%;background:#D9A08F"></i></div></div>
+      <div class="small">🟩 Box 4–5 · 🟧 Box 2–3 · 🟥 Box 1</div>
+    </div>
+    <div class="note">The <b>1500s</b> are your weak spot: 4 of 14 cards are still in Box 1.</div>
+    <div class="nav"><div><b>🃏</b>Decks</div><div><b>➕</b>Make</div><div class="on"><b>📊</b>Progress</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
