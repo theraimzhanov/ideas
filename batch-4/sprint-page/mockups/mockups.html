@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sprint Page — screen mockups</title>
+<style>
+  :root{--bg:#FFFDF8;--ink:#25221C;--muted:#7C7568;--accent:#1F6F78;--ink2:#3C5A99;--line:#EEE8DA;--card:#fff;--l1:#CFE6E4;--l2:#7FBFBF;--l3:#1F6F78}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E7E1D0;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #25221C;box-shadow:0 16px 40px rgba(37,34,28,.25);padding:22px 18px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(37,34,28,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .prompt{background:#25221C;color:#fff;border-radius:16px;padding:15px 14px}.prompt small{display:block;color:#C8C0AE;font-size:11px;font-weight:700;letter-spacing:.05em;margin-bottom:6px}.prompt b{font-family:Georgia,serif;font-size:19px;line-height:1.3;font-weight:400}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:19px;color:var(--ink)}
+  .mini{display:grid;grid-template-columns:repeat(16,1fr);gap:3px}.mini span{aspect-ratio:1;border-radius:3px;background:#EFEADF}
+  .l1{background:var(--l1)!important}.l2{background:var(--l2)!important}.l3{background:var(--l3)!important;color:#fff}.fut{opacity:.35}
+  .seg{display:flex;background:#F1ECE0;border-radius:12px;padding:3px}.seg span{flex:1;text-align:center;padding:8px 0;border-radius:9px;font-size:13px;font-weight:700;color:var(--muted)}.seg span.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .tog{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 12px;font-size:13px}.tog .g{flex:1}.tog .g b{display:block}.tog .g small{color:var(--muted)}
+  .sw{width:44px;height:26px;border-radius:999px;background:var(--accent);position:relative;flex-shrink:0}.sw:after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+  .kinds{display:grid;grid-template-columns:1fr 1fr;gap:7px}.kinds span{background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px;font-size:12.5px;font-weight:700;text-align:center}.kinds span.on{border-color:var(--accent);color:var(--accent);background:#EAF4F4}
+  .bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}.bar .t{font-size:22px;font-variant-numeric:tabular-nums}.bar .lock{background:#25221C;color:#fff;border-radius:999px;padding:4px 9px;font-size:11px}
+  .prog{height:5px;border-radius:9px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;width:38%;background:var(--accent)}
+  .paper{flex:1;background:#fff;border-radius:14px;padding:14px;font-family:Georgia,serif;font-size:15px;line-height:1.6;color:#2D2A24;box-shadow:inset 0 0 0 1px var(--line)}
+  .paper .cur{display:inline-block;width:2px;height:17px;background:var(--accent);vertical-align:-3px}
+  .kb{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}.kb span{height:26px;border-radius:5px;background:#E3DED2;font-size:11px;display:flex;align-items:center;justify-content:center;color:#555}.kb span.x{grid-column:span 2;background:#F3D6D3;color:#B94A3F;text-decoration:line-through}
+  .sent{background:#fff;border-radius:12px;padding:8px 10px;font-family:Georgia,serif;font-size:13.5px;line-height:1.45;border:2px solid var(--line)}
+  .sent.on{border-color:#E8B93C;background:#FFF8E3}
+  .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.cal span{aspect-ratio:1;border-radius:7px;background:#EFEADF;font-size:10.5px;display:flex;align-items:center;justify-content:center;color:#8A8270;font-weight:700}.cal .e{background:transparent}.cal .h{background:transparent;color:var(--muted);font-size:10px}
+  .cal .today{outline:2.5px solid #E8B93C;outline-offset:1px}
+  .leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);justify-content:center}.leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  .q{background:#fff;border-radius:12px;padding:10px 12px;font-family:Georgia,serif;font-size:14px;line-height:1.45;border-left:4px solid #E8B93C}.q small{display:block;font-family:-apple-system,Arial,sans-serif;color:var(--muted);font-size:11px;margin-top:4px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>✍️ Sprint Page — screen mockups (v1)</h1>
+<p class="sub">A prompt, 10 minutes and (if you dare) no backspace. Words fill a month heatmap; you keep your best sentence.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-home"><div class="label">1 · Today</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>🔥 4 days</span></div>
+    <div class="title">Sprint Page</div>
+    <div class="prompt"><small>TODAY'S PROMPT · DESCRIBE</small><b>Describe a crowded bus, using all five senses.</b></div>
+    <div class="small center">🔄 Another prompt · ✏️ My own topic</div>
+    <div class="btn">✍️ Start a sprint</div>
+    <div class="stat"><div><b>2,205</b>words in Dec</div><div><b>7</b>sprints</div><div><b>32</b>avg wpm</div></div>
+    <div class="sec">December</div>
+    <div class="mini"><span class="l3"></span><span class="l2"></span><span class="l3"></span><span class="l0"></span><span class="l3"></span><span class="l3"></span><span class="l2"></span><span class="l2"></span><span class="l0"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span><span class="l0 fut"></span></div>
+    <div class="nav"><div class="on"><b>✍️</b>Write</div><div><b>📅</b>Month</div><div><b>⭐</b>Best</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-setup"><div class="label">2 · Set up</div>
+  <div class="phone">
+    <div class="top"><span>← Back</span><span>New sprint</span></div>
+    <div class="title">How long?</div>
+    <div class="seg"><span>5 min</span><span class="on">10 min</span><span>15 min</span></div>
+    <div class="sec">Kind of prompt</div>
+    <div class="kinds"><span>📖 Story</span><span class="on">👀 Describe</span><span>⚖️ Opinion</span><span>📝 Essay opener</span></div>
+    <div class="tog"><span style="font-size:20px">🔒</span><div class="g"><b>No-backspace mode</b><small>You can't delete. Typos are fine: you edit later.</small></div><div class="sw"></div></div>
+    <div class="card" style="font-size:12.5px">💡 Don't stop to think about the perfect word. Write the first one and keep going.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Start 10 minutes</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-sprint"><div class="label">3 · Sprinting</div>
+  <div class="phone">
+    <div class="bar"><span class="t">06:12</span><span class="lock">🔒 no backspace</span><span>130 words</span></div>
+    <div class="prog"><i></i></div>
+    <div class="small">Describe a crowded bus, using all five senses.</div>
+    <div class="paper">The bus smelled of wet coats and somebody's oranges. Every seat was taken, and the windows were grey with breath. Everyone was looking at their phones except the old man, who was looking at everyone. A baby in a red hat was trying to eat her own mitten, and her mother kept saying the stops out loud like a prayer<span class="cur"></span></div>
+    <div class="kb"><span>q</span><span>w</span><span>e</span><span>r</span><span>t</span><span>y</span><span>u</span><span>i</span><span>o</span><span>p</span><span>a</span><span>s</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span class="x">⌫</span></div>
+  </div></div>
+
+  <div class="wrap" data-name="4-done"><div class="label">4 · Done!</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>🔥 5 days</span></div>
+    <div class="title">342 words in 10 minutes 🎉</div>
+    <div class="stat"><div><b>34</b>words / min</div><div><b>2,547</b>in December</div><div><b>+342</b>today</div></div>
+    <div class="sec">Tap your best sentence</div>
+    <div class="sent">The bus smelled of wet coats and somebody's oranges.</div>
+    <div class="sent on">⭐ Everyone was looking at their phones except the old man, who was looking at everyone.</div>
+    <div class="sent">A baby in a red hat was trying to eat her own mitten…</div>
+    <div style="flex:1"></div>
+    <div style="display:flex;gap:8px"><div class="btn" style="flex:1;background:#fff;color:var(--ink);border:2px solid var(--line)">⬇️ .txt</div><div class="btn" style="flex:2">Save</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-month"><div class="label">5 · Month</div>
+  <div class="phone">
+    <div class="top"><span>December 2026</span><span>📅</span></div>
+    <div class="title">2,547 words</div>
+    <div class="cal"><span class="h">M</span><span class="h">T</span><span class="h">W</span><span class="h">T</span><span class="h">F</span><span class="h">S</span><span class="h">S</span><span class="e"></span><span class="l3">1</span><span class="l2">2</span><span class="l3">3</span><span class="l0">4</span><span class="l3">5</span><span class="l3">6</span><span class="l2">7</span><span class="l2">8</span><span class="l3 today">9</span><span class="l0 fut">10</span><span class="l0 fut">11</span><span class="l0 fut">12</span><span class="l0 fut">13</span><span class="l0 fut">14</span><span class="l0 fut">15</span><span class="l0 fut">16</span><span class="l0 fut">17</span><span class="l0 fut">18</span><span class="l0 fut">19</span><span class="l0 fut">20</span><span class="l0 fut">21</span><span class="l0 fut">22</span><span class="l0 fut">23</span><span class="l0 fut">24</span><span class="l0 fut">25</span><span class="l0 fut">26</span><span class="l0 fut">27</span><span class="l0 fut">28</span><span class="l0 fut">29</span><span class="l0 fut">30</span><span class="l0 fut">31</span></div>
+    <div class="leg">less <i style="background:#EFEADF"></i><i style="background:var(--l1)"></i><i style="background:var(--l2)"></i><i style="background:var(--l3)"></i> more (300+)</div>
+    <div class="stat"><div><b>8</b>sprints</div><div><b>5</b>day streak</div><div><b>410</b>best day</div></div>
+    <div class="nav"><div><b>✍️</b>Write</div><div class="on"><b>📅</b>Month</div><div><b>⭐</b>Best</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-best"><div class="label">6 · Best sentences</div>
+  <div class="phone">
+    <div class="top"><span>8 sentences</span><span>⭐</span></div>
+    <div class="title">Your best lines</div>
+    <div class="q">Everyone was looking at their phones except the old man, who was looking at everyone.<small>9 Dec · Describe a crowded bus</small></div>
+    <div class="q">My grandmother's kitchen was the only room in the house that was never quiet.<small>8 Dec · A room you remember</small></div>
+    <div class="q">Homework should be like exercise: a little every day, never all on Sunday night.<small>7 Dec · Opinion: homework</small></div>
+    <div class="q">The map was wrong, but we were lost in a better place.<small>6 Dec · Story: a wrong turn</small></div>
+    <div class="nav"><div><b>✍️</b>Write</div><div><b>📅</b>Month</div><div class="on"><b>⭐</b>Best</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

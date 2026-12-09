@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Speak Ladder — screen mockups</title>
+<style>
+  :root{--bg:#FCF8F6;--ink:#2A1F2D;--muted:#7D6F80;--accent:#E8743B;--blue:#3B8BE8;--ok:#2FA36B;--line:#F0E4E0;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F3DDD3;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2A1F2D;box-shadow:0 16px 40px rgba(42,31,45,.25);padding:22px 18px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--line)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(42,31,45,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .rung{display:flex;align-items:center;gap:9px;border-radius:10px;padding:3px 9px;font-size:11.5px;background:#fff;border:2px solid transparent}
+  .rung .n{width:22px;height:22px;border-radius:7px;background:#F4ECE8;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:11px;flex-shrink:0}
+  .rung .t{flex:1}.rung .m{font-weight:800;width:16px;text-align:center}
+  .rung.done{background:#EAF6EF}.rung.done .n{background:var(--ok);color:#fff}.rung.done .m{color:var(--ok)}
+  .rung.now{border-color:var(--accent);font-weight:700}.rung.now .n{background:var(--accent);color:#fff}.rung.now .m{color:var(--accent)}
+  .rung.lock{opacity:.5}
+  .topic{background:#2A1F2D;color:#fff;border-radius:16px;padding:16px 14px}.topic small{display:block;color:#C9B9CC;font-size:11px;font-weight:700;letter-spacing:.05em;margin-bottom:6px}.topic b{font-size:19px;line-height:1.3}
+  .faces{display:flex;justify-content:space-between}.faces span{width:44px;height:44px;border-radius:12px;background:#fff;border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:20px}.faces span small{font-size:9px;color:var(--muted)}.faces span.on{border-color:var(--accent);background:#FDEEE6}
+  .tips{font-size:12.5px;line-height:1.6}
+  .timer{font-size:42px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}.timer small{font-size:20px;color:var(--muted)}
+  .ring{width:170px;height:170px;border-radius:50%;margin:4px auto;background:conic-gradient(var(--accent) 0 68%,#F1E4DE 68% 100%);display:flex;align-items:center;justify-content:center}
+  .ring div{width:142px;height:142px;border-radius:50%;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .wave{display:flex;align-items:center;justify-content:center;gap:3px;height:50px}.wave i{display:block;width:4px;border-radius:3px;background:var(--accent);opacity:.8}
+  .rec{width:64px;height:64px;border-radius:50%;background:#fff;border:4px solid var(--accent);margin:0 auto;display:flex;align-items:center;justify-content:center}.rec i{width:22px;height:22px;border-radius:5px;background:var(--accent)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stats div{background:#fff;border-radius:14px;padding:9px 10px;font-size:11px;color:var(--muted)}.stats b{display:block;font-size:21px;color:var(--ink)}.stats .ok b{color:var(--ok)}
+  .fill{font-size:12.5px}.fill span{display:inline-block;background:#FDEEE6;color:#A4501F;border-radius:999px;padding:3px 9px;margin:2px 3px 2px 0;font-weight:700}
+  .play{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:8px 12px;font-size:12px}.play b{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.play .bar{flex:1;height:6px;border-radius:9px;background:var(--line)}
+  .note{background:#EEF5FE;border-left:5px solid var(--blue);border-radius:10px;padding:8px 10px;font-size:12.5px}
+  .leg{display:flex;gap:14px;font-size:11.5px;justify-content:center}.leg span{display:flex;align-items:center;gap:5px}.leg i{width:14px;height:4px;border-radius:2px}
+  .tk{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.tk:last-child{border:none}.tk .e{width:34px;height:34px;border-radius:10px;background:#F4ECE8;display:flex;align-items:center;justify-content:center;font-size:18px}.tk .g{flex:1;font-weight:700}.tk .g small{display:block;font-weight:400;color:var(--muted);font-size:11px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🎤 Speak Ladder — screen mockups (v1)</h1>
+<p class="sub">12 small speaking steps, from 30 seconds to your phone up to 3 minutes in front of people. Pace, filler words, pauses and how nervous you felt.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-ladder"><div class="label">1 · The ladder</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>13 sessions so far</span></div>
+    <div class="title">Your ladder</div>
+    <div style="display:flex;flex-direction:column;gap:3px"><div class="rung lock"><span class="n">12</span><span class="t">3 min · to 2–3 people</span><span class="m">🔒</span></div><div class="rung lock"><span class="n">11</span><span class="t">3 min · intro, 3 points, end</span><span class="m">🔒</span></div><div class="rung lock"><span class="n">10</span><span class="t">2 min · to 1 real person</span><span class="m">🔒</span></div><div class="rung lock"><span class="n">9</span><span class="t">2 min · to a friend</span><span class="m">🔒</span></div><div class="rung lock"><span class="n">8</span><span class="t">2 min · 1 min prep</span><span class="m">🔒</span></div><div class="rung lock"><span class="n">7</span><span class="t">1.5 min · no notes</span><span class="m">🔒</span></div><div class="rung open"><span class="n">6</span><span class="t">1 min · random topic, no prep</span><span class="m">○</span></div><div class="rung now"><span class="n">5</span><span class="t">1 min · opinion · 30 s prep</span><span class="m">▶</span></div><div class="rung done"><span class="n">4</span><span class="t">1 min · easy topic</span><span class="m">✓</span></div><div class="rung done"><span class="n">3</span><span class="t">45 s · no notes</span><span class="m">✓</span></div><div class="rung done"><span class="n">2</span><span class="t">30 s · no notes</span><span class="m">✓</span></div><div class="rung done"><span class="n">1</span><span class="t">30 s · about your day</span><span class="m">✓</span></div></div>
+    <div class="btn" style="margin-top:2px">▶ Rung 5 · try 4</div>
+  </div></div>
+
+  <div class="wrap" data-name="2-prep"><div class="label">2 · Prep</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Rung 5 · 1 min · no notes</span></div>
+    <div class="topic"><small>OPINION · 30 S TO PREPARE</small><b>Should school start at 10 am?</b></div>
+    <div class="small center">🔄 Another topic (2 left)</div>
+    <div class="sec">How nervous are you right now?</div>
+    <div class="faces"><span>😌<small>1</small></span><span>🙂<small>2</small></span><span>😐<small>3</small></span><span class="on">😟<small>4</small></span><span>😰<small>5</small></span></div>
+    <div class="card tips">💡 Say your opinion first.<br>💡 Give 2 reasons.<br>💡 End by repeating your opinion.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Start 30 s prep</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-record"><div class="label">3 · Recording</div>
+  <div class="phone">
+    <div class="top"><span>🔴 Recording</span><span>Rung 5</span></div>
+    <div class="small center" style="font-weight:700;color:var(--ink)">Should school start at 10 am?</div>
+    <div class="ring"><div><div class="timer">0:41</div><div class="small">of 1:00</div></div></div>
+    <div class="wave"><i style="height:6px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:30px"></i><i style="height:18px"></i><i style="height:26px"></i><i style="height:34px"></i><i style="height:40px"></i><i style="height:28px"></i><i style="height:16px"></i><i style="height:24px"></i><i style="height:36px"></i><i style="height:44px"></i><i style="height:30px"></i><i style="height:20px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:38px"></i><i style="height:32px"></i><i style="height:22px"></i><i style="height:14px"></i><i style="height:8px"></i><i style="height:18px"></i><i style="height:28px"></i><i style="height:36px"></i><i style="height:24px"></i><i style="height:16px"></i><i style="height:10px"></i><i style="height:6px"></i><i style="height:12px"></i></div>
+    <div class="small center">93 words so far · keep going 🙂</div>
+    <div style="flex:1"></div>
+    <div class="rec"><i></i></div>
+    <div class="small center">Tap to stop early</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-result"><div class="label">4 · Result</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Try 4 · rung 5</span></div>
+    <div class="title">Nice work! 🎉</div>
+    <div class="stats"><div class="ok"><b>138</b>words per min<br>(comfortable: 110–160)</div><div><b>6</b>filler words</div><div><b>2</b>long pauses (2 s+)</div><div class="ok"><b>4 → 2</b>nervous before → after</div></div>
+    <div class="fill">Fillers: <span>like ×4</span><span>you know ×2</span></div>
+    <div class="small">"Um" and "uh" may not be counted: speech recognition often leaves them out.</div>
+    <div class="play"><b>▶</b><div class="bar"></div><span>1:00</span></div>
+    <div class="sec">How nervous are you now?</div>
+    <div class="faces"><span>😌<small>1</small></span><span class="on">🙂<small>2</small></span><span>😐<small>3</small></span><span>😟<small>4</small></span><span>😰<small>5</small></span></div>
+    <div style="flex:1"></div>
+    <div class="btn">Save</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-nerves"><div class="label">5 · Nerves chart</div>
+  <div class="phone">
+    <div class="top"><span>Since 23 Nov</span><span>📈</span></div>
+    <div class="title">Is the fear going down?</div>
+    <div class="card"><svg viewBox="0 0 250 150" width="100%" xmlns="http://www.w3.org/2000/svg"><line x1="22" x2="246" y1="130.0" y2="130.0" stroke="#EEE6F0"/><text x="4" y="134.0" font-size="10" fill="#8A7C8F" font-family="Arial">1</text><line x1="22" x2="246" y1="100.0" y2="100.0" stroke="#EEE6F0"/><text x="4" y="104.0" font-size="10" fill="#8A7C8F" font-family="Arial">2</text><line x1="22" x2="246" y1="70.0" y2="70.0" stroke="#EEE6F0"/><text x="4" y="74.0" font-size="10" fill="#8A7C8F" font-family="Arial">3</text><line x1="22" x2="246" y1="40.0" y2="40.0" stroke="#EEE6F0"/><text x="4" y="44.0" font-size="10" fill="#8A7C8F" font-family="Arial">4</text><line x1="22" x2="246" y1="10.0" y2="10.0" stroke="#EEE6F0"/><text x="4" y="14.0" font-size="10" fill="#8A7C8F" font-family="Arial">5</text><text x="22.0" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">1</text><text x="55.8" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">3</text><text x="89.7" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">5</text><text x="123.5" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">7</text><text x="157.4" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">9</text><text x="191.2" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">11</text><text x="242.0" y="146" font-size="9" fill="#8A7C8F" text-anchor="middle" font-family="Arial">14</text><polyline fill="none" stroke="#E8743B" stroke-width="2.5" points="22.0,10.0 38.9,10.0 55.8,40.0 72.8,10.0 89.7,40.0 106.6,40.0 123.5,40.0 140.5,40.0 157.4,70.0 174.3,40.0 191.2,40.0 208.2,70.0 225.1,70.0 242.0,40.0"/><circle cx="22.0" cy="10.0" r="3" fill="#E8743B"/><circle cx="38.9" cy="10.0" r="3" fill="#E8743B"/><circle cx="55.8" cy="40.0" r="3" fill="#E8743B"/><circle cx="72.8" cy="10.0" r="3" fill="#E8743B"/><circle cx="89.7" cy="40.0" r="3" fill="#E8743B"/><circle cx="106.6" cy="40.0" r="3" fill="#E8743B"/><circle cx="123.5" cy="40.0" r="3" fill="#E8743B"/><circle cx="140.5" cy="40.0" r="3" fill="#E8743B"/><circle cx="157.4" cy="70.0" r="3" fill="#E8743B"/><circle cx="174.3" cy="40.0" r="3" fill="#E8743B"/><circle cx="191.2" cy="40.0" r="3" fill="#E8743B"/><circle cx="208.2" cy="70.0" r="3" fill="#E8743B"/><circle cx="225.1" cy="70.0" r="3" fill="#E8743B"/><circle cx="242.0" cy="40.0" r="3" fill="#E8743B"/><polyline fill="none" stroke="#3B8BE8" stroke-width="2.5" points="22.0,70.0 38.9,70.0 55.8,70.0 72.8,70.0 89.7,70.0 106.6,100.0 123.5,70.0 140.5,100.0 157.4,100.0 174.3,70.0 191.2,100.0 208.2,100.0 225.1,100.0 242.0,100.0"/><circle cx="22.0" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="38.9" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="55.8" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="72.8" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="89.7" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="106.6" cy="100.0" r="3" fill="#3B8BE8"/><circle cx="123.5" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="140.5" cy="100.0" r="3" fill="#3B8BE8"/><circle cx="157.4" cy="100.0" r="3" fill="#3B8BE8"/><circle cx="174.3" cy="70.0" r="3" fill="#3B8BE8"/><circle cx="191.2" cy="100.0" r="3" fill="#3B8BE8"/><circle cx="208.2" cy="100.0" r="3" fill="#3B8BE8"/><circle cx="225.1" cy="100.0" r="3" fill="#3B8BE8"/><circle cx="242.0" cy="100.0" r="3" fill="#3B8BE8"/></svg>
+      <div class="leg"><span><i style="background:#E8743B"></i>before</span><span><i style="background:#3B8BE8"></i>after</span><span class="small">1 = calm · 5 = very nervous</span></div></div>
+    <div class="stats"><div><b>4.6 → 3.6</b>nervous before<br>(first 5 vs last 5)</div><div class="ok"><b>−1.5</b>average drop<br>during a session</div></div>
+    <div class="note">📌 You're always calmer <b>after</b> speaking than before. The fear is mostly about the waiting.</div>
+    <div class="nav"><div><b>🪜</b>Ladder</div><div class="on"><b>📈</b>Nerves</div><div><b>💬</b>Topics</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-topics"><div class="label">6 · Topics</div>
+  <div class="phone">
+    <div class="top"><span>100 topics</span><span>💬</span></div>
+    <div class="title">Topics</div>
+    <div class="card">
+      <div class="tk"><span class="e">☀️</span><span class="g">Easy: your day<small>25 · "What did you eat today?"</small></span><span>10 used</span></div>
+      <div class="tk"><span class="e">⚖️</span><span class="g">Opinion<small>25 · "Should homework be banned?"</small></span><span>4 used</span></div>
+      <div class="tk"><span class="e">🧠</span><span class="g">Explain something<small>25 · "How does a rainbow form?"</small></span><span>0 used</span></div>
+      <div class="tk"><span class="e">📖</span><span class="g">Tell a story<small>25 · "A time you got lost"</small></span><span>0 used</span></div>
+    </div>
+    <div class="card" style="font-size:12.5px">➕ <b>Add your own:</b> practise the real presentation you have next week.</div>
+    <div class="nav"><div><b>🪜</b>Ladder</div><div><b>📈</b>Nerves</div><div class="on"><b>💬</b>Topics</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
