@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixed It! — screen mockups</title>
+<style>
+  :root{--bg:#F5F7F8;--ink:#1F2933;--muted:#69737D;--accent:#0369A1;--tape:#FACC15;--ok:#16A34A;--line:#E1E6EA;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCE2E6;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1F2933;box-shadow:0 16px 40px rgba(31,41,51,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(31,41,51,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .totals{display:flex;gap:7px}.totals div{flex:1;background:#1F2933;color:#fff;border-radius:14px;padding:9px 4px;text-align:center}
+  .totals b{display:block;font-size:19px}.totals small{font-size:10.5px;color:#B8C2CC}
+  .wall{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .tile{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 6px rgba(31,41,51,.1);position:relative}
+  .tile .p{height:52px;display:flex;align-items:center;justify-content:center;font-size:32px}
+  .tile .t{font-size:10.5px;font-weight:700;padding:4px 6px 1px}.tile .m{font-size:10px;color:var(--ok);font-weight:800;padding:0 6px 6px}
+  .tile.wip{border:2px dashed #CBD2D9;box-shadow:none;background:#F8FAFB}.tile.wip .m{color:var(--muted)}
+  .tape{position:absolute;top:-2px;left:50%;width:30px;height:9px;background:var(--tape);opacity:.85;transform:translateX(-50%) rotate(-4deg)}
+  .photo{height:180px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:80px;position:relative}
+  .tag{position:absolute;left:10px;top:10px;background:rgba(31,41,51,.8);color:#fff;font-size:11px;font-weight:800;border-radius:8px;padding:3px 8px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;background:#fff;border:2px solid var(--line)}
+  .chips span.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .input{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px;font-size:14px}
+  .guide{display:flex;gap:10px;align-items:center;background:#E0F2FE;border-radius:14px;padding:11px;border:2px solid var(--accent)}
+  .guide span{font-size:28px}.guide div{flex:1;font-weight:800;font-size:14px}.guide small{display:block;font-weight:400;font-size:11.5px;color:var(--muted)}
+  .st{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.4}.st:last-child{border:none}
+  .st .ck{width:22px;height:22px;border-radius:6px;border:2px solid #C5CED6;flex-shrink:0;position:relative}
+  .st .ck.on{background:var(--ok);border-color:var(--ok)}.st .ck.on::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .st.now{background:#F0F9FF;border-radius:10px;padding:8px;margin:0 -4px}
+  .st.done{color:var(--muted)}
+  .draw{height:110px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center}
+  .ba{display:flex;gap:8px}.ba .photo{flex:1;height:150px;font-size:56px}
+  .big{font-size:22px;font-weight:800;text-align:center}
+  .gl{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.gl:last-child{border:none}
+  .gl span{font-size:22px;width:28px;text-align:center}.gl div{flex:1;font-weight:700}.gl small{display:block;font-weight:400;color:var(--muted);font-size:11px}
+  .gl b{font-size:11px;color:var(--ok)}
+  .share{background:#1F2933;border-radius:20px;padding:14px;color:#fff;display:flex;flex-direction:column;gap:10px}
+  .share .ba .photo{height:120px;font-size:48px}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🔧 Fixed It! — screen mockups (v1)</h1>
+<p class="sub">Small, safe repairs with photo steps. Every finished repair goes on your Fixed wall with € saved and kg kept out of the bin.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-wall"><div class="label">1 · My Fixed wall</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>since Sep</span></div>
+    <div class="title">🧰 My Fixed wall</div>
+    <div class="totals"><div><b>6</b><small>things fixed</small></div><div><b>€148</b><small>saved</small></div><div><b>6.8 kg</b><small>not in the bin</small></div></div>
+    <div class="wall">
+      <div class="tile"><i class="tape"></i><div class="p" style="background:#DBEAFE">👖</div><div class="t">Jeans hole</div><div class="m">+€40</div></div>
+      <div class="tile"><i class="tape"></i><div class="p" style="background:#FEF3C7">🪑</div><div class="t">Chair leg</div><div class="m">+€25</div></div>
+      <div class="tile"><i class="tape"></i><div class="p" style="background:#FCE7F3">👟</div><div class="t">Shoe sole</div><div class="m">+€35</div></div>
+      <div class="tile"><i class="tape"></i><div class="p" style="background:#DCFCE7">🎒</div><div class="t">Bag strap</div><div class="m">+€30</div></div>
+      <div class="tile"><i class="tape"></i><div class="p" style="background:#EDE9FE">🔘</div><div class="t">Coat button</div><div class="m">+€10</div></div>
+      <div class="tile"><i class="tape"></i><div class="p" style="background:#E0F2FE">👓</div><div class="t">Glasses screw</div><div class="m">+€8</div></div>
+      <div class="tile wip"><div class="p">🧥</div><div class="t">Hoodie zip</div><div class="m">3 of 5 steps</div></div>
+    </div>
+    <div class="btn">+ Fix something</div>
+    <div class="nav"><div class="on"><b>🧰</b>Wall</div><div><b>📘</b>Guides</div><div><b>📤</b>Share</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-new"><div class="label">2 · What's broken?</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>New repair #7</span></div>
+    <div class="photo" style="background:linear-gradient(160deg,#CBD5E1,#64748B)"><span class="tag">BEFORE</span>🧥</div>
+    <div class="input">Hoodie zip: slider moves but the zip stays open</div>
+    <div class="chips"><span class="on">👕 clothes</span><span>🪑 furniture</span><span>👟 shoes</span><span>🎒 bags</span><span>👓 glasses</span></div>
+    <div class="sec">Matching guide</div>
+    <div class="guide"><span>🤏</span><div>Fix a zip slider<small>beginner · about 15 min · pliers</small></div>›</div>
+    <div style="flex:1"></div>
+    <div class="btn">Start the steps</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-steps"><div class="label">3 · Step by step</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>⏱ 9:40 · step 4 of 5</span></div>
+    <div class="title">Fix a zip slider</div>
+    <div class="small">🧰 Tools: small pliers · a piece of cloth</div>
+    <div class="draw"><svg width="220" height="96" viewBox="0 0 220 96">
+      <rect x="20" y="40" width="180" height="16" rx="3" fill="#E5E7EB"/><g fill="#9CA3AF"><rect x="24" y="36" width="6" height="8"/><rect x="38" y="36" width="6" height="8"/><rect x="52" y="36" width="6" height="8"/><rect x="66" y="36" width="6" height="8"/><rect x="80" y="36" width="6" height="8"/><rect x="24" y="52" width="6" height="8"/><rect x="38" y="52" width="6" height="8"/><rect x="52" y="52" width="6" height="8"/><rect x="66" y="52" width="6" height="8"/><rect x="80" y="52" width="6" height="8"/></g>
+      <rect x="96" y="30" width="34" height="36" rx="6" fill="#475569"/>
+      <path d="M140 14 L118 34" stroke="#0369A1" stroke-width="6" stroke-linecap="round"/><path d="M140 82 L118 62" stroke="#0369A1" stroke-width="6" stroke-linecap="round"/>
+      <path d="M150 30 l-8 8 M150 66 l-8 -8" stroke="#DC2626" stroke-width="3"/>
+      <text x="156" y="46" font-size="11" font-weight="700" fill="#DC2626">squeeze</text><text x="156" y="60" font-size="11" font-weight="700" fill="#DC2626">gently</text>
+    </svg></div>
+    <div class="card">
+      <div class="st done"><span class="ck on"></span><div>Close the zip as far as it goes</div></div>
+      <div class="st done"><span class="ck on"></span><div>Look at the slider from the side: the gap is too wide</div></div>
+      <div class="st done"><span class="ck on"></span><div>Put a cloth on the slider so it won't scratch</div></div>
+      <div class="st now"><span class="ck"></span><div><b>Squeeze the back of the slider gently with pliers, both sides</b></div></div>
+      <div class="st"><span class="ck"></span><div>Test: zip up and down 5 times</div></div>
+    </div>
+    <div class="btn">✓ Step done</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-done"><div class="label">4 · Fixed it!</div>
+  <div class="phone">
+    <div class="top"><span>Repair #7 · 18 min</span><span>9 Dec</span></div>
+    <div class="big">🎉 You fixed it!</div>
+    <div class="ba"><div class="photo" style="background:linear-gradient(160deg,#CBD5E1,#64748B)"><span class="tag">BEFORE</span>🧥</div><div class="photo" style="background:linear-gradient(160deg,#BBF7D0,#16A34A)"><span class="tag">AFTER</span>🧥</div></div>
+    <div class="card">
+      <div class="gl"><span>💶</span><div>A new hoodie would cost<small>your guess</small></div><b style="font-size:15px;color:var(--ink)">€30</b></div>
+      <div class="gl"><span>⚖️</span><div>Kept out of the bin<small>clothes ≈ 0.5 kg</small></div><b style="font-size:15px;color:var(--ink)">0.5 kg</b></div>
+    </div>
+    <div class="totals"><div><b>7</b><small>things fixed</small></div><div><b>€178</b><small>saved</small></div><div><b>7.3 kg</b><small>not in the bin</small></div></div>
+    <div style="flex:1"></div>
+    <div class="btn">Put it on my wall 📌</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-guides"><div class="label">5 · Beginner guides</div>
+  <div class="phone">
+    <div class="title">📘 8 beginner guides</div>
+    <div class="small">Safe repairs only: no electrics, gas or anything plugged in.</div>
+    <div class="card">
+      <div class="gl"><span>🔘</span><div>Sew on a button<small>10 min · needle, thread</small></div><b>✓ done</b></div>
+      <div class="gl"><span>🤏</span><div>Fix a zip slider<small>15 min · pliers</small></div><b>✓ done</b></div>
+      <div class="gl"><span>👖</span><div>Patch jeans<small>30 min · iron-on patch</small></div><b>✓ done</b></div>
+      <div class="gl"><span>🪑</span><div>Tighten a wobbly chair<small>15 min · Allen key</small></div><b>✓ done</b></div>
+      <div class="gl"><span>👟</span><div>Glue a shoe sole<small>20 min + 24 h dry · shoe glue</small></div><b>✓ done</b></div>
+      <div class="gl"><span>🎒</span><div>Fix a backpack strap<small>25 min · needle, strong thread</small></div><b>✓ done</b></div>
+      <div class="gl"><span>👓</span><div>Tighten glasses<small>5 min · tiny screwdriver</small></div><b>✓ done</b></div>
+      <div class="gl"><span>🧵</span><div>Sew a split seam<small>20 min · needle, thread</small></div><b></b></div>
+    </div>
+    <div class="nav"><div><b>🧰</b>Wall</div><div class="on"><b>📘</b>Guides</div><div><b>📤</b>Share</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-share"><div class="label">6 · Share card</div>
+  <div class="phone">
+    <div class="title">📤 Share your fix</div>
+    <div class="share">
+      <div style="font-weight:800;font-size:15px">🔧 I fixed my hoodie zip!</div>
+      <div class="ba"><div class="photo" style="background:linear-gradient(160deg,#CBD5E1,#64748B)"><span class="tag">BEFORE</span>🧥</div><div class="photo" style="background:linear-gradient(160deg,#BBF7D0,#16A34A)"><span class="tag">AFTER</span>🧥</div></div>
+      <div style="font-size:13px;color:#CBD2D9">18 minutes · pliers · no new hoodie needed</div>
+      <div class="totals" style="gap:6px"><div style="background:#334155"><b>7</b><small>fixed</small></div><div style="background:#334155"><b>€178</b><small>saved</small></div><div style="background:#334155"><b>7.3 kg</b><small>not wasted</small></div></div>
+    </div>
+    <div style="display:flex;gap:8px"><div class="btn light" style="flex:1">⬇️ Save image</div><div class="btn" style="flex:1">Share</div></div>
+    <div class="nav"><div><b>🧰</b>Wall</div><div><b>📘</b>Guides</div><div class="on"><b>📤</b>Share</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

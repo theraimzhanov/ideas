@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gift Whisper — screen mockups</title>
+<style>
+  :root{--bg:#FCF7FA;--ink:#2B1D28;--muted:#7D6A78;--accent:#BE185D;--soft:#FCE7F3;--ok:#16A34A;--line:#F1E2EC;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#EEDDE7;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2B1D28;box-shadow:0 16px 40px rgba(43,29,40,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(43,29,40,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .fr{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.fr:last-child{border:none}
+  .fr .av{width:40px;height:40px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0}
+  .fr .g{flex:1;font-weight:800;font-size:14px}.fr .g small{display:block;font-weight:400;font-size:11.5px;color:var(--muted)}
+  .fr .d{text-align:right;font-size:12px;color:var(--muted)}.fr .d b{display:block;font-size:17px;color:var(--ink)}
+  .fr.hot .d b{color:var(--accent)}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:700;background:#fff;border:2px solid var(--line)}
+  .chips span.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .input{background:#fff;border:2px solid var(--accent);border-radius:14px;padding:12px;font-size:15px;min-height:84px;line-height:1.4}
+  .kbd{position:absolute;left:0;right:0;bottom:0;height:150px;background:#D9D3D8;display:grid;grid-template-columns:repeat(10,1fr);gap:4px;padding:8px 4px}
+  .kbd i{background:#fff;border-radius:5px;display:block}
+  .hint{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.4}.hint:last-child{border:none}
+  .hint .ic{font-size:20px}.hint .g{flex:1}.hint small{display:block;color:var(--muted);font-size:11px}
+  .hint .ck{width:22px;height:22px;border-radius:6px;border:2px solid #D8C4D2;flex-shrink:0}
+  .hint .ck.on{background:var(--accent);border-color:var(--accent);position:relative}.hint .ck.on::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .banner{background:var(--accent);color:#fff;border-radius:18px;padding:14px}.banner small{color:#FBCFE8;font-size:12px}.banner b{display:block;font-size:19px;margin:3px 0}
+  .field{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.field:last-child{border:none}
+  .yr{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.yr:last-child{border:none}
+  .yr b{width:42px;color:var(--muted)}.yr span{flex:1}
+  .wish{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}.wish:last-child{border:none}
+  .link{background:#fff;border:2px dashed var(--accent);border-radius:12px;padding:10px;font-size:12px;color:var(--accent);font-weight:700;word-break:break-all}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🎁 Gift Whisper — screen mockups (v1)</h1>
+<p class="sub">Catch gift hints when you hear them; see them 10 days before the birthday. Today: Wed 9 Dec. All names are made up.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-upcoming"><div class="label">1 · Upcoming</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>4 friends</span></div>
+    <div class="title">Upcoming birthdays</div>
+    <div class="card">
+      <div class="fr hot"><div class="av">🌻</div><div class="g">Mira<small>Fri 19 Dec · 3 hints · €20</small></div><div class="d"><b>10</b>days</div></div>
+      <div class="fr"><div class="av">🎸</div><div class="g">Daniyar<small>Sat 3 Jan · 1 hint · €15</small></div><div class="d"><b>25</b>days</div></div>
+      <div class="fr"><div class="av">🐢</div><div class="g">Leo<small>14 Feb · 2 hints · €15</small></div><div class="d"><b>67</b>days</div></div>
+      <div class="fr"><div class="av">📚</div><div class="g">Sofia<small>2 Mar · no hints yet</small></div><div class="d"><b>83</b>days</div></div>
+    </div>
+    <div class="btn">🤫 Whisper a hint</div>
+    <div class="small center">Heard something they'd love? Save it now, in 5 seconds.</div>
+    <div class="nav"><div class="on"><b>🎂</b>Upcoming</div><div><b>📜</b>Given</div><div><b>⭐</b>My wishes</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-whisper"><div class="label">2 · Whisper a hint</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>9 Nov · 13:42</span></div>
+    <div class="title">🤫 Quick, before you forget</div>
+    <div class="sec">Who?</div>
+    <div class="chips"><span class="on">🌻 Mira</span><span>🎸 Daniyar</span><span>🐢 Leo</span><span>📚 Sofia</span></div>
+    <div class="sec">What did they say?</div>
+    <div class="input">Loves the cardamom buns at Café Lumo<span style="color:var(--accent)">|</span></div>
+    <div class="chips"><span>🎁 thing</span><span>🎟️ experience</span><span class="on">🍰 food</span></div>
+    <div class="btn">Save hint</div>
+    <div class="kbd"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div></div>
+
+  <div class="wrap" data-name="3-ten-days"><div class="label">3 · 10 days before</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec · 9:00</span><span>🔔</span></div>
+    <div class="banner"><small>IN 10 DAYS · FRI 19 DEC</small><b>🌻 Mira's birthday</b><small>Budget €20 · last year: yellow scarf</small></div>
+    <div class="sec">Her hints this year</div>
+    <div class="card">
+      <div class="hint"><span class="ic">🎁</span><div class="g">"My headphones only work on the left side"<small>14 Sep · 3 months ago</small></div><span class="ck"></span></div>
+      <div class="hint"><span class="ic">🎟️</span><div class="g">Wants to try climbing<small>2 Oct · 2 months ago</small></div><span class="ck on"></span></div>
+      <div class="hint"><span class="ic">🍰</span><div class="g">Loves the cardamom buns at Café Lumo<small>9 Nov · 1 month ago</small></div><span class="ck on"></span></div>
+    </div>
+    <div class="small">People like gifts they asked for more than surprises, so a hint is a great start.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Make a plan with 2 hints</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-plan"><div class="label">4 · The plan</div>
+  <div class="phone">
+    <div class="top"><span>‹ Mira</span><span>19 Dec</span></div>
+    <div class="title">Gift plan</div>
+    <div class="card" style="font-size:15px;font-weight:700;line-height:1.4">🧗 Climbing day pass for two<br>🍰 + 2 cardamom buns from Café Lumo</div>
+    <div class="card">
+      <div class="field"><span>Climbing pass (2 × €6)</span><b>€12</b></div>
+      <div class="field"><span>Buns (2 × €3)</span><b>€6</b></div>
+      <div class="field"><span>Total</span><b style="color:var(--ok)">€18 of €20 ✓</b></div>
+    </div>
+    <div class="card">
+      <div class="field"><span>🛒 Bought</span><span class="hint" style="border:none;padding:0"><span class="ck"></span></span></div>
+      <div class="field"><span>🎁 Given</span><span class="hint" style="border:none;padding:0"><span class="ck"></span></span></div>
+    </div>
+    <div class="small">✓ Not the same as past gifts (scarf 2025, book 2024).<br>Saved hint left for later: headphones 🎧</div>
+    <div style="flex:1"></div>
+    <div class="btn">Remind me 1 day before if not bought</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-given"><div class="label">5 · Gifts given</div>
+  <div class="phone">
+    <div class="top"><span>History</span><span>8 gifts</span></div>
+    <div class="title">📜 What I gave</div>
+    <div class="sec">🌻 Mira</div>
+    <div class="card"><div class="yr"><b>2025</b><span>Yellow scarf</span><span class="small">€15</span></div><div class="yr"><b>2024</b><span>"The Little Prince" book</span><span class="small">€9</span></div></div>
+    <div class="sec">🎸 Daniyar</div>
+    <div class="card"><div class="yr"><b>2025</b><span>Guitar strings + picks</span><span class="small">€14</span></div><div class="yr"><b>2024</b><span>💸 Money for pizza</span><span class="small">€15</span></div></div>
+    <div class="sec">🐢 Leo · 📚 Sofia</div>
+    <div class="card"><div class="yr"><b>2025</b><span>Leo: puzzle 1000 pieces · Sofia: tote bag</span></div><div class="yr"><b>2024</b><span>Leo: socks · Sofia: plant</span></div></div>
+    <div class="nav"><div><b>🎂</b>Upcoming</div><div class="on"><b>📜</b>Given</div><div><b>⭐</b>My wishes</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-my-wishes"><div class="label">6 · My wish list</div>
+  <div class="phone">
+    <div class="top"><span>My birthday: 4 Apr</span><span>4 wishes</span></div>
+    <div class="title">⭐ My wish list</div>
+    <div class="card">
+      <div class="wish">📷 Second-hand film camera</div>
+      <div class="wish">🎲 Any co-op board game</div>
+      <div class="wish">☕ A coffee with you (really!)</div>
+      <div class="wish">💸 Money for driving lessons</div>
+    </div>
+    <div class="small">✓ "Money is welcome too" is on: research shows people like money more than givers think.</div>
+    <div class="link">…github.io/gift-whisper/#w=eyJu…</div>
+    <div class="btn">Share my list</div>
+    <div class="nav"><div><b>🎂</b>Upcoming</div><div><b>📜</b>Given</div><div class="on"><b>⭐</b>My wishes</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
