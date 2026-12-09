@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yes, And — screen mockups</title>
+<style>
+  :root{--bg:#FFF9EC;--ink:#221A10;--muted:#7A6E5E;--accent:#DC2626;--gold:#F59E0B;--who:#2563EB;--where:#059669;--prob:#DC2626;--line:#EFE4CF;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#EADFC8;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #221A10;box-shadow:0 16px 40px rgba(34,26,16,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .phone.stage{background:radial-gradient(circle at 50% 0%,#5B1414 0%,#2A0A0A 60%);color:#fff}.phone.stage .top,.phone.stage .small{color:#E9C9C9}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .btn.gold{background:var(--gold);color:#221A10}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(34,26,16,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .game{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:9px 12px;box-shadow:0 2px 6px rgba(34,26,16,.06)}
+  .game .e{font-size:24px;width:34px;text-align:center}.game b{font-size:14px;display:block}.game small{font-size:11.5px;color:var(--muted)}
+  .game.on{outline:3px solid var(--accent)}
+  .players{display:flex;gap:6px;flex-wrap:wrap}.players span{font-size:12px;font-weight:700;background:#fff;border-radius:999px;padding:5px 10px;box-shadow:0 1px 4px rgba(34,26,16,.08)}
+  .tc{border-radius:16px;padding:12px 14px;color:#fff;position:relative}
+  .tc .k{font-size:11px;font-weight:900;letter-spacing:.12em;opacity:.85}
+  .tc .v{font-size:20px;font-weight:800;margin-top:2px}
+  .tc .rr{position:absolute;right:10px;top:10px;font-size:11px;background:rgba(255,255,255,.22);border-radius:8px;padding:3px 7px;font-weight:700}
+  .rule{background:var(--gold);color:#221A10;border-radius:12px;padding:9px;text-align:center;font-weight:800;font-size:14px}
+  .clock{font-size:84px;font-weight:900;text-align:center;letter-spacing:1px;line-height:1}
+  .mini{display:flex;flex-direction:column;gap:5px}
+  .mini div{font-size:12.5px;border-radius:10px;padding:6px 10px;background:rgba(255,255,255,.1)}
+  .mini b{font-size:10px;letter-spacing:.1em;opacity:.8;margin-right:6px}
+  .freeze{font-size:46px;font-weight:900;text-align:center;letter-spacing:.06em;color:#93C5FD;text-shadow:0 0 22px rgba(147,197,253,.6)}
+  .steps{font-size:13px;line-height:1.6;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px}
+  .fav{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.4}.fav:last-child{border:none}
+  .kpi{display:flex;gap:8px}.kpi div{flex:1;background:#fff;border-radius:12px;padding:8px;text-align:center;box-shadow:0 2px 8px rgba(34,26,16,.07)}
+  .kpi b{display:block;font-size:20px}.kpi small{font-size:11px;color:var(--muted)}
+  .prompt{background:#fff;border-radius:18px;padding:16px;font-size:19px;font-weight:700;text-align:center;font-family:Georgia,serif;line-height:1.35;box-shadow:0 2px 10px rgba(34,26,16,.08)}
+  .ya{display:flex;gap:6px;justify-content:center}.ya i{width:38px;height:38px;border-radius:50%;background:#F3EAD7;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:13px;color:var(--muted)}.ya i.f{background:var(--gold);color:#221A10}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🎭 Yes, And — screen mockups (v1)</h1>
+<p class="sub">Pass-the-phone improv. 120 WHO × 120 WHERE × 120 PROBLEM cards = 1,728,000 scenes. Example night: 4 players, 7 scenes (5 × 60 s + 2 freeze rounds × 90 s) = 8 minutes of play.</p>
+<div class="row">
+
+  <!-- 1 HOME -->
+  <div class="wrap" data-name="1-home"><div class="label">1 · Pick a game</div>
+  <div class="phone">
+    <div class="top"><span>Yes, And 🎭</span><span>4 players</span></div>
+    <div class="players"><span>Aida</span><span>Bek</span><span>Dana</span><span>Emil</span><span style="color:var(--accent)">＋</span></div>
+    <div class="sec">Game</div>
+    <div class="game"><span class="e">🎬</span><div><b>Scene</b><small>2 players · 60 s · 3 cards</small></div></div>
+    <div class="game on"><span class="e">🧊</span><div><b>Freeze</b><small>freeze, swap in, new scene · 90 s</small></div></div>
+    <div class="game"><span class="e">🔤</span><div><b>One word at a time</b><small>a story around the circle</small></div></div>
+    <div class="game"><span class="e">🎓</span><div><b>Expert</b><small>one "expert", everyone asks</small></div></div>
+    <div class="game"><span class="e">🎭</span><div><b>Emotion switch</b><small>new emotion every 15 s</small></div></div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">🎲 New scene</div>
+    <div class="nav"><div class="on"><b>🎭</b>Play</div><div><b>🗣️</b>Solo</div><div><b>⭐</b>Saved</div></div>
+  </div></div>
+
+  <!-- 2 CARDS -->
+  <div class="wrap" data-name="2-cards"><div class="label">2 · Three cards</div>
+  <div class="phone">
+    <div class="top"><span>Scene 1 · 🧊 Freeze</span><span>Aida + Bek</span></div>
+    <div class="title center">Your scene 🎬</div>
+    <div class="tc" style="background:var(--who)"><div class="k">WHO</div><div class="v">Two astronauts</div><div class="rr">↻</div></div>
+    <div class="tc" style="background:var(--where)"><div class="k">WHERE</div><div class="v">A tiny lift</div><div class="rr">↻</div></div>
+    <div class="tc" style="background:var(--prob)"><div class="k">PROBLEM</div><div class="v">One of you has hiccups</div><div class="rr">↻</div></div>
+    <div class="small center">↻ re-roll one card if nobody likes it</div>
+    <div class="rule">Every line: "Yes, and…"</div>
+    <div class="btn" style="margin-top:auto">🔔 Gong! Start 90 s</div>
+  </div></div>
+
+  <!-- 3 SCENE -->
+  <div class="wrap" data-name="3-scene"><div class="label">3 · Scene on</div>
+  <div class="phone stage">
+    <div class="top"><span>Scene 1 · Aida + Bek</span><span>🧊 Freeze · 90 s</span></div>
+    <div class="clock" style="margin-top:14px">1:07</div>
+    <div class="small center">left · buzzer at 0:00</div>
+    <div class="mini">
+      <div><b>WHO</b>Two astronauts</div>
+      <div><b>WHERE</b>A tiny lift</div>
+      <div><b>PROBLEM</b>One of you has hiccups</div>
+    </div>
+    <div class="rule">"Yes, and…"</div>
+    <div class="btn light" style="background:transparent;color:#fff;border-color:#E9C9C9">🆘 Help! Twist card</div>
+    <div class="btn" style="margin-top:auto;background:#3B82F6">🧊 FREEZE!</div>
+  </div></div>
+
+  <!-- 4 FREEZE -->
+  <div class="wrap" data-name="4-freeze"><div class="label">4 · Freeze!</div>
+  <div class="phone stage" style="background:radial-gradient(circle at 50% 0%,#1E3A8A 0%,#0B1530 65%)">
+    <div class="top"><span>Freeze round · 90 s</span><span>👏 clap</span></div>
+    <div class="freeze" style="margin-top:10px">FREEZE!</div>
+    <div class="steps">1. Aida and Bek hold their pose.<br>2. <b>Dana</b> taps Bek's shoulder and takes the exact pose.<br>3. A new scene starts from that pose, with a new place:</div>
+    <div class="tc" style="background:var(--where)"><div class="k">NEW WHERE</div><div class="v">A wedding cake shop</div></div>
+    <div class="small center">Aida + Dana now · 1:07 left in the round</div>
+    <div class="btn" style="margin-top:auto">▶ Go!</div>
+  </div></div>
+
+  <!-- 5 AFTER -->
+  <div class="wrap" data-name="5-after"><div class="label">5 · After the scene</div>
+  <div class="phone">
+    <div class="top"><span>Tonight</span><span>🔊 buzzer</span></div>
+    <div class="title">Scene! 👏</div>
+    <div class="card"><div style="font-size:13px;line-height:1.5"><b>Two astronauts</b> in <b>a tiny lift</b>, one has hiccups → freeze → <b>wedding cake shop</b></div></div>
+    <div class="btn gold">⭐ Save this scene</div>
+    <div class="kpi"><div><b>7</b><small>scenes</small></div><div><b>8:00</b><small>of play</small></div><div><b>4 / 4</b><small>played</small></div></div>
+    <div class="card small" style="line-height:1.5">Next up: <b>Dana + Emil</b> (pairs rotate, so everyone plays with everyone)</div>
+    <div class="btn" style="margin-top:auto">🎲 Next scene</div>
+    <div class="btn light">End for tonight</div>
+  </div></div>
+
+  <!-- 6 SOLO -->
+  <div class="wrap" data-name="6-solo"><div class="label">6 · Solo practice</div>
+  <div class="phone">
+    <div class="top"><span>Solo · out loud</span><span>1:12 left</span></div>
+    <div class="small">Say the line, then add 5 "Yes, and…" lines. Tap a circle after each one. Nothing is recorded.</div>
+    <div class="prompt">"I found a door inside my fridge."</div>
+    <div class="ya"><i class="f">1</i><i class="f">2</i><i class="f">3</i><i>4</i><i>5</i></div>
+    <div class="card" style="font-size:12.5px;line-height:1.55;color:var(--muted)"><i>Yes, and</i> it leads to a tiny town…<br><i>Yes, and</i> the mayor is a lemon…<br><i>Yes, and</i> she wants my milk for the town fountain…</div>
+    <div class="small center">This week: 3 solo sessions · no streak, no pressure</div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">🎲 New prompt</div>
+    <div class="nav"><div><b>🎭</b>Play</div><div class="on"><b>🗣️</b>Solo</div><div><b>⭐</b>Saved</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

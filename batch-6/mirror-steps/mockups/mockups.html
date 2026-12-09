@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mirror Steps — screen mockups</title>
+<style>
+  :root{--bg:#14101F;--panel:#221B33;--ink:#fff;--muted:#A79FBA;--accent:#F43F5E;--accent2:#A855F7;--ok:#22C55E;--line:#2F2745}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#2A2240;color:#fff;padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:#C9C1DA;font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:#FDA4AF;letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #0A0712;box-shadow:0 16px 40px rgba(0,0,0,.4);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:transparent;border:2px solid #4B3F68}
+  .card{background:var(--panel);border-radius:14px;padding:10px 12px}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .vid{border-radius:14px;position:relative;overflow:hidden;background:linear-gradient(160deg,#3B2A5E,#1E1633);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .vid .d{font-size:64px}
+  .vid .tag{position:absolute;left:8px;top:8px;font-size:10.5px;font-weight:800;background:rgba(0,0,0,.5);border-radius:6px;padding:3px 7px}
+  .vid .tag.r{left:auto;right:8px}
+  .mir{transform:scaleX(-1)}
+  .cam{background:linear-gradient(160deg,#2E3B4E,#1A2230)}
+  .vitem{display:flex;gap:10px;align-items:center;background:var(--panel);border-radius:14px;padding:9px}
+  .vitem .th{width:58px;height:58px;border-radius:10px;background:linear-gradient(160deg,#3B2A5E,#1E1633);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
+  .vitem b{font-size:14px;display:block}.vitem small{font-size:11.5px;color:var(--muted)}
+  .pbar{height:6px;border-radius:4px;background:#3A3052;overflow:hidden;margin-top:5px}.pbar i{display:block;height:100%;background:var(--ok)}
+  .tl{position:relative;height:44px;background:#1B1529;border-radius:10px;overflow:hidden}
+  .tl .seg{position:absolute;top:6px;bottom:6px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}
+  .parts{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .parts div{background:var(--panel);border-radius:12px;padding:8px 10px;font-size:12px}
+  .parts b{font-size:13px;display:block}.parts .on{outline:2px solid var(--accent)}
+  .spd{display:flex;gap:6px}.spd span{flex:1;text-align:center;border-radius:10px;padding:8px 0;font-size:13px;font-weight:800;background:var(--panel);color:var(--muted)}.spd span.on{background:var(--accent);color:#fff}
+  .count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:900;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+  .ctl{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted)}
+  .ladder{display:flex;flex-direction:column;gap:8px}
+  .rung{display:flex;align-items:center;gap:10px;background:var(--panel);border-radius:14px;padding:10px 12px}
+  .rung .s{font-size:20px;font-weight:900;width:56px}.rung.done{outline:2px solid var(--ok)}.rung.now{outline:2px solid var(--accent)}.rung.lock{opacity:.45}
+  .dots{display:flex;gap:4px}.dots i{width:12px;height:12px;border-radius:50%;background:#3A3052}.dots i.f{background:var(--ok)}
+  .chain{display:flex;gap:4px}.chain div{flex:1;border-radius:8px;padding:10px 0;text-align:center;font-weight:800;font-size:13px}
+  .week{display:flex;justify-content:space-between;align-items:flex-end;height:110px;padding:0 4px}
+  .week .c{display:flex;flex-direction:column;align-items:center;gap:3px;width:30px;font-size:11px;color:var(--muted)}
+  .week .c i{display:block;width:20px;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--accent),var(--accent2))}
+  .week .c b{font-size:10.5px;color:#fff}
+  .big{font-size:30px;font-weight:800}.unit{font-size:14px;color:var(--muted);font-weight:600}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#0F0B18;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:#FDA4AF;font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>💃 Mirror Steps — screen mockups (v1)</h1>
+<p class="sub">Example: a 2:04 class video at 120 BPM. Count 1 at 0:32 → 6 parts of 8 counts (4 s each). Part 3 practised at 50% = an 8-second loop.</p>
+<div class="row">
+
+  <!-- 1 LIBRARY -->
+  <div class="wrap" data-name="1-library"><div class="label">1 · My videos</div>
+  <div class="phone">
+    <div class="top"><span>Mirror Steps</span><span>📱 stays on your phone</span></div>
+    <div class="title">Learn a dance 💃</div>
+    <div class="vitem"><div class="th">🕺</div><div style="flex:1"><b>Hip-hop class combo</b><small>2:04 · 120 BPM · 6 parts</small><div class="pbar"><i style="width:50%"></i></div><small>3 of 6 parts at full speed</small></div></div>
+    <div class="vitem"><div class="th">💃</div><div style="flex:1"><b>Kara Jorgo (folk) – Aida's video</b><small>0:58 · 104 BPM · 4 parts</small><div class="pbar"><i style="width:100%"></i></div><small>4 of 4 ✓ learned</small></div></div>
+    <div class="vitem"><div class="th">🪩</div><div style="flex:1"><b>Party routine</b><small>1:30 · 128 BPM · not cut yet</small></div></div>
+    <div class="card small" style="line-height:1.5">🔒 Videos stay on this phone. Nothing is uploaded. The camera mirror is never recorded.</div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">＋ Load a video</div>
+    <div class="nav"><div class="on"><b>🎬</b>Videos</div><div><b>🔁</b>Practise</div><div><b>📈</b>Log</div></div>
+  </div></div>
+
+  <!-- 2 PARTS -->
+  <div class="wrap" data-name="2-parts"><div class="label">2 · Cut into 8-counts</div>
+  <div class="phone">
+    <div class="top"><span>Hip-hop class combo</span><span>2:04</span></div>
+    <div class="card center"><div class="sec">Tempo</div><div class="big">120 <span class="unit">BPM</span></div><div class="small">from 8 taps · 1 eight-count = 4.0 s</div></div>
+    <div class="sec">Count 1 at 0:32 · ±0.1 s</div>
+    <div class="tl">
+      <div class="seg" style="left:3%;width:14%;background:#22C55E">1</div>
+      <div class="seg" style="left:19%;width:14%;background:#22C55E">2</div>
+      <div class="seg" style="left:35%;width:14%;background:var(--accent)">3</div>
+      <div class="seg" style="left:51%;width:14%;background:#22C55E">4</div>
+      <div class="seg" style="left:67%;width:14%;background:#4B3F68">5</div>
+      <div class="seg" style="left:83%;width:14%;background:#4B3F68">6</div>
+    </div>
+    <div class="parts">
+      <div><b>1 · 0:32–0:36</b>✅ 100%</div>
+      <div><b>2 · 0:36–0:40</b>✅ 100%</div>
+      <div class="on"><b>3 · 0:40–0:44</b>🔁 50% now</div>
+      <div><b>4 · 0:44–0:48</b>✅ 100%</div>
+      <div><b>5 · 0:48–0:52</b>○ new</div>
+      <div><b>6 · 0:52–0:56</b>○ new</div>
+    </div>
+    <div class="btn" style="margin-top:auto">🔁 Practise part 3</div>
+  </div></div>
+
+  <!-- 3 PRACTISE -->
+  <div class="wrap" data-name="3-practise"><div class="label">3 · Practise a part</div>
+  <div class="phone" style="gap:8px">
+    <div class="top"><span>Part 3 · 0:40–0:44</span><span>loop 7</span></div>
+    <div class="vid" style="height:200px"><span class="tag">🪞 MIRRORED</span><span class="tag r">50% · 8 s loop</span><div class="d mir">🕺</div><div class="count">6</div></div>
+    <div class="vid cam" style="height:170px"><span class="tag">📷 YOU (not recorded)</span><div class="d mir">🧍</div></div>
+    <div class="ctl"><span>🔊 "5, 6, 7, 8" · beep every 1.0 s</span><span>📷 on</span></div>
+    <div class="spd"><span class="on">50%</span><span>75%</span><span>100%</span></div>
+    <div class="btn" style="margin-top:auto">✅ Got it at 50%</div>
+  </div></div>
+
+  <!-- 4 LADDER -->
+  <div class="wrap" data-name="4-ladder"><div class="label">4 · Speed ladder</div>
+  <div class="phone">
+    <div class="top"><span>Part 3</span><span>🪞 mirrored</span></div>
+    <div class="title">Nice! Next step ⬆️</div>
+    <div class="small">Do 3 loops that feel clean, then move up. You decide, no scoring.</div>
+    <div class="ladder">
+      <div class="rung lock"><span class="s">100%</span><div style="flex:1"><b style="font-size:13px">Full speed</b><div class="small">4.0 s loop</div></div>🔒</div>
+      <div class="rung now"><span class="s">75%</span><div style="flex:1"><b style="font-size:13px">Getting there</b><div class="small">5.3 s loop</div></div><div class="dots"><i class="f"></i><i></i><i></i></div></div>
+      <div class="rung done"><span class="s">50%</span><div style="flex:1"><b style="font-size:13px">Slow</b><div class="small">8.0 s loop · 7 loops</div></div>✅</div>
+    </div>
+    <div class="card small" style="line-height:1.5">💡 Tricky bit? Tap a beat on the video to loop only counts 5–8 (2 s).</div>
+    <div class="btn" style="margin-top:auto">▶ Practise at 75%</div>
+  </div></div>
+
+  <!-- 5 CHAIN -->
+  <div class="wrap" data-name="5-chain"><div class="label">5 · Chain parts</div>
+  <div class="phone">
+    <div class="top"><span>Chain 1 → 4</span><span>0:32–0:48</span></div>
+    <div class="vid" style="height:230px"><span class="tag">🪞 MIRRORED</span><span class="tag r">100% · 16 s</span><div class="d mir" style="font-size:80px">🕺</div></div>
+    <div class="chain"><div style="background:#22C55E">1</div><div style="background:#22C55E">2</div><div style="background:var(--accent)">3</div><div style="background:#22C55E">4</div></div>
+    <div class="small center">Now in part 3 · 0:41.5</div>
+    <div class="spd"><span>50%</span><span>75%</span><span class="on">100%</span></div>
+    <div class="card small" style="line-height:1.5">Part 3 is only ✅ at 50% so far. If the chain feels too fast, drop to 75% for the whole chain.</div>
+    <div class="btn light" style="margin-top:auto">⏹ Stop</div>
+  </div></div>
+
+  <!-- 6 LOG -->
+  <div class="wrap" data-name="6-log"><div class="label">6 · Practice log</div>
+  <div class="phone">
+    <div class="top"><span>This week</span><span>Mon 7 – Sun 13 Dec</span></div>
+    <div><span class="big">65</span> <span class="unit">minutes danced</span></div>
+    <div class="card">
+      <div class="week">
+        <div class="c"><b>12</b><i style="height:48px"></i>Mon</div>
+        <div class="c"><b>0</b><i style="height:2px"></i>Tue</div>
+        <div class="c"><b>15</b><i style="height:60px"></i>Wed</div>
+        <div class="c"><b>10</b><i style="height:40px"></i>Thu</div>
+        <div class="c"><b>0</b><i style="height:2px"></i>Fri</div>
+        <div class="c"><b>20</b><i style="height:80px"></i>Sat</div>
+        <div class="c"><b>8</b><i style="height:32px"></i>Sun</div>
+      </div>
+    </div>
+    <div class="card" style="font-size:13px;line-height:1.7">🎬 Hip-hop combo: <b>3 of 6</b> at 100%<br>💃 Kara Jorgo: <b>4 of 4</b> ✓</div>
+    <div class="card" style="font-size:13px;line-height:1.5"><div class="sec" style="margin-bottom:4px">Your mood check (optional)</div>Before 😐 <b>3.0</b> → after 🙂 <b>4.2</b> <span class="small">(5 sessions)</span><div class="small">Just for you. Not a science test.</div></div>
+    <div class="nav"><div><b>🎬</b>Videos</div><div><b>🔁</b>Practise</div><div class="on"><b>📈</b>Log</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
