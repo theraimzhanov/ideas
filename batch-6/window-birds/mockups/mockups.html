@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Window Birds — screen mockups</title>
+<style>
+  :root{--bg:#F4F7F0;--ink:#1F2A1C;--muted:#6B7A66;--accent:#4D7C0F;--sky:#0EA5E9;--ok:#16A34A;--line:#E1E8DA;--card:#fff;--star:#F59E0B}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCE5D3;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1F2A1C;box-shadow:0 16px 40px rgba(31,42,28,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(31,42,28,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .win{height:150px;border-radius:16px;background:linear-gradient(180deg,#BAE6FD,#E0F2FE 60%,#D9F99D 60%,#A3C76A);border:8px solid #fff;box-shadow:0 2px 10px rgba(31,42,28,.1);position:relative;display:flex;align-items:flex-end;justify-content:center;gap:6px;padding-bottom:22px}
+  .win::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:6px solid #fff}
+  .win::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:6px solid #fff}
+  .clock{font-size:54px;font-weight:900;text-align:center;font-variant-numeric:tabular-nums;color:var(--accent)}
+  .t{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)}.t:last-child{border:none}
+  .t .n{flex:1;font-size:12.5px;font-weight:600;white-space:nowrap}.t .c{font-size:18px;font-weight:800;width:26px;text-align:center}
+  .pm{width:24px;height:24px;border-radius:50%;background:#EEF3E8;display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent)}
+  .pick{display:flex;gap:6px}.pick div{flex:1;border-radius:12px;background:#fff;padding:6px 0;text-align:center;font-size:11px;font-weight:700;box-shadow:0 1px 4px rgba(31,42,28,.08)}
+  .pick div.on{outline:3px solid var(--accent)}
+  .cols{display:flex;gap:5px}.cols i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}.cols i.on{outline:3px solid var(--ink)}
+  .match{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:7px 10px;box-shadow:0 2px 6px rgba(31,42,28,.07)}
+  .match b{font-size:13.5px;display:block}.match small{font-size:11px;color:var(--muted)}
+  .match.on{outline:3px solid var(--accent)}
+  .big{font-size:30px;font-weight:800}.unit{font-size:14px;color:var(--muted);font-weight:600}
+  .kpi{display:flex;gap:8px}.kpi div{flex:1;background:#fff;border-radius:12px;padding:8px;text-align:center;box-shadow:0 2px 8px rgba(31,42,28,.07)}
+  .kpi b{display:block;font-size:22px}.kpi small{font-size:11px;color:var(--muted)}
+  .life{font-size:12.5px}.life div{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px solid var(--line)}.life div:last-child{border:none}
+  .life .new{color:var(--star);font-weight:800}
+  .wk{display:flex;justify-content:space-between;align-items:flex-end;height:110px;padding:0 4px}
+  .wk .c{display:flex;flex-direction:column;align-items:center;gap:3px;width:30px;font-size:10.5px;color:var(--muted)}
+  .wk .c i{display:block;width:22px;border-radius:6px 6px 2px 2px;background:var(--accent)}
+  .wk .c b{font-size:11px;color:var(--ink)}
+  .csv{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;background:#1F2A1C;color:#D9F99D;border-radius:10px;padding:8px;line-height:1.5;white-space:pre}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🐦 Window Birds — screen mockups (v1)</h1>
+<p class="sub">Example: a 10-minute count on Wed 9 Dec, 08:10–08:20, "Central Asia city" pack (30 birds). Result: 19 birds, 6 species, 1 new.</p>
+<div class="row">
+
+  <!-- 1 START -->
+  <div class="wrap" data-name="1-start"><div class="label">1 · Start a count</div>
+  <div class="phone">
+    <div class="top"><span>Wed 9 Dec · 08:10</span><span>❄️ −3 °C</span></div>
+    <div class="title">10 minutes at the window 🪟</div>
+    <div class="win"><svg width="44" height="44" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#A47148"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#D6CBB8"/><path d="M8 26 L1 22 L4 31 Z" fill="#7A4E2D"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#7A4E2D"/><circle cx="34" cy="17" r="8" fill="#8B8B8B"/><path d="M26 15 A8 8 0 0 1 42 15 Z" fill="#7C8A96"/><circle cx="35" cy="19" r="3.2" fill="#E8E2D6"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#555"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><svg width="44" height="44" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#9CA3AF"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#B6BCC6"/><path d="M8 26 L1 22 L4 31 Z" fill="#6B7280"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#6B7280"/><circle cx="34" cy="17" r="8" fill="#6B7280"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#555"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><svg width="44" height="44" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#FACC15"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#FDE047"/><path d="M8 26 L1 22 L4 31 Z" fill="#4B6B4F"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#4B6B4F"/><circle cx="34" cy="17" r="8" fill="#111827"/><circle cx="35" cy="19" r="3.2" fill="#FFFFFF"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#111"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg></div>
+    <div class="card" style="font-size:13px;line-height:1.5"><div class="sec">Bird pack</div>📍 Central Asia city · 30 birds<br><span class="small">December: 24 of them are around</span></div>
+    <div class="card small" style="line-height:1.5">Last count (Sun): 15 birds, 5 species. Life list: <b>13</b> species since 28 Oct.</div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">⏱️ Start 10-minute count</div>
+    <div class="nav"><div class="on"><b>🪟</b>Count</div><div><b>📖</b>Life list</div><div><b>📈</b>Season</div></div>
+  </div></div>
+
+  <!-- 2 COUNTING -->
+  <div class="wrap" data-name="2-count"><div class="label">2 · Counting</div>
+  <div class="phone">
+    <div class="top"><span>08:13 · screen stays on</span><span>13 birds</span></div>
+    <div class="clock">6:42</div>
+    <div class="small center">left of 10:00</div>
+    <div class="card" style="padding:4px 12px">
+      <div class="t"><svg width="30" height="30" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#A47148"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#D6CBB8"/><path d="M8 26 L1 22 L4 31 Z" fill="#7A4E2D"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#7A4E2D"/><circle cx="34" cy="17" r="8" fill="#8B8B8B"/><path d="M26 15 A8 8 0 0 1 42 15 Z" fill="#7C8A96"/><circle cx="35" cy="19" r="3.2" fill="#E8E2D6"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#555"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><span class="n">House sparrow</span><span class="pm">−</span><span class="c">5</span><span class="pm">+</span></div>
+      <div class="t"><svg width="30" height="30" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#9CA3AF"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#B6BCC6"/><path d="M8 26 L1 22 L4 31 Z" fill="#6B7280"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#6B7280"/><circle cx="34" cy="17" r="8" fill="#6B7280"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#555"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><span class="n">Rock dove</span><span class="pm">−</span><span class="c">4</span><span class="pm">+</span></div>
+      <div class="t"><svg width="30" height="30" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#6B4226"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#8A5A3A"/><path d="M8 26 L1 22 L4 31 Z" fill="#3F2A1A"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#3F2A1A"/><circle cx="34" cy="17" r="8" fill="#111827"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#FACC15"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><span class="n">Common myna</span><span class="pm">−</span><span class="c">2</span><span class="pm">+</span></div>
+      <div class="t"><svg width="30" height="30" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#9CA3AF"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#A3A9B3"/><path d="M8 26 L1 22 L4 31 Z" fill="#111827"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#111827"/><circle cx="34" cy="17" r="8" fill="#111827"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#111"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><span class="n">Carrion crow</span><span class="pm">−</span><span class="c">2</span><span class="pm">+</span></div>
+    </div>
+    <div class="small center">Flocks: count the most you see at one time.</div>
+    <div class="btn" style="margin-top:auto">＋ A new bird</div>
+    <div class="btn light">⏹ End count</div>
+  </div></div>
+
+  <!-- 3 ADD -->
+  <div class="wrap" data-name="3-add"><div class="label">3 · What did it look like?</div>
+  <div class="phone">
+    <div class="top"><span>Add a bird</span><span>6:05 left</span></div>
+    <div class="sec">Size</div>
+    <div class="pick"><div class="on">🐤<br>sparrow</div><div>🕊️<br>pigeon</div><div>🐦‍⬛<br>crow</div></div>
+    <div class="sec">Main colour</div>
+    <div class="cols"><i style="background:#8B5A2B"></i><i style="background:#9CA3AF"></i><i style="background:#111827"></i><i style="background:#F8FAFC"></i><i class="on" style="background:#FACC15"></i><i style="background:#84A63A"></i><i style="background:#DC2626"></i><i style="background:#3B82F6"></i></div>
+    <div class="sec">3 matches in December</div>
+    <div class="match on"><svg width="44" height="44" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#FACC15"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#FDE047"/><path d="M8 26 L1 22 L4 31 Z" fill="#4B6B4F"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#4B6B4F"/><circle cx="34" cy="17" r="8" fill="#111827"/><circle cx="35" cy="19" r="3.2" fill="#FFFFFF"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#111"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><div><b>Great tit</b><small>yellow belly, black stripe down the chest</small></div></div>
+    <div class="match"><svg width="44" height="44" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#84A63A"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#B5CB5A"/><path d="M8 26 L1 22 L4 31 Z" fill="#5F7F2A"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#5F7F2A"/><circle cx="34" cy="17" r="8" fill="#7C9A3A"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#E5B6A0"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><div><b>Greenfinch</b><small>olive-green, yellow wing edge</small></div></div>
+    <div class="match"><svg width="44" height="44" viewBox="0 0 48 48"><ellipse cx="22" cy="28" rx="15" ry="11" fill="#C8A27A"/><ellipse cx="24" cy="31" rx="10" ry="7" fill="#EADBC8"/><path d="M8 26 L1 22 L4 31 Z" fill="#111827"/><ellipse cx="18" cy="26" rx="9" ry="6" fill="#111827"/><circle cx="34" cy="17" r="8" fill="#B91C1C"/><path d="M26 15 A8 8 0 0 1 42 15 Z" fill="#111827"/><circle cx="35" cy="19" r="3.2" fill="#FFFFFF"/><circle cx="36" cy="15.5" r="1.6" fill="#111"/><path d="M41 16 L47 18 L41 20 Z" fill="#E5D3C0"/><line x1="20" y1="38" x2="19" y2="45" stroke="#6B4F2A" stroke-width="2"/><line x1="25" y1="38" x2="26" y2="45" stroke="#6B4F2A" stroke-width="2"/></svg><div><b>Goldfinch</b><small>red face, yellow wing bar</small></div></div>
+    <div class="small center">Golden oriole hidden (summer only) · <u>not sure</u></div>
+  </div></div>
+
+  <!-- 4 SUMMARY -->
+  <div class="wrap" data-name="4-summary"><div class="label">4 · Count done</div>
+  <div class="phone">
+    <div class="top"><span>08:10–08:20</span><span>10 min</span></div>
+    <div class="title">Nice count! 🐦</div>
+    <div class="kpi"><div><b>19</b><small>birds</small></div><div><b>6</b><small>species</small></div><div><b style="color:var(--star)">1 ⭐</b><small>new</small></div></div>
+    <div class="card" style="padding:4px 12px">
+      <div class="t"><span class="n">House sparrow</span><span class="c">7</span></div>
+      <div class="t"><span class="n">Rock dove</span><span class="c">4</span></div>
+      <div class="t"><span class="n">Common myna</span><span class="c">3</span></div>
+      <div class="t"><span class="n">Great tit ⭐ first time!</span><span class="c">2</span></div>
+      <div class="t"><span class="n">Carrion crow</span><span class="c">2</span></div>
+      <div class="t"><span class="n">Common magpie</span><span class="c">1</span></div>
+    </div>
+    <div class="card small" style="line-height:1.5">Life list: <b>13 → 14</b> species. Saved for the season chart and CSV.</div>
+    <div class="btn" style="margin-top:auto">📖 See my life list</div>
+  </div></div>
+
+  <!-- 5 LIFE -->
+  <div class="wrap" data-name="5-life"><div class="label">5 · Life list</div>
+  <div class="phone">
+    <div class="top"><span>Since 28 Oct</span><span>14 of 30 in the pack</span></div>
+    <div class="title">My birds 📖</div>
+    <div class="card life">
+      <div class="new"><span>⭐ Great tit</span><span>9 Dec</span></div>
+      <div><span>Jackdaw</span><span>29 Nov</span></div>
+      <div><span>Rook</span><span>22 Nov</span></div>
+      <div><span>Common starling</span><span>15 Nov</span></div>
+      <div><span>Eurasian blackbird</span><span>15 Nov</span></div>
+      <div><span>White wagtail</span><span>8 Nov</span></div>
+      <div><span>Laughing dove</span><span>4 Nov</span></div>
+      <div><span>Collared dove</span><span>1 Nov</span></div>
+      <div><span>Tree sparrow</span><span>1 Nov</span></div>
+      <div><span>Common magpie</span><span>30 Oct</span></div>
+      <div><span>Carrion crow</span><span>28 Oct</span></div>
+      <div><span>Common myna</span><span>28 Oct</span></div>
+      <div><span>Rock dove</span><span>28 Oct</span></div>
+      <div><span>House sparrow</span><span>28 Oct</span></div>
+    </div>
+    <div class="nav"><div><b>🪟</b>Count</div><div class="on"><b>📖</b>Life list</div><div><b>📈</b>Season</div></div>
+  </div></div>
+
+  <!-- 6 SEASON -->
+  <div class="wrap" data-name="6-season"><div class="label">6 · Season &amp; export</div>
+  <div class="phone">
+    <div class="top"><span>12 counts · 7 weeks</span><span>📈 season</span></div>
+    <div class="sec">Most species in one count, per week</div>
+    <div class="card">
+      <div class="wk"><div class="c"><b>4</b><i style="height:48px"></i>W1</div><div class="c"><b>4</b><i style="height:48px"></i>W2</div><div class="c"><b>4</b><i style="height:48px"></i>W3</div><div class="c"><b>5</b><i style="height:60px"></i>W4</div><div class="c"><b>5</b><i style="height:60px"></i>W5</div><div class="c"><b>5</b><i style="height:60px"></i>W6</div><div class="c"><b>6</b><i style="height:72px"></i>W7</div></div>
+      <div class="small center">weeks from Mon 26 Oct · W7 = this week</div>
+    </div>
+    <div class="small">You're seeing more because you know what to look for. Same window!</div>
+    <div class="sec">CSV (for eBird or a class report)</div>
+    <div class="csv">date,start,mins,species,count
+2026-12-09,08:10,10,House sparrow,7
+2026-12-09,08:10,10,Rock dove,4
+2026-12-09,08:10,10,Great tit,2
+…  (52 rows)</div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">⬇️ Download CSV</div>
+    <div class="nav"><div><b>🪟</b>Count</div><div><b>📖</b>Life list</div><div class="on"><b>📈</b>Season</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

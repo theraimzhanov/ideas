@@ -7,5 +7,5 @@ One part per hourly tick (see [CATCH-UP.md](../CATCH-UP.md)). Each idea gets its
 - [x] **Part 3** — Full plan + design: Help Hour + Slow Look → [help-hour](help-hour/plan.md) · [slow-look](slow-look/plan.md)
 - [x] **Part 4** — Full plan + design: Mirror Steps + Yes, And → [mirror-steps](mirror-steps/plan.md) · [yes-and](yes-and/plan.md)
 - [x] **Part 5** — Full plan + design: Two-Mic Pod + Same Grid → [two-mic-pod](two-mic-pod/plan.md) · [same-grid](same-grid/plan.md)
-- [ ] **Part 6** — Full plan + design: Window Birds + Set Gaps
+- [x] **Part 6** — Full plan + design: Window Birds + Set Gaps → [window-birds](window-birds/plan.md) · [set-gaps](set-gaps/plan.md)
 - [ ] **Part 7** — Compare ALL 55 ideas (batches 1–6), update top 3 → `comparison.md` + main `README.md`; final summary

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Set Gaps — screen mockups</title>
+<style>
+  :root{--bg:#FFFBF5;--ink:#1C1917;--muted:#78716C;--accent:#EA580C;--have:#16A34A;--dbl:#2563EB;--miss:#E7E5E4;--line:#EDE7DF;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#ECE3D6;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1C1917;box-shadow:0 16px 40px rgba(28,25,23,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(28,25,23,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .set{background:#fff;border-radius:16px;padding:12px;box-shadow:0 2px 8px rgba(28,25,23,.07)}
+  .set b{font-size:15px}.set .meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:3px}
+  .bar{height:10px;border-radius:9px;background:var(--miss);overflow:hidden;margin-top:7px}.bar i{display:block;height:100%;background:var(--have);border-radius:9px}
+  .grid{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+  .s{aspect-ratio:1;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:800;position:relative}
+  .s.h{background:#DCFCE7;color:#166534}.s.m{background:#fff;color:#A8A29E;border:1.5px dashed #D6D3D1}.s.d{background:var(--dbl);color:#fff}
+  .s sup{position:absolute;right:2px;top:1px;font-size:8px}
+  .leg{display:flex;gap:10px;font-size:11.5px;color:var(--muted)}.leg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+  .kpi{display:flex;gap:8px}.kpi div{flex:1;background:#fff;border-radius:12px;padding:7px;text-align:center;box-shadow:0 2px 8px rgba(28,25,23,.07)}
+  .kpi b{display:block;font-size:19px}.kpi small{font-size:11px;color:var(--muted)}
+  .pg{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.pg:last-child{border:none}
+  .pg .n{width:74px;font-weight:700}.pg .b{flex:1}.pg small{font-size:11px;color:var(--muted);display:block}
+  .qr{display:grid;grid-template-columns:repeat(25,1fr);width:180px;height:180px;margin:0 auto;background:#fff;padding:8px;border-radius:10px;box-shadow:0 2px 8px rgba(28,25,23,.1)}
+  .qr i{display:block}.qr i.k{background:#1C1917}
+  .gg{display:flex;gap:8px}.gg div{flex:1;border-radius:14px;padding:10px;text-align:center;color:#fff}
+  .gg b{display:block;font-size:30px}.gg small{font-size:12px;font-weight:600}
+  .nums{display:flex;flex-wrap:wrap;gap:4px}.nums span{font-size:12px;font-weight:800;border-radius:7px;padding:3px 6px}
+  .nums.give span{background:#DBEAFE;color:#1E40AF}.nums.get span{background:#DCFCE7;color:#166534}.nums.get span.pc{outline:2px solid var(--accent)}
+  .big{font-size:30px;font-weight:800}.unit{font-size:14px;color:var(--muted);font-weight:600}
+  .party{background:linear-gradient(135deg,#FDBA74,#F472B6);border-radius:18px;color:#fff;padding:14px;text-align:center}
+  .party b{font-size:20px;display:block}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🗂️ Set Gaps — screen mockups (v1)</h1>
+<p class="sub">Example: Aida's football sticker album, 640 stickers: 512 have (80%), 128 missing, 47 doubles. Swap with Bek: 9 ↔ 9 → 521 (81.4%), Page 1 complete.</p>
+<div class="row">
+
+  <!-- 1 SETS -->
+  <div class="wrap" data-name="1-sets"><div class="label">1 · My sets</div>
+  <div class="phone">
+    <div class="top"><span>Set Gaps</span><span>3 sets</span></div>
+    <div class="title">My collections 🗂️</div>
+    <div class="set"><b>⚽ Football album 2026</b><div class="meta"><span>512 / 640 · 128 missing</span><span>47 doubles</span></div><div class="bar"><i style="width:80%"></i></div><div class="meta"><span>80%</span><span>32 pages of 20</span></div></div>
+    <div class="set"><b>🪙 Coins of Kyrgyzstan</b><div class="meta"><span>23 / 31 · 8 missing</span><span>5 doubles</span></div><div class="bar"><i style="width:74%"></i></div><div class="meta"><span>74%</span><span>by year</span></div></div>
+    <div class="set"><b>🐱 Cat sticker pack</b><div class="meta"><span>40 / 40</span><span>3 doubles</span></div><div class="bar"><i style="width:100%;background:var(--accent)"></i></div><div class="meta"><span>100% 🎉 complete</span><span></span></div></div>
+    <div class="btn light" style="margin-top:auto;margin-bottom:62px">＋ New set</div>
+    <div class="nav"><div class="on"><b>🗂️</b>Sets</div><div><b>🔄</b>Swap</div><div><b>🕘</b>History</div></div>
+  </div></div>
+
+  <!-- 2 GRID -->
+  <div class="wrap" data-name="2-grid"><div class="label">2 · The grid</div>
+  <div class="phone">
+    <div class="top"><span>⚽ Football album 2026</span><span>80%</span></div>
+    <div class="kpi"><div><b>512</b><small>have</small></div><div><b>128</b><small>missing</small></div><div><b>47</b><small>doubles</small></div></div>
+    <div class="sec">Stickers 1–60 (pages 1–3)</div>
+    <div class="grid"><div class="s h">1</div><div class="s d">2<sup>×2</sup></div><div class="s h">3</div><div class="s m">4</div><div class="s h">5</div><div class="s h">6</div><div class="s h">7</div><div class="s d">8<sup>×3</sup></div><div class="s h">9</div><div class="s h">10</div><div class="s m">11</div><div class="s h">12</div><div class="s h">13</div><div class="s h">14</div><div class="s d">15<sup>×2</sup></div><div class="s h">16</div><div class="s m">17</div><div class="s h">18</div><div class="s h">19</div><div class="s h">20</div><div class="s h">21</div><div class="s h">22</div><div class="s m">23</div><div class="s h">24</div><div class="s h">25</div><div class="s h">26</div><div class="s h">27</div><div class="s h">28</div><div class="s m">29</div><div class="s h">30</div><div class="s h">31</div><div class="s h">32</div><div class="s d">33<sup>×2</sup></div><div class="s h">34</div><div class="s h">35</div><div class="s h">36</div><div class="s h">37</div><div class="s m">38</div><div class="s h">39</div><div class="s d">40<sup>×2</sup></div><div class="s h">41</div><div class="s h">42</div><div class="s h">43</div><div class="s m">44</div><div class="s h">45</div><div class="s h">46</div><div class="s h">47</div><div class="s h">48</div><div class="s h">49</div><div class="s h">50</div><div class="s m">51</div><div class="s d">52<sup>×2</sup></div><div class="s h">53</div><div class="s h">54</div><div class="s h">55</div><div class="s h">56</div><div class="s m">57</div><div class="s h">58</div><div class="s h">59</div><div class="s h">60</div></div>
+    <div class="leg"><span><i style="background:#DCFCE7"></i>have</span><span><i style="background:#fff;border:1.5px dashed #D6D3D1"></i>missing</span><span><i style="background:var(--dbl)"></i>double ×n</span></div>
+    <div class="small">Tap: missing → have → double. Or type "61–80, 85".</div>
+    <div class="nav"><div class="on"><b>🗂️</b>Sets</div><div><b>🔄</b>Swap</div><div><b>🕘</b>History</div></div>
+  </div></div>
+
+  <!-- 3 ALMOST -->
+  <div class="wrap" data-name="3-almost"><div class="label">3 · Almost done</div>
+  <div class="phone">
+    <div class="top"><span>⚽ 128 missing</span><span>32 pages</span></div>
+    <div class="title">Closest to complete 🎯</div>
+    <div class="card" style="padding:2px 12px">
+      <div class="pg"><span class="n">Page 1<small>1–20</small></span><div class="b"><div class="bar" style="margin:0"><i style="width:85%"></i></div><small>need 4, 11, 17</small></div><b>17/20</b></div>
+      <div class="pg"><span class="n">Page 2<small>21–40</small></span><div class="b"><div class="bar" style="margin:0"><i style="width:85%"></i></div><small>need 23, 29, 38</small></div><b>17/20</b></div>
+      <div class="pg"><span class="n">Page 3<small>41–60</small></span><div class="b"><div class="bar" style="margin:0"><i style="width:85%"></i></div><small>need 44, 51, 57</small></div><b>17/20</b></div>
+      <div class="pg"><span class="n">Page 25<small>481–500</small></span><div class="b"><div class="bar" style="margin:0"><i style="width:80%"></i></div><small>need 4</small></div><b>16/20</b></div>
+      <div class="pg"><span class="n">Page 31<small>601–620</small></span><div class="b"><div class="bar" style="margin:0"><i style="width:60%"></i></div><small>need 8</small></div><b>12/20</b></div>
+    </div>
+    <div class="small center">… 3 pages already complete ✓</div>
+    <div class="btn" style="margin-top:auto">🔄 Find a swap</div>
+  </div></div>
+
+  <!-- 4 SHARE -->
+  <div class="wrap" data-name="4-share"><div class="label">4 · My swap QR</div>
+  <div class="phone">
+    <div class="top"><span>⚽ Football album 2026</span><span>Aida</span></div>
+    <div class="title center">Let a friend scan 📲</div>
+    <div class="qr"><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i></i><i></i><i></i><i class=k></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i class=k></i><i></i><i class=k></i><i class=k></i><i></i><i></i><i></i><i></i><i class=k></i><i class=k></i><i class=k></i><i class=k></i><i></i><i></i><i></i></div>
+    <div class="card small" style="line-height:1.5">Inside: which of the 640 you have and which you have twice, plus "Aida". No account, nothing uploaded. Made today 09:12.</div>
+    <div class="btn">🔗 Share as a link</div>
+    <div class="btn light">📷 Scan a friend's QR</div>
+  </div></div>
+
+  <!-- 5 MATCH -->
+  <div class="wrap" data-name="5-match"><div class="label">5 · Match with Bek</div>
+  <div class="phone">
+    <div class="top"><span>Bek's list · today 09:15</span><span>✓ fresh</span></div>
+    <div class="gg"><div style="background:var(--dbl)"><b>9</b><small>you can give Bek</small></div><div style="background:var(--have)"><b>12</b><small>Bek can give you</small></div></div>
+    <div class="sec">Fair swap 9 ↔ 9</div>
+    <div class="small">You give (your doubles):</div>
+    <div class="nums give"><span>2</span><span>8</span><span>15</span><span>33</span><span>40</span><span>52</span><span>118</span><span>203</span><span>377</span></div>
+    <div class="small">You get (page-completing first):</div>
+    <div class="nums get"><span class="pc">4</span><span class="pc">11</span><span class="pc">17</span><span>23</span><span>29</span><span>101</span><span>256</span><span>489</span><span>612</span></div>
+    <div class="small">Bek confirms on his phone too. 🟧 = completes Page 1. 3 more Bek has (155, 340, 571) wait for your next doubles.</div>
+    <div class="btn" style="margin-top:auto">🤝 Confirm swap</div>
+  </div></div>
+
+  <!-- 6 AFTER -->
+  <div class="wrap" data-name="6-after"><div class="label">6 · After the swap</div>
+  <div class="phone">
+    <div class="top"><span>Swap with Bek ✓</span><span>9 Dec</span></div>
+    <div class="party"><b>Page 1 complete! 🎉</b>Stickers 1–20 all in</div>
+    <div style="display:flex;align-items:baseline;gap:8px"><span class="big">81.4%</span><span class="unit">was 80.0%</span></div>
+    <div class="bar" style="height:14px"><i style="width:81.4%"></i></div>
+    <div class="kpi"><div><b>521</b><small>have</small></div><div><b>119</b><small>missing</small></div><div><b>39</b><small>doubles</small></div></div>
+    <div class="card" style="padding:4px 12px;font-size:12.5px">
+      <div class="pg"><span class="n">9 Dec</span><span class="b">Bek</span><b>9 ↔ 9</b></div>
+      <div class="pg"><span class="n">2 Dec</span><span class="b">Dana</span><b>6 ↔ 6</b></div>
+      <div class="pg"><span class="n">25 Nov</span><span class="b">Emil</span><b>11 ↔ 11</b></div>
+    </div>
+    <div class="nav"><div><b>🗂️</b>Sets</div><div><b>🔄</b>Swap</div><div class="on"><b>🕘</b>History</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>
