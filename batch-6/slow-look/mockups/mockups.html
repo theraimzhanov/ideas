@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slow Look — screen mockups</title>
+<style>
+  :root{--bg:#F7F5F2;--ink:#1F1B2E;--muted:#706A7C;--accent:#B4234D;--ok:#16A34A;--line:#E6E1DA;--card:#fff;--gold:#C8962E}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E4DED6;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1F1B2E;box-shadow:0 16px 40px rgba(31,27,46,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .phone.dark{background:#1F1B2E;color:#fff}.phone.dark .top,.phone.dark .small{color:#B9B3C6}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800;font-family:Georgia,serif}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+  .phone.dark .btn.light{color:#fff;border-color:#5B5470}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(31,27,46,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  /* painting */
+  .art{position:relative;height:190px;border-radius:6px;overflow:hidden;border:7px solid #8A6A3B;box-shadow:inset 0 0 0 2px #C8A46A;background:linear-gradient(180deg,#F6C98A 0%,#F3B67A 38%,#8FB7C9 60%,#4F7E98 100%);flex-shrink:0}
+  .art .sun{position:absolute;right:22px;top:12px;width:30px;height:30px;border-radius:50%;background:#FFF3C4;box-shadow:0 0 18px #FFE7A0}
+  .art .m1{position:absolute;left:-10px;top:48px;width:180px;height:70px;background:#6E6185;clip-path:polygon(0 100%,35% 10%,55% 55%,72% 0,100% 100%)}
+  .art .m2{position:absolute;left:110px;top:58px;width:180px;height:60px;background:#857A9C;clip-path:polygon(0 100%,40% 15%,60% 50%,80% 5%,100% 100%)}
+  .art .snow{position:absolute;left:115px;top:48px;width:16px;height:12px;background:#fff;clip-path:polygon(50% 0,100% 100%,0 100%)}
+  .art .boat{position:absolute;left:118px;top:120px;font-size:16px}
+  .art .shore{position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(180deg,#7A8B4F,#55663A)}
+  .art .fig{position:absolute;bottom:16px;font-size:18px}
+  .pin{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff;transform:translate(-50%,-50%);box-shadow:0 2px 6px rgba(0,0,0,.35)}
+  .ring{width:96px;height:96px;margin:0 auto;position:relative}
+  .ring svg{transform:rotate(-90deg)}
+  .ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:24px}
+  .task{background:#2C2740;border-radius:16px;padding:12px;font-size:17px;font-weight:700;text-align:center;line-height:1.35}
+  .prog{display:flex;gap:5px}.prog i{flex:1;height:6px;border-radius:4px;background:#3E3855}.prog i.d{background:var(--gold)}.prog i.c{background:#fff}
+  .ch{display:flex;gap:6px}.ch span{flex:1;border-radius:10px;padding:9px 0;text-align:center;font-size:12px;font-weight:700;background:#2C2740;border:2px solid #3E3855}.ch span.on{border-color:var(--gold)}
+  .input{background:#fff;color:var(--ink);border-radius:12px;padding:12px;font-size:16px;font-family:Georgia,serif;border:2px solid var(--gold)}
+  .big{font-size:34px;font-weight:800}.unit{font-size:14px;color:var(--muted);font-weight:600}
+  .cmp{display:flex;align-items:flex-end;gap:14px;justify-content:center;height:96px}
+  .cmp div{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--muted);gap:3px}
+  .cmp i{display:block;width:44px;border-radius:6px 6px 2px 2px}
+  .ans{font-size:12.5px;line-height:1.5}.ans div{display:flex;gap:6px;padding:3px 0;border-bottom:1px solid var(--line)}.ans div:last-child{border:none}
+  .stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .st{aspect-ratio:1;border-radius:50%;border:2.5px dashed var(--accent);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:18px;color:var(--accent);transform:rotate(-8deg)}
+  .st small{font-size:9px;font-weight:800}.st.g{border-color:#2563EB;color:#2563EB;transform:rotate(6deg)}.st.v{border-color:#15803D;color:#15803D;transform:rotate(-3deg)}.st.e{border:2.5px dashed #CFC8BE;color:#CFC8BE}
+  .kpi{display:flex;gap:8px}.kpi div{flex:1;background:#fff;border-radius:12px;padding:8px;text-align:center;box-shadow:0 2px 8px rgba(31,27,46,.07)}
+  .kpi b{display:block;font-size:18px}.kpi small{font-size:11px;color:var(--muted)}
+  .m{font-size:12px;display:flex;align-items:center;gap:6px}.m i{width:10px;height:10px;border-radius:50%}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🏛️ Slow Look — screen mockups (v1)</h1>
+<p class="sub">6 tasks × 30 seconds = a 3-minute look at one artwork, about 6× the 28-second average. Example painting: "Mountain lake" at the City Art Museum.</p>
+<div class="row">
+
+  <!-- 1 START -->
+  <div class="wrap" data-name="1-start"><div class="label">1 · Start a look</div>
+  <div class="phone">
+    <div class="top"><span>🏛️ City Art Museum</span><span>🔇 museum mode</span></div>
+    <div class="title">Pick one work.<br>Give it 3 minutes.</div>
+    <div class="art"><div class="sun"></div><div class="m1"></div><div class="m2"></div><div class="snow"></div><div class="boat">⛵</div><div class="shore"></div><div class="fig" style="left:40px">🧍</div><div class="fig" style="left:62px">🧍‍♀️</div><div class="fig" style="left:190px">🧍</div></div>
+    <div class="card" style="padding:8px 12px"><div class="sec">Title on the label</div><div style="font-family:Georgia,serif;font-size:15px;margin-top:2px">Mountain lake (oil, 1964)</div></div>
+    <div class="small">📸 No flash. If photos aren't allowed, tap "no photo": you'll answer by looking only.</div>
+    <div class="btn" style="margin-top:auto">👁️ Start a Slow Look · 3:00</div>
+    <div class="btn light">No photo mode</div>
+  </div></div>
+
+  <!-- 2 FIND -->
+  <div class="wrap" data-name="2-find"><div class="label">2 · Find task</div>
+  <div class="phone dark">
+    <div class="top"><span>Task 1 of 6 · find</span><span>2:38 left in quest</span></div>
+    <div class="prog"><i class="c"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="task">✋ Find 3 hands.<br><span style="font-size:13px;font-weight:500;color:#B9B3C6">Tap the photo where you see them.</span></div>
+    <div class="art"><div class="sun"></div><div class="m1"></div><div class="m2"></div><div class="snow"></div><div class="boat">⛵</div><div class="shore"></div><div class="fig" style="left:40px">🧍</div><div class="fig" style="left:62px">🧍‍♀️</div><div class="fig" style="left:190px">🧍</div>
+      <div class="pin" style="left:20%;top:72%">1</div><div class="pin" style="left:30%;top:72%">2</div><div class="pin" style="left:84%;top:72%">3</div></div>
+    <div class="ring"><svg width="96" height="96"><circle cx="48" cy="48" r="42" stroke="#3E3855" stroke-width="8" fill="none"/><circle cx="48" cy="48" r="42" stroke="#C8962E" stroke-width="8" fill="none" stroke-dasharray="263.9" stroke-dashoffset="193.5" stroke-linecap="round"/></svg><b>0:08</b></div>
+    <div style="display:flex;gap:8px;margin-top:auto"><div class="btn light" style="flex:1">+30 s</div><div class="btn light" style="flex:1">Skip</div></div>
+  </div></div>
+
+  <!-- 3 THINK -->
+  <div class="wrap" data-name="3-think"><div class="label">3 · Think task</div>
+  <div class="phone dark">
+    <div class="top"><span>Task 5 of 6 · think</span><span>0:48 left in quest</span></div>
+    <div class="prog"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="c"></i><i></i></div>
+    <div class="task">🎨 Which colour did the artist use the most?</div>
+    <div class="art"><div class="sun"></div><div class="m1"></div><div class="m2"></div><div class="snow"></div><div class="boat">⛵</div><div class="shore"></div><div class="fig" style="left:40px">🧍</div><div class="fig" style="left:62px">🧍‍♀️</div><div class="fig" style="left:190px">🧍</div></div>
+    <div class="ch"><span>🟠 Orange</span><span class="on">🔵 Blue</span><span>🟣 Purple</span><span>🟢 Green</span></div>
+    <div class="small center">No right answer. Look again before you tap.</div>
+    <div class="ring"><svg width="96" height="96"><circle cx="48" cy="48" r="42" stroke="#3E3855" stroke-width="8" fill="none"/><circle cx="48" cy="48" r="42" stroke="#C8962E" stroke-width="8" fill="none" stroke-dasharray="263.9" stroke-dashoffset="105.6" stroke-linecap="round"/></svg><b>0:18</b></div>
+  </div></div>
+
+  <!-- 4 IMAGINE -->
+  <div class="wrap" data-name="4-imagine"><div class="label">4 · Imagine task</div>
+  <div class="phone dark">
+    <div class="top"><span>Task 6 of 6 · imagine</span><span>0:21 left in quest</span></div>
+    <div class="prog"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="c"></i></div>
+    <div class="task">🏷️ Give it a new title.<br><span style="font-size:13px;font-weight:500;color:#B9B3C6">What would <i>you</i> call it?</span></div>
+    <div class="art" style="height:150px"><div class="sun"></div><div class="m1"></div><div class="m2"></div><div class="snow"></div><div class="boat" style="top:96px">⛵</div><div class="shore" style="height:34px"></div><div class="fig" style="left:40px;bottom:8px">🧍</div><div class="fig" style="left:62px;bottom:8px">🧍‍♀️</div><div class="fig" style="left:190px;bottom:8px">🧍</div></div>
+    <div class="input">Waiting for the ferry|</div>
+    <div class="ring"><svg width="96" height="96"><circle cx="48" cy="48" r="42" stroke="#3E3855" stroke-width="8" fill="none"/><circle cx="48" cy="48" r="42" stroke="#C8962E" stroke-width="8" fill="none" stroke-dasharray="263.9" stroke-dashoffset="79.2" stroke-linecap="round"/></svg><b>0:21</b></div>
+    <div class="btn" style="margin-top:auto">Done ✓</div>
+  </div></div>
+
+  <!-- 5 SUMMARY -->
+  <div class="wrap" data-name="5-summary"><div class="label">5 · Your look</div>
+  <div class="phone">
+    <div class="top"><span>Mountain lake</span><span>stamp #7</span></div>
+    <div><span class="big">3:00</span> <span class="unit">on one work</span></div>
+    <div class="card">
+      <div class="cmp">
+        <div><b style="color:var(--ink);font-size:12px">28 s</b><i style="height:14px;background:#CFC8BE"></i>average visitor</div>
+        <div><b style="color:var(--accent);font-size:12px">180 s</b><i style="height:84px;background:var(--accent)"></i>you</div>
+      </div>
+      <div class="small center" style="margin-top:6px">About <b style="color:var(--accent)">6×</b> longer than most people look.</div>
+    </div>
+    <div class="card ans">
+      <div>✋ <span>3 hands: two people on the left, one on the right</span></div>
+      <div>☀️ <span>Light from the top right, low sun</span></div>
+      <div>⏪ <span>One second before: "the boat just left"</span></div>
+      <div>🔍 <span>Smallest thing: the snow on the peak</span></div>
+      <div>🎨 <span>Most used: blue</span></div>
+      <div>🏷️ <span>My title: <i>Waiting for the ferry</i></span></div>
+    </div>
+    <div class="btn" style="margin-top:auto">🛂 Stamp my passport</div>
+  </div></div>
+
+  <!-- 6 PASSPORT -->
+  <div class="wrap" data-name="6-passport"><div class="label">6 · Museum passport</div>
+  <div class="phone">
+    <div class="top"><span>Since Oct</span><span>3 museums</span></div>
+    <div class="title">My passport 🛂</div>
+    <div class="kpi"><div><b>7</b><small>works</small></div><div><b>22:30</b><small>looking</small></div><div><b>4:30</b><small>longest</small></div></div>
+    <div class="card">
+      <div class="stamps">
+        <div class="st"><span>🏔️</span><small>9 DEC</small></div>
+        <div class="st"><span>🌻</span><small>9 DEC</small></div>
+        <div class="st"><span>🐎</span><small>9 DEC</small></div>
+        <div class="st g"><span>🏺</span><small>14 NOV</small></div>
+        <div class="st g"><span>🪡</span><small>14 NOV</small></div>
+        <div class="st v"><span>🖼️</span><small>20 OCT</small></div>
+        <div class="st v"><span>🗿</span><small>20 OCT</small></div>
+        <div class="st e"><span>＋</span></div>
+      </div>
+    </div>
+    <div class="card" style="display:flex;flex-direction:column;gap:5px">
+      <div class="m"><i style="background:var(--accent)"></i>City Art Museum · 3</div>
+      <div class="m"><i style="background:#2563EB"></i>History Museum · 2</div>
+      <div class="m"><i style="background:#15803D"></i>University Gallery · 2 · longest 4:30</div>
+    </div>
+    <div class="nav"><div><b>👁️</b>Look</div><div class="on"><b>🛂</b>Passport</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

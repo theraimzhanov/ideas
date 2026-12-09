@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Help Hour — screen mockups</title>
+<style>
+  :root{--bg:#FFF8F3;--ink:#2B1B14;--muted:#7D6B61;--accent:#E8590C;--ok:#16A34A;--line:#F0E2D8;--card:#fff;--soft:#FFEDE0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F1E2D6;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2B1B14;box-shadow:0 16px 40px rgba(43,27,20,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(43,27,20,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .fil{display:flex;gap:6px;flex-wrap:wrap}.fil span{font-size:12px;border-radius:999px;padding:5px 10px;background:#fff;border:1.5px solid var(--line);font-weight:600;color:var(--muted)}
+  .fil span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .deed{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:9px 11px;box-shadow:0 2px 8px rgba(43,27,20,.07)}
+  .deed .e{font-size:26px;width:40px;height:40px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .deed b{font-size:13.5px;display:block}.deed small{font-size:11.5px;color:var(--muted)}
+  .hero{background:var(--soft);border-radius:18px;padding:14px;text-align:center}
+  .hero .e{font-size:44px}
+  .steps{counter-reset:s;font-size:12.5px;line-height:1.45}
+  .steps div{display:flex;gap:8px;padding:4px 0}.steps div::before{counter-increment:s;content:counter(s);min-width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .safe{background:#FEF9C3;border-radius:12px;padding:8px 10px;font-size:12px;line-height:1.4}
+  .days{display:flex;gap:5px}.days div{flex:1;text-align:center;border-radius:12px;background:#fff;padding:7px 0;font-size:11px;color:var(--muted);box-shadow:0 1px 4px rgba(43,27,20,.06)}
+  .days div b{display:block;font-size:16px;color:var(--ink)}.days div.on{background:var(--accent);color:#fff}.days div.on b{color:#fff}.days div.past{opacity:.35}
+  .times{display:flex;gap:6px}.times span{flex:1;text-align:center;font-size:13px;font-weight:700;border-radius:10px;padding:8px 0;background:#fff;border:1.5px solid var(--line)}.times span.on{border-color:var(--accent);color:var(--accent);background:var(--soft)}
+  .ph{display:flex;gap:8px}.ph div{flex:1;height:110px;border-radius:14px;position:relative;overflow:hidden}
+  .ph span{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.55);color:#fff;font-size:10.5px;font-weight:700;border-radius:6px;padding:2px 6px}
+  .field{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.field:last-child{border:none}
+  .big{font-size:30px;font-weight:800}.unit{font-size:15px;color:var(--muted);font-weight:600}
+  .chart{display:flex;justify-content:space-around;align-items:flex-end;height:110px;padding-top:8px}
+  .chart .c{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);width:44px}
+  .chart .c i{display:block;width:28px;border-radius:7px 7px 3px 3px;background:var(--accent)}
+  .chart .c b{font-size:11px;color:var(--ink)}
+  .l{display:flex;justify-content:space-between;font-size:12px;padding:4px 0;border-bottom:1px solid var(--line)}.l:last-child{border:none}
+  .cert{background:#fff;border-radius:6px;padding:16px 14px;border:6px double #E8590C;display:flex;flex-direction:column;gap:6px;font-size:11.5px}
+  .cert h2{font-size:15px;text-align:center;letter-spacing:.05em}
+  .cert .nm{font-size:20px;font-weight:800;text-align:center;font-family:Georgia,serif}
+  .pill{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;background:#DCFCE7;color:var(--ok)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>🤝 Help Hour — screen mockups (v1)</h1>
+<p class="sub">40 one-hour, one-time good deeds. Example: a student with 9 deeds since September = 11 h 30 min, now planning the 10th.</p>
+<div class="row">
+
+  <!-- 1 DECK -->
+  <div class="wrap" data-name="1-deck"><div class="label">1 · This week's deeds</div>
+  <div class="phone">
+    <div class="top"><span>Wed 9 Dec</span><span>40 deeds</span></div>
+    <div class="title">One hour, this week 🤝</div>
+    <div class="fil"><span>👤 Alone</span><span class="on">👥 With friends</span><span>🏠 Home</span><span class="on">🌳 Outside</span><span class="on">🆓 Free</span><span>💸 Costs a little</span></div>
+    <div class="sec">9 of 40 match</div>
+    <div class="deed"><div class="e">🧹</div><div><b>Litter walk on your street</b><small>60 min · gloves + 2 bags</small></div></div>
+    <div class="deed"><div class="e">🐕</div><div><b>Walk dogs at the animal shelter</b><small>90 min · call ahead</small></div></div>
+    <div class="deed"><div class="e">♿</div><div><b>Map the ramps on campus</b><small>60 min · phone camera</small></div></div>
+    <div class="deed"><div class="e">🌱</div><div><b>Plant bulbs in a school yard</b><small>60 min · ask the caretaker</small></div></div>
+    <div class="small center">+ 5 more ↓</div>
+    <div class="nav"><div class="on"><b>🃏</b>Deeds</div><div><b>📅</b>Plans</div><div><b>📒</b>Log</div></div>
+  </div></div>
+
+  <!-- 2 DEED -->
+  <div class="wrap" data-name="2-deed"><div class="label">2 · Deed card</div>
+  <div class="phone">
+    <div class="top"><span>← Deeds</span><span>👥 🌳 🆓</span></div>
+    <div class="hero" style="padding:10px"><div class="e" style="font-size:34px">🧹</div><div class="title" style="font-size:18px">Litter walk on your street</div><div class="small">about 60 min · 1–5 people</div></div>
+    <div class="card"><div class="sec">You need</div><div style="font-size:13px;margin-top:2px">Gloves · 2 bin bags · your phone</div></div>
+    <div class="card"><div class="sec" style="margin-bottom:4px">Steps</div>
+      <div class="steps"><div>"Before" photo of the worst spot.</div><div>Plastic + paper in bag 1, the rest in bag 2.</div><div>One side of the street, back on the other.</div><div>Bags to the right bins.</div><div>"After" photo, same spot.</div></div></div>
+    <div class="safe">⚠️ Gloves always. Don't touch needles or glass: note the place and tell the city.</div>
+    <div class="btn" style="margin-top:auto">📅 Plan it this week</div>
+  </div></div>
+
+  <!-- 3 PLAN -->
+  <div class="wrap" data-name="3-plan"><div class="label">3 · Plan it</div>
+  <div class="phone">
+    <div class="top"><span>Cards for a care home</span><span>💌</span></div>
+    <div class="title">When will you do it?</div>
+    <div class="days"><div class="past">Mon<b>7</b></div><div class="past">Tue<b>8</b></div><div>Wed<b>9</b></div><div>Thu<b>10</b></div><div>Fri<b>11</b></div><div>Sat<b>12</b></div><div class="on">Sun<b>13</b></div></div>
+    <div class="times"><span>10:00</span><span>13:00</span><span class="on">15:00</span><span>18:00</span></div>
+    <div class="card small" style="line-height:1.5">🔔 <b>One</b> reminder: Sun 13 Dec at 14:00. That's all.</div>
+    <div class="sec" style="margin-top:4px">This week</div>
+    <div class="deed"><div class="e">🐕</div><div><b>Shelter dog walk with Nurai</b><small>Sat 12 Dec · 10:00</small></div></div>
+    <div class="deed" style="outline:2px solid var(--accent)"><div class="e">💌</div><div><b>Cards for a care home</b><small>Sun 13 Dec · 15:00 · new</small></div></div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">Save plan</div>
+    <div class="nav"><div><b>🃏</b>Deeds</div><div class="on"><b>📅</b>Plans</div><div><b>📒</b>Log</div></div>
+  </div></div>
+
+  <!-- 4 DONE -->
+  <div class="wrap" data-name="4-done"><div class="label">4 · Done!</div>
+  <div class="phone">
+    <div class="top"><span>Sat 5 Dec · 11:20</span><span>🧹 Litter walk</span></div>
+    <div class="title">Nice one! 🎉</div>
+    <div class="ph">
+      <div style="background:linear-gradient(160deg,#8D9A7E,#5C6650)"><span>Before</span><div style="position:absolute;left:18px;top:52px;font-size:20px">🥤📰🍾</div></div>
+      <div style="background:linear-gradient(160deg,#A9C28E,#6E8B57)"><span>After</span><div style="position:absolute;left:30px;top:52px;font-size:20px">🌿</div></div>
+    </div>
+    <div class="card" style="padding:4px 12px">
+      <div class="field"><span>Time</span><b>70 min</b></div>
+      <div class="field"><span>With</span><b>Nurai</b></div>
+      <div class="field"><span>One line</span><b>2 full bags 🗑️</b></div>
+    </div>
+    <div class="small">📷 No faces without permission.</div>
+    <div class="card center" style="background:var(--soft)"><div class="small">Your total</div><div><span class="big">11 h 30</span> <span class="unit">min · 9 deeds</span></div></div>
+    <div class="btn" style="margin-top:auto">Save to my log</div>
+  </div></div>
+
+  <!-- 5 LOG -->
+  <div class="wrap" data-name="5-log"><div class="label">5 · My log</div>
+  <div class="phone">
+    <div class="top"><span>Since 5 Sep</span><span>self-reported</span></div>
+    <div><span class="big">11 h 30</span> <span class="unit">min · 9 deeds</span></div>
+    <div class="card">
+      <div class="chart">
+        <div class="c"><b>4 h 20</b><i style="height:62px"></i>Sep</div>
+        <div class="c"><b>1 h 45</b><i style="height:25px"></i>Oct</div>
+        <div class="c"><b>4 h 15</b><i style="height:61px"></i>Nov</div>
+        <div class="c"><b>1 h 10</b><i style="height:17px"></i>Dec</div>
+      </div>
+    </div>
+    <div class="card" style="padding:4px 12px">
+      <div class="l"><span>🧹 Litter walk · 5 Dec</span><b>70′</b></div>
+      <div class="l"><span>👕 Sort clothes to donate · 28 Nov</span><b>60′</b></div>
+      <div class="l"><span>♿ Map campus ramps · 21 Nov</span><b>75′</b></div>
+      <div class="l"><span>🐕 Shelter dog walk · 7 Nov</span><b>120′</b></div>
+      <div class="l"><span>💌 Care-home cards · 17 Oct</span><b>60′</b></div>
+      <div class="l"><span class="small">+ 4 more (Sep–Oct)</span><b></b></div>
+    </div>
+    <div class="small center">🌳 Outside 5 · 🏠 At home 3 · 🤝 With people 1</div>
+    <div class="nav"><div><b>🃏</b>Deeds</div><div><b>📅</b>Plans</div><div class="on"><b>📒</b>Log</div></div>
+  </div></div>
+
+  <!-- 6 CERTIFICATE -->
+  <div class="wrap" data-name="6-certificate"><div class="label">6 · Certificate</div>
+  <div class="phone">
+    <div class="top"><span>← Log</span><span>A4 · 1 page</span></div>
+    <div class="cert">
+      <h2>VOLUNTEER HOURS</h2>
+      <div class="center small">This is to record that</div>
+      <div class="nm">Aibek T.</div>
+      <div class="center">did <b>9 one-hour good deeds</b><br>between 5 Sep and 5 Dec 2026,<br>a total of <b>11 h 30 min</b>.</div>
+      <div style="border-top:1px solid var(--line);margin-top:4px;padding-top:6px;line-height:1.55">
+        5 Sep Litter walk · 110′<br>12 Sep Books to the library · 60′<br>26 Sep Cooked for a neighbour · 90′<br>3 Oct Phone help for a neighbour · 45′<br>17 Oct Care-home cards · 60′<br>7 Nov Shelter dog walk · 120′<br>21 Nov Campus ramp map · 75′<br>28 Nov Clothes to donate · 60′<br>5 Dec Litter walk · 70′
+      </div>
+      <div class="small center" style="font-size:10px">Self-reported with photos · made with Help Hour</div>
+    </div>
+    <div class="btn" style="margin-top:auto">🖨️ Print / save as PDF</div>
+  </div></div>
+
+</div>
+</body>
+</html>

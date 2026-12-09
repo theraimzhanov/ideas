@@ -4,7 +4,7 @@ One part per hourly tick (see [CATCH-UP.md](../CATCH-UP.md)). Each idea gets its
 
 - [x] **Part 1** — Research 10 new fields + 10 ideas → [research.md](research.md) · [ideas.md](ideas.md)
 - [x] **Part 2** — Full plan + design: Shelf Spin + Fair Sides → [shelf-spin](shelf-spin/plan.md) · [fair-sides](fair-sides/plan.md)
-- [ ] **Part 3** — Full plan + design: Help Hour + Slow Look
+- [x] **Part 3** — Full plan + design: Help Hour + Slow Look → [help-hour](help-hour/plan.md) · [slow-look](slow-look/plan.md)
 - [ ] **Part 4** — Full plan + design: Mirror Steps + Yes, And
 - [ ] **Part 5** — Full plan + design: Two-Mic Pod + Same Grid
 - [ ] **Part 6** — Full plan + design: Window Birds + Set Gaps
