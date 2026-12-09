@@ -44,7 +44,7 @@ IndexedDB store `looks`:
 ```js
 { id: 7, museum: "City Art Museum", date: "2026-12-09", photo: Blob, title: "Mountain lake",
   secs: 180,
-  answers: [ { task: "find-3-hands", pins: [[0.22,0.71],[0.31,0.69],[0.64,0.74]] },
+  answers: [ { task: "find-3-hands", pins: [[0.20,0.72],[0.30,0.72],[0.84,0.72]] },
              { task: "light-from", pins: [[0.86,0.12]] },
              { task: "one-second-before", text: "The boat just left the shore" },
              { task: "smallest-thing", pins: [[0.47,0.58]] },
