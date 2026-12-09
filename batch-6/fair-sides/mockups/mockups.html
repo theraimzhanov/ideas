@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fair Sides — screen mockups</title>
+<style>
+  :root{--bg:#F4F8F2;--ink:#14231A;--muted:#68786D;--accent:#15803D;--or:#F97316;--bl:#2563EB;--ok:#16A34A;--line:#DFE8DA;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCE6D8;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #14231A;box-shadow:0 16px 40px rgba(20,35,26,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(20,35,26,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .p{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13.5px}.p:last-child{border:none}
+  .p .n{flex:1;font-weight:600}.p.off{opacity:.4}
+  .box{width:20px;height:20px;border-radius:6px;border:2px solid #B9C7B3;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;font-weight:900}
+  .box.on{background:var(--accent);border-color:var(--accent)}
+  .sk{display:flex;gap:2px}.sk i{width:7px;height:7px;border-radius:50%;background:#D5DFD1}.sk i.f{background:#65A30D}
+  .lock{font-size:11px;background:#FEF3C7;color:#92400E;border-radius:8px;padding:5px 8px;font-weight:700}
+  .teams{display:flex;gap:8px}
+  .team{flex:1;border-radius:16px;padding:10px;color:#fff}
+  .team.o{background:var(--or)}.team.b{background:var(--bl)}
+  .team h3{font-size:14px;margin-bottom:6px}.team div{font-size:13px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.25);display:flex;justify-content:space-between}.team div:last-child{border:none}
+  .team .t{font-size:12px;font-weight:800;margin-top:6px;opacity:.95}
+  .bal{display:flex;align-items:center;justify-content:center;gap:10px;font-size:26px;font-weight:900}
+  .bal .o{color:var(--or)}.bal .b{color:var(--bl)}
+  .pill{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;background:#DCFCE7;color:var(--ok)}
+  .swap{background:#EEF6EA;border-radius:12px;padding:8px 10px;font-size:12px;line-height:1.45;border-left:4px solid var(--accent)}
+  .big{flex:1;border-radius:22px;color:#fff;padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
+  .big h2{font-size:22px;margin-bottom:6px}.big p{font-size:18px;font-weight:700;line-height:1.45}
+  .clock{font-size:64px;font-weight:900;text-align:center;letter-spacing:2px}
+  .score{display:flex;justify-content:center;align-items:center;gap:16px}
+  .score .s{width:86px;border-radius:18px;color:#fff;text-align:center;padding:8px 0}.score .s b{display:block;font-size:40px}
+  .score .s small{font-size:12px;font-weight:700}
+  .vote{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .vote div{background:#fff;border-radius:12px;padding:9px 8px;font-size:13px;font-weight:600;text-align:center;box-shadow:0 2px 6px rgba(20,35,26,.07)}
+  .vote div.on{background:#DCFCE7;outline:3px solid var(--ok)}.vote div.me{opacity:.35;text-decoration:line-through}
+  .cat{display:flex;gap:6px}.cat span{flex:1;font-size:11px;text-align:center;border-radius:10px;padding:6px 2px;background:#E7EFE3;font-weight:700;color:var(--muted)}.cat span.on{background:var(--accent);color:#fff}
+  .s2{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:13px;border-bottom:1px solid var(--line)}.s2:last-child{border:none}
+  .s2 .n{width:64px;font-weight:600}.s2 .st{flex:1;font-size:13px;letter-spacing:1px}.s2 b{width:16px;text-align:right}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style>
+</head>
+<body>
+<h1>⚽ Fair Sides — screen mockups (v1)</h1>
+<p class="sub">Example: a group of 12, 10 came tonight, total skill 29 → teams 15 : 14 (the best possible). Skills are only on the organiser's phone.</p>
+<div class="row">
+
+  <!-- 1 HERE -->
+  <div class="wrap" data-name="1-here"><div class="label">1 · Who's here?</div>
+  <div class="phone">
+    <div class="top"><span>Wed 9 Dec · 18:00</span><span>Football ⚽</span></div>
+    <div class="title">Who came? <span style="color:var(--accent)">10 / 12</span></div>
+    <div class="lock">🔒 Skill dots are only on your phone. Teams never show them.</div>
+    <div class="card" style="padding:2px 12px">
+      <div class="p"><span class="box on">✓</span><span class="n">Aida</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Bek</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Chyngyz</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Dana</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Emil</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Farida</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Galym</span><span class="sk"><i class="f"></i><i class="f"></i><i></i><i></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Hana</span><span class="sk"><i class="f"></i><i class="f"></i><i></i><i></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Ilyas</span><span class="sk"><i class="f"></i><i class="f"></i><i></i><i></i><i></i></span></div>
+      <div class="p"><span class="box on">✓</span><span class="n">Jamila</span><span class="sk"><i class="f"></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="p off"><span class="box"></span><span class="n">Kemal</span><span class="sk"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></span></div>
+      <div class="p off"><span class="box"></span><span class="n">Lola</span><span class="sk"><i class="f"></i><i class="f"></i><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="btn">📳 Shake to make teams</div>
+  </div></div>
+
+  <!-- 2 TEAMS -->
+  <div class="wrap" data-name="2-teams"><div class="label">2 · Balanced teams</div>
+  <div class="phone">
+    <div class="top"><span>10 players · total 29</span><span>🔒 organiser view</span></div>
+    <div class="bal"><span class="o">🟧 15</span><span style="font-size:18px;color:var(--muted)">:</span><span class="b">14 🟦</span></div>
+    <div class="center"><span class="pill">✅ Best possible (odd total)</span></div>
+    <div class="teams">
+      <div class="team o"><h3>🟧 Orange</h3><div>Aida<span>5</span></div><div>Dana<span>3</span></div><div>Farida<span>3</span></div><div>Hana<span>2</span></div><div>Ilyas<span>2</span></div><div class="t">= 15</div></div>
+      <div class="team b"><h3>🟦 Blue</h3><div>Bek<span>4</span></div><div>Chyngyz<span>4</span></div><div>Emil<span>3</span></div><div>Galym<span>2</span></div><div>Jamila<span>1</span></div><div class="t">= 14</div></div>
+    </div>
+    <div class="swap">🔀 <b>Friends mixed:</b> Dana + Emil were on the same team the last 3 games, so Emil ↔ Farida (both level 3). Still 15 : 14.</div>
+    <div class="btn" style="margin-top:auto">📣 Show the teams</div>
+    <div class="btn light">📳 Shake again</div>
+  </div></div>
+
+  <!-- 3 SHOW -->
+  <div class="wrap" data-name="3-show"><div class="label">3 · Show everyone</div>
+  <div class="phone" style="gap:12px">
+    <div class="top"><span>Hold up the phone 📣</span><span>no skills shown</span></div>
+    <div class="big" style="background:var(--or)"><h2>🟧 Orange bibs</h2><p>Aida · Dana · Farida<br>Hana · Ilyas</p></div>
+    <div class="big" style="background:var(--bl)"><h2>🟦 Blue bibs</h2><p>Bek · Chyngyz · Emil<br>Galym · Jamila</p></div>
+    <div class="center"><span class="pill">⚖️ Balanced</span></div>
+    <div class="btn">⏱️ Start the match</div>
+  </div></div>
+
+  <!-- 4 TIMER -->
+  <div class="wrap" data-name="4-timer"><div class="label">4 · Match timer</div>
+  <div class="phone">
+    <div class="top"><span>2nd half</span><span>2 × 20 min</span></div>
+    <div class="clock">06:42</div>
+    <div class="small center">left · whistle at 00:00 🔔</div>
+    <div class="score">
+      <div class="s" style="background:var(--or)"><b>4</b><small>🟧 Orange</small></div>
+      <div style="font-size:26px;font-weight:900;color:var(--muted)">:</div>
+      <div class="s" style="background:var(--bl)"><b>3</b><small>Blue 🟦</small></div>
+    </div>
+    <div class="small center">Score is optional. Tap a colour to add a goal.</div>
+    <div class="card small" style="line-height:1.5">🔁 <b>Close game!</b> A 1-goal gap means the teams were fair. One-sided games (5+ goals) ask you to check the skill dots.</div>
+    <div class="btn light" style="margin-top:auto">⏸ Pause</div>
+    <div class="btn">🏁 End match → shout-outs</div>
+  </div></div>
+
+  <!-- 5 VOTE -->
+  <div class="wrap" data-name="5-vote"><div class="label">5 · Shout-outs</div>
+  <div class="phone">
+    <div class="top"><span>Pass the phone 🤲</span><span>Voter 6 of 10 · Farida</span></div>
+    <div class="cat"><span class="on">🎯 Best pass</span><span>💪 Best effort</span><span>😂 Funniest</span></div>
+    <div class="title center" style="font-size:18px">Who made the best pass today?</div>
+    <div class="small center">Not goals: the pass, the run, the moment.</div>
+    <div class="vote">
+      <div>Aida</div><div>Bek</div><div>Chyngyz</div><div>Dana</div><div>Emil</div><div class="me">Farida (you)</div><div>Galym</div><div>Hana</div><div>Ilyas</div><div class="on">Jamila ✓</div>
+    </div>
+    <div class="small center">Votes are hidden until all 10 are in.</div>
+    <div class="btn" style="margin-top:auto">Next: 💪 Best effort →</div>
+  </div></div>
+
+  <!-- 6 SEASON -->
+  <div class="wrap" data-name="6-season"><div class="label">6 · Season</div>
+  <div class="phone">
+    <div class="top"><span>Autumn season</span><span>6 games</span></div>
+    <div class="title">Shout-outs 🌟</div>
+    <div class="card" style="background:#DCFCE7;font-size:12.5px;line-height:1.45"><b>Tonight:</b> 🎯 Jamila (4 of 10 votes) · 💪 Galym · 😂 Hana</div>
+    <div class="card" style="padding:4px 12px">
+      <div class="s2"><span class="n">Jamila</span><span class="st">🎯🎯💪</span><b>3</b></div>
+      <div class="s2"><span class="n">Aida</span><span class="st">🎯💪</span><b>2</b></div>
+      <div class="s2"><span class="n">Bek</span><span class="st">💪😂</span><b>2</b></div>
+      <div class="s2"><span class="n">Galym</span><span class="st">💪💪</span><b>2</b></div>
+      <div class="s2"><span class="n">Hana</span><span class="st">😂😂</span><b>2</b></div>
+      <div class="s2"><span class="n">Chyngyz</span><span class="st">🎯</span><b>1</b></div>
+      <div class="s2"><span class="n">Dana</span><span class="st">😂</span><b>1</b></div>
+      <div class="s2"><span class="n">Emil</span><span class="st">🎯</span><b>1</b></div>
+      <div class="s2"><span class="n">Farida</span><span class="st">💪</span><b>1</b></div>
+      <div class="s2"><span class="n">Ilyas</span><span class="st">😂</span><b>1</b></div>
+      <div class="s2"><span class="n">Kemal</span><span class="st">🎯</span><b>1</b></div>
+      <div class="s2"><span class="n">Lola</span><span class="st">😂</span><b>1</b></div>
+    </div>
+    <div class="small center">18 shout-outs · 12 of 12 players got at least one 🎉</div>
+    <div class="nav"><div><b>✅</b>Here</div><div><b>⚖️</b>Teams</div><div class="on"><b>🌟</b>Season</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

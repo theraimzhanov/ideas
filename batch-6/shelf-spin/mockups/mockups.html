@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shelf Spin — screen mockups</title>
+<style>
+  :root{--bg:#FBF7F1;--ink:#2A1F1A;--muted:#7C6E64;--accent:#7C3AED;--ok:#16A34A;--line:#EDE4D9;--card:#fff;--chill:#0EA5E9;--think:#7C3AED;--laugh:#F59E0B;--compete:#EF4444}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E9E1D6;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2A1F1A;box-shadow:0 16px 40px rgba(42,31,26,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(42,31,26,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .g{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}.g:last-child{border:none}
+  .g .n{flex:1;font-weight:700}.g.out{opacity:.38}.g.out .n{text-decoration:line-through}
+  .chip{font-size:10.5px;background:#F3EDE5;border-radius:6px;padding:2px 5px;color:var(--muted);white-space:nowrap}
+  .m{width:9px;height:9px;border-radius:50%;display:inline-block}
+  .m.chill{background:var(--chill)}.m.think{background:var(--think)}.m.laugh{background:var(--laugh)}.m.compete{background:var(--compete)}
+  .step{display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 2px 8px rgba(42,31,26,.07)}
+  .step .v{font-size:30px;font-weight:800}.pm{width:36px;height:36px;border-radius:50%;background:#F3EDE5;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:var(--accent)}
+  .mood{border-radius:18px;padding:14px;color:#fff;font-weight:800;font-size:17px;display:flex;align-items:center;gap:10px}
+  .mood span{font-size:26px}
+  .wheel{width:210px;height:210px;border-radius:50%;margin:6px auto 0;position:relative;background:conic-gradient(var(--think) 0 144deg,var(--laugh) 144deg 252deg,var(--chill) 252deg 360deg);transform:rotate(-20deg);box-shadow:0 6px 18px rgba(42,31,26,.2);border:5px solid #fff}
+  .wl{position:absolute;color:#fff;font-weight:800;font-size:12.5px;text-align:center;line-height:1.2}
+  .pointer{position:absolute;left:50%;top:-4px;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:24px solid var(--ink);z-index:2}
+  .hub{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
+  .sc{display:flex;justify-content:space-between;font-size:13px;padding:4px 0}
+  .bar{height:8px;border-radius:9px;background:#EFE7DC;overflow:hidden;margin-top:3px}.bar i{display:block;height:100%;border-radius:9px}
+  .hero{background:linear-gradient(135deg,#F59E0B,#0EA5E9);border-radius:20px;color:#fff;padding:18px;text-align:center}
+  .hero .t{font-size:30px;font-weight:900}
+  ol{padding-left:18px;font-size:12.5px;line-height:1.5}
+  .thumbs{display:flex;gap:10px}.thumbs div{flex:1;border-radius:16px;padding:14px;text-align:center;font-size:28px;background:#fff;box-shadow:0 2px 8px rgba(42,31,26,.07)}
+  .thumbs div.on{background:#DCFCE7;outline:3px solid var(--ok)}
+  .thumbs small{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .dots{display:flex;gap:6px;justify-content:center}.dots i{width:10px;height:10px;border-radius:50%;background:#E3D8CB}.dots i.on{background:var(--accent)}
+</style>
+</head>
+<body>
+<h1>🎲 Shelf Spin — screen mockups (v1)</h1>
+<p class="sub">Example: a shelf of 12 games, 5 friends, 60 minutes. 7 games fit → mood votes → top 3 on the wheel (40% / 30% / 30%).</p>
+<div class="row">
+
+  <!-- 1 SHELF -->
+  <div class="wrap" data-name="1-shelf"><div class="label">1 · My shelf</div>
+  <div class="phone">
+    <div class="top"><span>Shelf Spin</span><span>12 games</span></div>
+    <div class="title">My shelf 📚</div>
+    <div class="small"><span class="m chill"></span> chill &nbsp;<span class="m think"></span> think &nbsp;<span class="m laugh"></span> laugh &nbsp;<span class="m compete"></span> compete</div>
+    <div class="card" style="padding:4px 12px">
+      <div class="g"><span class="n">Codenames</span><span class="m laugh"></span><span class="m think"></span><span class="chip">4–8 👥</span><span class="chip">15′</span></div>
+      <div class="g"><span class="n">Dixit</span><span class="m chill"></span><span class="m laugh"></span><span class="chip">3–6 👥</span><span class="chip">30′</span></div>
+      <div class="g"><span class="n">Wavelength</span><span class="m laugh"></span><span class="m think"></span><span class="chip">2–12 👥</span><span class="chip">45′</span></div>
+      <div class="g"><span class="n">Ticket to Ride</span><span class="m chill"></span><span class="m compete"></span><span class="chip">2–5 👥</span><span class="chip">60′</span></div>
+      <div class="g"><span class="n">Carcassonne</span><span class="m think"></span><span class="m chill"></span><span class="chip">2–5 👥</span><span class="chip">40′</span></div>
+      <div class="g"><span class="n">Uno</span><span class="m laugh"></span><span class="m compete"></span><span class="chip">2–10 👥</span><span class="chip">20′</span></div>
+      <div class="g"><span class="n">Jenga</span><span class="m laugh"></span><span class="chip">1–8 👥</span><span class="chip">15′</span></div>
+      <div class="g"><span class="n">Catan</span><span class="m compete"></span><span class="m think"></span><span class="chip">3–4 👥</span><span class="chip">90′</span></div>
+      <div class="g"><span class="n">Azul</span><span class="m think"></span><span class="chip">2–4 👥</span><span class="chip">40′</span></div>
+      <div class="g"><span class="n small">+ 3 more (Pandemic, Chess, Monopoly)</span></div>
+    </div>
+    <div class="btn light">＋ Add a game</div>
+    <div class="nav"><div class="on"><b>📚</b>Shelf</div><div><b>🎲</b>Tonight</div><div><b>🕘</b>History</div></div>
+  </div></div>
+
+  <!-- 2 TONIGHT -->
+  <div class="wrap" data-name="2-tonight"><div class="label">2 · Tonight</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec · 19:40</span><span></span></div>
+    <div class="title">Who's playing? 🎲</div>
+    <div class="step"><div class="pm">−</div><div class="center"><div class="v">5</div><div class="small">players</div></div><div class="pm">+</div></div>
+    <div class="step"><div class="pm">−</div><div class="center"><div class="v">60′</div><div class="small">time we have</div></div><div class="pm">+</div></div>
+    <div class="card" style="padding:4px 12px">
+      <div class="sec" style="padding:6px 0 2px">✅ 7 of 12 fit</div>
+      <div class="small" style="line-height:1.5;padding-bottom:6px">Codenames · Dixit · Wavelength · Ticket to Ride · Carcassonne · Uno · Jenga</div>
+      <div class="g out"><span class="n">Catan</span><span class="chip">3–4 👥</span></div>
+      <div class="g out"><span class="n">Azul · Pandemic</span><span class="chip">2–4 👥</span></div>
+      <div class="g out"><span class="n">Chess</span><span class="chip">2 👥</span></div>
+      <div class="g out"><span class="n">Monopoly</span><span class="chip">120′</span></div>
+    </div>
+    <div class="btn" style="margin-top:auto;margin-bottom:62px">Vote on the mood →</div>
+    <div class="nav"><div><b>📚</b>Shelf</div><div class="on"><b>🎲</b>Tonight</div><div><b>🕘</b>History</div></div>
+  </div></div>
+
+  <!-- 3 VOTE -->
+  <div class="wrap" data-name="3-vote"><div class="label">3 · Mood vote</div>
+  <div class="phone">
+    <div class="top"><span>Pass the phone 🤲</span><span>Player 3 of 5</span></div>
+    <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+    <div class="title center" style="margin-top:6px">What are you in<br>the mood for?</div>
+    <div class="small center">Votes stay hidden until everyone has tapped.</div>
+    <div class="mood" style="background:var(--chill)"><span>😌</span>Chill</div>
+    <div class="mood" style="background:var(--think)"><span>🧠</span>Think hard</div>
+    <div class="mood" style="background:var(--laugh);outline:4px solid #2A1F1A;outline-offset:-4px"><span>😂</span>Laugh ✓</div>
+    <div class="mood" style="background:var(--compete)"><span>🏆</span>Compete</div>
+    <div class="btn light" style="margin-top:auto">Hand to player 4 →</div>
+  </div></div>
+
+  <!-- 4 WHEEL -->
+  <div class="wrap" data-name="4-wheel"><div class="label">4 · Top 3 + spin</div>
+  <div class="phone">
+    <div class="top"><span>5 votes in</span><span>😂 2 · 🧠 1 · 😌 1 · 🏆 1</span></div>
+    <div style="position:relative">
+      <div class="pointer"></div>
+      <div class="wheel">
+        <div class="wl" style="left:118px;top:62px;transform:rotate(20deg)">Codenames<br>40%</div>
+        <div class="wl" style="left:62px;top:140px;transform:rotate(20deg)">Dixit<br>30%</div>
+        <div class="wl" style="left:16px;top:52px;transform:rotate(20deg)">Wave-<br>length<br>30%</div>
+        <div class="hub">🎲</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="sc"><b>Codenames</b><span>3 mood + 1 👍 = <b>4</b></span></div><div class="bar"><i style="width:100%;background:var(--think)"></i></div>
+      <div class="sc" style="margin-top:6px"><b>Dixit</b><span>3 mood = <b>3</b></span></div><div class="bar"><i style="width:75%;background:var(--laugh)"></i></div>
+      <div class="sc" style="margin-top:6px"><b>Wavelength</b><span>3 mood = <b>3</b></span></div><div class="bar"><i style="width:75%;background:var(--chill)"></i></div>
+    </div>
+    <div class="small center">Next: Uno 2 (3 − 1 👎) · Ticket to Ride 2 · Carcassonne 2 · Jenga 2</div>
+    <div class="btn" style="margin-top:auto">🌀 Spin!</div>
+  </div></div>
+
+  <!-- 5 RESULT -->
+  <div class="wrap" data-name="5-result"><div class="label">5 · Tonight's game</div>
+  <div class="phone">
+    <div class="top"><span>19:42 · picked in 2 min</span><span></span></div>
+    <div class="hero"><div style="font-size:13px;font-weight:700">The wheel says…</div><div class="t">Dixit 🃏</div><div style="font-size:13px">3–6 players · 30 min · 😌 chill + 😂 laugh</div></div>
+    <div class="card">
+      <div class="sec" style="margin-bottom:6px">Rules in 5 lines</div>
+      <ol>
+        <li>Everyone gets 6 picture cards.</li>
+        <li>Storyteller picks a card and says a clue.</li>
+        <li>Others secretly give a card that fits the clue.</li>
+        <li>Shuffle, lay them out, everyone votes.</li>
+        <li>If everyone or no one finds it, the storyteller scores 0.</li>
+      </ol>
+    </div>
+    <div class="small center">One free re-spin left tonight</div>
+    <div class="btn" style="margin-top:auto">▶ Start · 30:00 timer</div>
+    <div class="btn light">🌀 Re-spin</div>
+  </div></div>
+
+  <!-- 6 AFTER -->
+  <div class="wrap" data-name="6-after"><div class="label">6 · After the game</div>
+  <div class="phone">
+    <div class="top"><span>20:15</span><span>Dixit · 33 min</span></div>
+    <div class="title">Play Dixit again?</div>
+    <div class="small">One tap for the group. It moves the game up or down next time.</div>
+    <div class="thumbs"><div class="on">👍<small>Again! (+1)</small></div><div>👎<small>Not soon (−1)</small></div></div>
+    <div class="sec" style="margin-top:6px">History</div>
+    <div class="card" style="padding:4px 12px">
+      <div class="g"><span class="n">Wed 9 Dec · Dixit</span><span class="chip">5 👥</span><span>👍</span></div>
+      <div class="g"><span class="n">Fri 4 Dec · Codenames</span><span class="chip">6 👥</span><span>👍</span></div>
+      <div class="g"><span class="n">Wed 2 Dec · Uno</span><span class="chip">4 👥</span><span>👎</span></div>
+      <div class="g"><span class="n">Fri 27 Nov · Catan</span><span class="chip">4 👥</span><span>👍</span></div>
+    </div>
+    <div class="card small" style="line-height:1.5">Dixit's score next time: <b>+1</b>.<br>Codenames <b>+1</b> · Uno <b>−1</b> · Catan <b>+1</b></div>
+    <div class="nav"><div><b>📚</b>Shelf</div><div><b>🎲</b>Tonight</div><div class="on"><b>🕘</b>History</div></div>
+  </div></div>
+
+</div>
+</body>
+</html>

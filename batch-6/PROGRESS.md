@@ -3,7 +3,7 @@
 One part per hourly tick (see [CATCH-UP.md](../CATCH-UP.md)). Each idea gets its own folder: `plan.md`, `screens.md`, `workflow.md`, `mockups/` (HTML + PNG), same format as batch 3.
 
 - [x] **Part 1** — Research 10 new fields + 10 ideas → [research.md](research.md) · [ideas.md](ideas.md)
-- [ ] **Part 2** — Full plan + design: Shelf Spin + Fair Sides
+- [x] **Part 2** — Full plan + design: Shelf Spin + Fair Sides → [shelf-spin](shelf-spin/plan.md) · [fair-sides](fair-sides/plan.md)
 - [ ] **Part 3** — Full plan + design: Help Hour + Slow Look
 - [ ] **Part 4** — Full plan + design: Mirror Steps + Yes, And
 - [ ] **Part 5** — Full plan + design: Two-Mic Pod + Same Grid
