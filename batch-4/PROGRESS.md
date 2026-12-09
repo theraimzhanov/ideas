@@ -1,0 +1,11 @@
+# Batch 4 — progress
+
+One part per hourly tick (see [CATCH-UP.md](../CATCH-UP.md)). Each idea gets its own folder: `plan.md`, `screens.md`, `workflow.md`, `mockups/` (HTML + PNG), same format as batch 3.
+
+- [x] **Part 1** — Research 10 new fields + 10 ideas → [research.md](research.md) · [ideas.md](ideas.md)
+- [ ] **Part 2** — Full plan + design: 🖼️ Mistake Museum, 🏛️ Timeline Drop
+- [ ] **Part 3** — Full plan + design: 🎯 Map Darts, ⚖️ Atom Balance
+- [ ] **Part 4** — Full plan + design: 🫀 Body Pin, 🍎 Guess & Drop
+- [ ] **Part 5** — Full plan + design: 🎤 Speak Ladder, ✍️ Sprint Page
+- [ ] **Part 6** — Full plan + design: ⌨️ Type to Learn, 📰 Ad or News?
+- [ ] **Part 7** — Score the 10 ideas with the same 5 questions, add them to `comparison.md`, update the main `README.md`

@@ -12,6 +12,7 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Batch 2 — 10 more ideas with full plans + screens** → [batch-2](batch-2/ideas.md)
 - [x] **Batch 3 — 10 more ideas from 10 new fields** → [batch-3](batch-3/ideas.md)
 - [x] **Final comparison of all 25 ideas** → [comparison.md](comparison.md)
+- [ ] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (in progress)
 - [ ] **You:** pick the idea to build (top 3 below), and we start the app in a new repo
 
 ## 🏆 Top 3 of all 25 ideas
