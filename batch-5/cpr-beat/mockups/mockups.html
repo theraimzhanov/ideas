@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CPR Beat — screen mockups</title>
+<style>
+  :root{--bg:#FBF6F6;--ink:#2A1B1E;--muted:#7C6A6E;--accent:#BE123C;--zone:#16A34A;--slow:#2563EB;--fast:#EA580C;--line:#F0E2E4;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#EADCDD;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2A1B1E;box-shadow:0 16px 40px rgba(42,27,30,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .sos{background:#2A1B1E;color:#fff;border-radius:12px;padding:7px 10px;font-size:12px;display:flex;justify-content:space-between;align-items:center}
+  .sos b{background:var(--accent);border-radius:8px;padding:3px 9px}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(42,27,30,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .menu{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:13px;box-shadow:0 2px 8px rgba(42,27,30,.07)}
+  .menu span{font-size:26px}.menu div{flex:1;font-weight:800;font-size:15px}.menu small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+  .stepc{background:#fff;border-radius:22px;padding:18px 16px;box-shadow:0 8px 22px rgba(42,27,30,.12);display:flex;flex-direction:column;gap:10px}
+  .stepc .n{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .stepc h3{font-size:20px}
+  .stepc ul{padding-left:18px;font-size:13.5px;line-height:1.5}
+  .pics{height:118px;border-radius:16px;background:#FDECEE;display:flex;align-items:center;justify-content:center}
+  .dots{display:flex;gap:6px;justify-content:center}.dots i{width:8px;height:8px;border-radius:50%;background:#E5CFD3}.dots i.on{background:var(--accent);width:20px;border-radius:4px}
+  .gauge{position:relative;height:150px;display:flex;justify-content:center}
+  .tap{height:180px;border-radius:24px;background:radial-gradient(circle,#FFE4E8,#FBCFD6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--accent);font-weight:800;font-size:15px;border:3px solid #F8B4C0}
+  .tap span{font-size:44px}
+  .stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:10px 6px;text-align:center}
+  .stat b{display:block;font-size:24px}.stat small{font-size:11px;color:var(--muted)}
+  .opt{background:#fff;border-radius:14px;padding:12px;font-size:13.5px;border:2px solid var(--line);font-weight:600}
+  .opt.ok{border-color:var(--zone);background:#F0FDF4}
+  .exp{background:#F0FDF4;border-left:5px solid var(--zone);border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.45}
+  .field{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.field:last-child{border:none}
+  .note{background:#FFF7ED;border-radius:14px;padding:10px 12px;font-size:12px;line-height:1.45;border-left:5px solid #FB923C}
+</style>
+</head>
+<body>
+<h1>🩹 CPR Beat — screen mockups (v1)</h1>
+<p class="sub">A 3-minute refresher: steps, a 2-minute rhythm game (aim for 100–120 a minute) and scenarios. Practice only, never instead of calling the emergency number.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-home"><div class="label">1 · Home</div>
+  <div class="phone">
+    <div class="sos"><span>Real emergency?</span><b>📞 Call 112</b></div>
+    <div class="title">CPR Beat</div>
+    <div class="card" style="background:#FFF1F2"><div class="small" style="color:var(--accent);font-weight:800">⏰ TIME FOR A REFRESH</div><div style="font-size:14px;margin-top:4px">Last practice: <b>92 days ago</b> (8 Sep)</div></div>
+    <div class="menu"><span>🖼️</span><div>The 4 steps<small>1 minute · picture cards</small></div>›</div>
+    <div class="menu"><span>🥁</span><div>Rhythm game<small>2 minutes · 100–120 a minute</small></div>›</div>
+    <div class="menu"><span>❓</span><div>What would you do?<small>12 scenarios</small></div>›</div>
+    <div style="flex:1"></div>
+    <div class="small center">Practice, not a course. <b style="color:var(--accent)">Find a real course near you ›</b></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-steps"><div class="label">2 · The steps</div>
+  <div class="phone">
+    <div class="sos"><span>Real emergency?</span><b>📞 Call 112</b></div>
+    <div class="top"><span>‹ Back</span><span>Step 3 of 4</span></div>
+    <div class="stepc">
+      <div class="n">3</div>
+      <h3>Push hard and fast</h3>
+      <div class="pics"><svg width="190" height="112" viewBox="0 0 210 130">
+        <rect x="10" y="88" width="190" height="26" rx="13" fill="#F8C9CF"/>
+        <circle cx="40" cy="80" r="16" fill="#F4D2B5"/>
+        <rect x="60" y="70" width="110" height="26" rx="10" fill="#93C5FD"/>
+        <circle cx="118" cy="22" r="13" fill="#F4D2B5"/>
+        <path d="M118 35 L118 66" stroke="#BE123C" stroke-width="10" stroke-linecap="round"/>
+        <rect x="104" y="60" width="28" height="12" rx="5" fill="#F4D2B5"/>
+        <path d="M150 30 l0 26" stroke="#BE123C" stroke-width="3"/><path d="M144 50 l6 8 l6 -8" fill="none" stroke="#BE123C" stroke-width="3"/>
+        <text x="158" y="40" font-size="11" font-weight="700" fill="#BE123C">5–6 cm</text>
+      </svg></div>
+      <ul><li>Heel of your hand in the <b>centre of the chest</b>, other hand on top.</li><li>Arms straight, push down about <b>5–6 cm</b>.</li><li><b>100–120 times a minute</b>; let the chest come back up.</li></ul>
+    </div>
+    <div style="flex:1"></div>
+    <div class="dots"><i></i><i></i><i class="on"></i><i></i></div>
+    <div class="btn">Next: don't stop ›</div>
+  </div></div>
+
+  <div class="wrap" data-name="3-rhythm"><div class="label">3 · Rhythm game</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>⏱ 1:24 left</span></div>
+    <div class="title center">Keep the beat</div>
+    <div class="gauge"><svg width="240" height="150" viewBox="0 0 240 150">
+      <path d="M30 130 A 90 90 0 0 1 210 130" fill="none" stroke="#E9DDE0" stroke-width="22"/>
+      <path d="M30 130 A 90 90 0 0 1 74.9 52.1" fill="none" stroke="#93C5FD" stroke-width="22"/>
+      <path d="M74.9 52.1 A 90 90 0 0 1 165.1 52.1" fill="none" stroke="#22C55E" stroke-width="22"/>
+      <path d="M165.1 52.1 A 90 90 0 0 1 210 130" fill="none" stroke="#FDBA74" stroke-width="22"/>
+      <line x1="120" y1="130" x2="117" y2="52" stroke="#2A1B1E" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="120" cy="130" r="9" fill="#2A1B1E"/>
+      <text x="40" y="148" font-size="10" fill="#7C6A6E">slow</text><text x="183" y="148" font-size="10" fill="#7C6A6E">fast</text>
+      <text x="56" y="44" font-size="10" fill="#16A34A" font-weight="700">100</text><text x="166" y="44" font-size="10" fill="#16A34A" font-weight="700">120</text>
+    </svg></div>
+    <div class="center"><b style="font-size:38px;color:var(--zone)">109</b> <span class="small">a minute · ✓ good speed</span></div>
+    <div class="tap"><span>👐</span>TAP HERE ON EVERY PUSH<small style="font-weight:600;color:var(--muted)">or press a cushion with the phone on it</small></div>
+    <div class="small center">🔇 Guide beat off after 20 s: keep it yourself</div>
+  </div></div>
+
+  <div class="wrap" data-name="4-result"><div class="label">4 · Your round</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>2:00 round</span></div>
+    <div class="title">Nice rhythm! 🥁</div>
+    <div class="stat"><div><b style="color:var(--zone)">113</b><small>a minute<br>(average)</small></div><div><b style="color:var(--zone)">86%</b><small>taps in<br>the zone</small></div><div><b>226</b><small>pushes<br>in 2 min</small></div></div>
+    <div class="card"><div class="sec" style="margin-bottom:8px">Speed over the round</div>
+      <svg width="248" height="96" viewBox="0 0 248 96">
+        <rect x="0" y="22" width="248" height="40" fill="#DCFCE7"/>
+        <text x="2" y="20" font-size="9" fill="#16A34A">120</text><text x="2" y="72" font-size="9" fill="#16A34A">100</text>
+        <polyline points="0,76 20,68 40,58 60,50 80,46 100,44 124,42 144,38 164,34 184,28 204,22 224,16 248,14" fill="none" stroke="#BE123C" stroke-width="3"/>
+        <line x1="124" y1="0" x2="124" y2="96" stroke="#E5CFD3" stroke-dasharray="3 3"/>
+        <text x="40" y="92" font-size="9" fill="#7C6A6E">minute 1: 104</text><text x="150" y="92" font-size="9" fill="#7C6A6E">minute 2: 122</text>
+      </svg></div>
+    <div class="card" style="font-size:13px;line-height:1.5">📈 You <b>sped up</b> in minute 2. Count "1-and-2-and" in your head.<br>⏸ <b>1 pause</b> of 3 s: try to keep going without stops.</div>
+    <div style="flex:1"></div>
+    <div class="btn">Try again</div>
+  </div></div>
+
+  <div class="wrap" data-name="5-quiz"><div class="label">5 · What would you do?</div>
+  <div class="phone">
+    <div class="sos"><span>Real emergency?</span><b>📞 Call 112</b></div>
+    <div class="top"><span>✕</span><span>Scenario 4 of 12</span></div>
+    <div class="card" style="font-size:15px;font-weight:700;line-height:1.4">🚏 Your friend suddenly collapses at the bus stop. They don't answer, and they aren't breathing normally. What do you do <u>first</u>?</div>
+    <div class="opt">Give them water and wait</div>
+    <div class="opt">Run to find a doctor</div>
+    <div class="opt ok">✓ Call 112 on speaker, then start pushing on the chest</div>
+    <div class="opt">Put them on their side and wait</div>
+    <div class="exp"><b>Right.</b> Not breathing normally = start CPR. With the phone on speaker, the operator can help you, and every minute without pushes matters. Ask someone to bring an AED.</div>
+  </div></div>
+
+  <div class="wrap" data-name="6-settings"><div class="label">6 · Settings & safety</div>
+  <div class="phone">
+    <div class="title">Settings</div>
+    <div class="card">
+      <div class="field"><span>My emergency number</span><b>112</b></div>
+      <div class="field"><span>Practice reminder</span><b>every 3 months</b></div>
+      <div class="field"><span>Next practice</span><b>9 Mar 2027</b></div>
+      <div class="field"><span>Guide beat</span><b>110 / min, 20 s</b></div>
+    </div>
+    <div class="sec">My rounds</div>
+    <div class="card">
+      <div class="field"><span>9 Dec</span><b>113 / min · 86%</b></div>
+      <div class="field"><span>8 Sep</span><b>97 / min · 41%</b></div>
+    </div>
+    <div class="note"><b>Please read</b><br>This app is practice, not a first-aid course, and it can't check how deep you push or where your hands are. Never practise on a person. Steps follow the current public ERC / AHA guidance for adults. Book a real course with a manikin.</div>
+  </div></div>
+
+</div>
+</body>
+</html>
