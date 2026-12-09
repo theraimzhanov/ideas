@@ -12,10 +12,10 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Batch 2 — 10 more ideas with full plans + screens** → [batch-2](batch-2/ideas.md)
 - [x] **Batch 3 — 10 more ideas from 10 new fields** → [batch-3](batch-3/ideas.md)
 - [x] **Final comparison of all 25 ideas** → [comparison.md](comparison.md)
-- [ ] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (in progress: batch 4 ✅)
+- [ ] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (in progress: batch 4 ✅ · batch 5 ✅)
 - [ ] **You:** pick the idea to build (top 3 below), and we start the app in a new repo
 
-## 🏆 Top 3 of all 35 ideas
+## 🏆 Top 3 of all 45 ideas
 
 Scored on: easy to build · wow · real problem · daily use · demo value (max 25). Full table and reasons: [comparison.md](comparison.md)
 
@@ -25,11 +25,28 @@ Scored on: easy to build · wow · real problem · daily use · demo value (max 
 | 🥈 | 🗺️ **Walk the World** | 22 | Your walks move you along the Silk Road and unlock postcards | [plan](batch-2/walk-the-world/plan.md) · [screens](batch-2/walk-the-world/screens.md) |
 | 🥉 | 🧊 **Cool-Off Cart** | 21 | Freeze a want for 72 h; skipped buys fill a savings jar | [plan](batch-2/cool-off-cart/plan.md) · [screens](batch-2/cool-off-cart/screens.md) |
 
-Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Best of batch 4: 🖼️ Mistake Museum (21). Easiest of all 35: 🤝 Kind Deck (~1 week).
+Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Best of batch 4: 🖼️ Mistake Museum (21). Best of batch 5: 💧 Bottle Lines (21). Easiest of all 45: 🤝 Kind Deck and 💧 Bottle Lines (~1 week).
 
-The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)). Batch 4 (school subjects) did not change it either: its best idea, Mistake Museum, scores 21 but loses to Cool-Off Cart on Wow + Demo (8 vs 10) ([why](comparison.md#batch-4-school-subjects-why-none-reached-the-top-3)).
+The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)). Batch 4 (school subjects) did not change it either: its best idea, Mistake Museum, scores 21 but loses to Cool-Off Cart on Wow + Demo (8 vs 10) ([why](comparison.md#batch-4-school-subjects-why-none-reached-the-top-3)). Batch 5 (everyday life) didn't either: Bottle Lines also scores 21 but has less Wow + Demo ([why](comparison.md#batch-5-everyday-life-why-none-reached-the-top-3)).
 
 **Suggestion:** build Focus Pet first, then Walk the World or Cool-Off Cart as a second portfolio app.
+
+## Batch 5 — 10 everyday-life ideas ✅
+
+| # | Idea | Field | Difficulty | Score |
+|---|---|---|---|---|
+| 1 | 💧 [Bottle Lines](batch-5/bottle-lines/plan.md) | Drinking water | ⭐ | 21 |
+| 2 | 👀 [Far Look](batch-5/far-look/plan.md) | Eyes & screens | ⭐⭐ | 20 |
+| 3 | 🦒 [Giraffe Neck](batch-5/giraffe-neck/plan.md) | Posture | ⭐⭐⭐ | 20 |
+| 4 | 🚌 [Stop Cards](batch-5/stop-cards/plan.md) | Commute | ⭐⭐ | 18 |
+| 5 | 📦 [Maybe Box](batch-5/maybe-box/plan.md) | Decluttering | ⭐⭐ | 18 |
+| 6 | 🩹 [CPR Beat](batch-5/cpr-beat/plan.md) | First aid | ⭐⭐ | 17 |
+| 7 | 🎁 [Gift Whisper](batch-5/gift-whisper/plan.md) | Birthdays & gifts | ⭐⭐ | 17 |
+| 8 | 🔧 [Fixed It!](batch-5/fixed-it/plan.md) | Repair & DIY | ⭐⭐ | 17 |
+| 9 | 📋 [Admin Hour](batch-5/admin-hour/plan.md) | Life admin | ⭐⭐ | 19 |
+| 10 | 🧥 [Layer Up](batch-5/layer-up/plan.md) | Weather | ⭐⭐⭐ | 19 |
+
+Each folder has `plan.md`, `screens.md` (with mockup images) and `workflow.md` (diagrams). Research: [batch-5/research.md](batch-5/research.md) · [progress](batch-5/PROGRESS.md)
 
 ## Batch 4 — 10 school-subject ideas ✅
 

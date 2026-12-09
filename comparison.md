@@ -1,6 +1,6 @@
-# All 35 ideas compared → top 3
+# All 45 ideas compared → top 3
 
-Batches 1–4. Batches 3 and 4 were scored with exactly the same five questions as before, so the old scores did not change.
+Batches 1–5. Batches 3, 4 and 5 were scored with exactly the same five questions as before, so the old scores did not change.
 
 Each idea gets 1–5 points on five questions (5 = best). That's 25 points maximum.
 
@@ -20,42 +20,52 @@ Each idea gets 1–5 points on five questions (5 = best). That's 25 points maxim
 | 2 | 🗺️ [Walk the World](batch-2/walk-the-world/plan.md) | 2 | 4 | 5 | 4 | 4 | 5 | **22** |
 | 3 | 🧊 [Cool-Off Cart](batch-2/cool-off-cart/plan.md) | 2 | 4 | 5 | 4 | 3 | 5 | **21** |
 | 4 | 🦜 [Parrot Practice](batch-2/parrot-practice/plan.md) | 2 | 3 | 5 | 4 | 4 | 5 | **21** |
-| 5 | 🌦️ [Mood Weather](batch-2/mood-weather/plan.md) | 2 | 4 | 4 | 4 | 5 | 4 | **21** |
-| 6 | 🖼️ [Mistake Museum](batch-4/mistake-museum/plan.md) | 4 | 4 | 4 | 5 | 4 | 4 | **21** |
-| 7 | 📷 [One Frame](batch-3/one-frame/plan.md) | 3 | 3 | 5 | 3 | 4 | 5 | **20** |
-| 8 | 🎨 [Doodle Daily](batch-3/doodle-daily/plan.md) | 3 | 4 | 4 | 3 | 4 | 5 | **20** |
-| 9 | 📚 [Page Garden](batch-3/page-garden/plan.md) | 3 | 4 | 4 | 4 | 4 | 4 | **20** |
-| 10 | 📰 [Ad or News?](batch-4/ad-or-news/plan.md) | 4 | 4 | 4 | 4 | 4 | 4 | **20** |
-| 11 | 🏦 [Sleep Bank](01-research/5-ideas.md) | 1 | 5 | 4 | 4 | 4 | 3 | **20** |
-| 12 | 🧽 [Fair Flat](batch-3/fair-flat/plan.md) | 3 | 2 | 5 | 4 | 3 | 5 | **19** |
-| 13 | 🎮 [Rejection XP](batch-2/rejection-xp/plan.md) | 2 | 4 | 4 | 4 | 3 | 4 | **19** |
-| 14 | ⌨️ [Type to Learn](batch-4/type-to-learn/plan.md) | 4 | 4 | 4 | 3 | 4 | 4 | **19** |
-| 15 | 💻 [Bug Snack](batch-3/bug-snack/plan.md) | 3 | 3 | 4 | 4 | 4 | 4 | **19** |
-| 16 | 🤝 [Kind Deck](batch-3/kind-deck/plan.md) | 3 | 5 | 4 | 3 | 4 | 3 | **19** |
-| 17 | ✍️ [Sprint Page](batch-4/sprint-page/plan.md) | 4 | 5 | 3 | 4 | 4 | 3 | **19** |
-| 18 | 👵 [Ask Grandma](batch-3/ask-grandma/plan.md) | 3 | 3 | 5 | 3 | 2 | 5 | **18** |
-| 19 | 🎯 [Map Darts](batch-4/map-darts/plan.md) | 4 | 3 | 5 | 2 | 3 | 5 | **18** |
-| 20 | 🌍 [Eco Bingo](batch-2/eco-bingo/plan.md) | 2 | 4 | 4 | 3 | 3 | 4 | **18** |
-| 21 | 👕 [Closet Count](batch-3/closet-count/plan.md) | 3 | 4 | 4 | 3 | 3 | 4 | **18** |
-| 22 | 🏛️ [Timeline Drop](batch-4/timeline-drop/plan.md) | 4 | 4 | 4 | 3 | 3 | 4 | **18** |
-| 23 | 🎤 [Speak Ladder](batch-4/speak-ladder/plan.md) | 4 | 3 | 4 | 4 | 3 | 4 | **18** |
-| 24 | 🕯️ [Tiny Steps](01-research/5-ideas.md) | 1 | 5 | 3 | 4 | 3 | 3 | **18** |
-| 25 | 🍎 [Guess & Drop](batch-4/guess-and-drop/plan.md) | 4 | 2 | 5 | 3 | 2 | 5 | **17** |
-| 26 | 🫀 [Body Pin](batch-4/body-pin/plan.md) | 4 | 4 | 4 | 3 | 2 | 4 | **17** |
-| 27 | 🎡 [Fridge Roulette](01-research/5-ideas.md) | 1 | 3 | 4 | 3 | 3 | 4 | **17** |
-| 28 | 🎸 [Tempo Ladder](batch-2/tempo-ladder/plan.md) | 2 | 3 | 4 | 3 | 3 | 4 | **17** |
-| 29 | 🌱 [Poke the Soil](batch-3/poke-the-soil/plan.md) | 3 | 4 | 4 | 3 | 3 | 3 | **17** |
-| 30 | 🥛 [Use-It-Up](batch-2/use-it-up/plan.md) | 2 | 4 | 3 | 4 | 3 | 3 | **17** |
-| 31 | ✨ [Sky Tonight](batch-3/sky-tonight/plan.md) | 3 | 2 | 5 | 2 | 2 | 5 | **16** |
-| 32 | 🎲 [Dice Walk](batch-2/dice-walk/plan.md) | 2 | 2 | 5 | 3 | 2 | 4 | **16** |
-| 33 | ⚖️ [Atom Balance](batch-4/atom-balance/plan.md) | 4 | 3 | 4 | 3 | 2 | 4 | **16** |
-| 34 | 🐾 [Pet Passport](batch-2/pet-passport/plan.md) | 2 | 4 | 3 | 3 | 2 | 3 | **15** |
-| 35 | 📡 [Study Signal](01-research/5-ideas.md) | 1 | 1 | 4 | 4 | 2 | 3 | **14** |
+| 5 | 💧 [Bottle Lines](batch-5/bottle-lines/plan.md) | 5 | 5 | 4 | 3 | 5 | 4 | **21** |
+| 6 | 🌦️ [Mood Weather](batch-2/mood-weather/plan.md) | 2 | 4 | 4 | 4 | 5 | 4 | **21** |
+| 7 | 🖼️ [Mistake Museum](batch-4/mistake-museum/plan.md) | 4 | 4 | 4 | 5 | 4 | 4 | **21** |
+| 8 | 📷 [One Frame](batch-3/one-frame/plan.md) | 3 | 3 | 5 | 3 | 4 | 5 | **20** |
+| 9 | 🦒 [Giraffe Neck](batch-5/giraffe-neck/plan.md) | 5 | 3 | 5 | 4 | 3 | 5 | **20** |
+| 10 | 🎨 [Doodle Daily](batch-3/doodle-daily/plan.md) | 3 | 4 | 4 | 3 | 4 | 5 | **20** |
+| 11 | 📚 [Page Garden](batch-3/page-garden/plan.md) | 3 | 4 | 4 | 4 | 4 | 4 | **20** |
+| 12 | 📰 [Ad or News?](batch-4/ad-or-news/plan.md) | 4 | 4 | 4 | 4 | 4 | 4 | **20** |
+| 13 | 👀 [Far Look](batch-5/far-look/plan.md) | 5 | 4 | 4 | 4 | 4 | 4 | **20** |
+| 14 | 🏦 [Sleep Bank](01-research/5-ideas.md) | 1 | 5 | 4 | 4 | 4 | 3 | **20** |
+| 15 | 🧽 [Fair Flat](batch-3/fair-flat/plan.md) | 3 | 2 | 5 | 4 | 3 | 5 | **19** |
+| 16 | 🎮 [Rejection XP](batch-2/rejection-xp/plan.md) | 2 | 4 | 4 | 4 | 3 | 4 | **19** |
+| 17 | ⌨️ [Type to Learn](batch-4/type-to-learn/plan.md) | 4 | 4 | 4 | 3 | 4 | 4 | **19** |
+| 18 | 📋 [Admin Hour](batch-5/admin-hour/plan.md) | 5 | 4 | 4 | 4 | 3 | 4 | **19** |
+| 19 | 💻 [Bug Snack](batch-3/bug-snack/plan.md) | 3 | 3 | 4 | 4 | 4 | 4 | **19** |
+| 20 | 🧥 [Layer Up](batch-5/layer-up/plan.md) | 5 | 3 | 4 | 3 | 5 | 4 | **19** |
+| 21 | 🤝 [Kind Deck](batch-3/kind-deck/plan.md) | 3 | 5 | 4 | 3 | 4 | 3 | **19** |
+| 22 | ✍️ [Sprint Page](batch-4/sprint-page/plan.md) | 4 | 5 | 3 | 4 | 4 | 3 | **19** |
+| 23 | 👵 [Ask Grandma](batch-3/ask-grandma/plan.md) | 3 | 3 | 5 | 3 | 2 | 5 | **18** |
+| 24 | 🎯 [Map Darts](batch-4/map-darts/plan.md) | 4 | 3 | 5 | 2 | 3 | 5 | **18** |
+| 25 | 🌍 [Eco Bingo](batch-2/eco-bingo/plan.md) | 2 | 4 | 4 | 3 | 3 | 4 | **18** |
+| 26 | 👕 [Closet Count](batch-3/closet-count/plan.md) | 3 | 4 | 4 | 3 | 3 | 4 | **18** |
+| 27 | 🏛️ [Timeline Drop](batch-4/timeline-drop/plan.md) | 4 | 4 | 4 | 3 | 3 | 4 | **18** |
+| 28 | 📦 [Maybe Box](batch-5/maybe-box/plan.md) | 5 | 4 | 4 | 3 | 3 | 4 | **18** |
+| 29 | 🎤 [Speak Ladder](batch-4/speak-ladder/plan.md) | 4 | 3 | 4 | 4 | 3 | 4 | **18** |
+| 30 | 🕯️ [Tiny Steps](01-research/5-ideas.md) | 1 | 5 | 3 | 4 | 3 | 3 | **18** |
+| 31 | 🚌 [Stop Cards](batch-5/stop-cards/plan.md) | 5 | 4 | 3 | 4 | 4 | 3 | **18** |
+| 32 | 🍎 [Guess & Drop](batch-4/guess-and-drop/plan.md) | 4 | 2 | 5 | 3 | 2 | 5 | **17** |
+| 33 | 🔧 [Fixed It!](batch-5/fixed-it/plan.md) | 5 | 3 | 4 | 3 | 2 | 5 | **17** |
+| 34 | 🫀 [Body Pin](batch-4/body-pin/plan.md) | 4 | 4 | 4 | 3 | 2 | 4 | **17** |
+| 35 | 🩹 [CPR Beat](batch-5/cpr-beat/plan.md) | 5 | 4 | 4 | 4 | 1 | 4 | **17** |
+| 36 | 🎁 [Gift Whisper](batch-5/gift-whisper/plan.md) | 5 | 4 | 4 | 3 | 2 | 4 | **17** |
+| 37 | 🎡 [Fridge Roulette](01-research/5-ideas.md) | 1 | 3 | 4 | 3 | 3 | 4 | **17** |
+| 38 | 🎸 [Tempo Ladder](batch-2/tempo-ladder/plan.md) | 2 | 3 | 4 | 3 | 3 | 4 | **17** |
+| 39 | 🌱 [Poke the Soil](batch-3/poke-the-soil/plan.md) | 3 | 4 | 4 | 3 | 3 | 3 | **17** |
+| 40 | 🥛 [Use-It-Up](batch-2/use-it-up/plan.md) | 2 | 4 | 3 | 4 | 3 | 3 | **17** |
+| 41 | ✨ [Sky Tonight](batch-3/sky-tonight/plan.md) | 3 | 2 | 5 | 2 | 2 | 5 | **16** |
+| 42 | 🎲 [Dice Walk](batch-2/dice-walk/plan.md) | 2 | 2 | 5 | 3 | 2 | 4 | **16** |
+| 43 | ⚖️ [Atom Balance](batch-4/atom-balance/plan.md) | 4 | 3 | 4 | 3 | 2 | 4 | **16** |
+| 44 | 🐾 [Pet Passport](batch-2/pet-passport/plan.md) | 2 | 4 | 3 | 3 | 2 | 3 | **15** |
+| 45 | 📡 [Study Signal](01-research/5-ideas.md) | 1 | 1 | 4 | 4 | 2 | 3 | **14** |
 
 **How ties are broken:** first by Wow + Demo, then by Easy.
-- **21 points:** Cool-Off Cart (Wow + Demo 10, Easy 4) beats Parrot Practice (10, Easy 3), then Mood Weather and Mistake Museum (both 8, Easy 4; a full tie, so the older idea stays first). So Cool-Off Cart is #3.
-- **20 points:** One Frame (10) > Doodle Daily (9) > Page Garden and Ad or News? (8, full tie) > Sleep Bank (7).
-- **19 points:** Fair Flat (10) > Rejection XP and Type to Learn (8, Easy 4) > Bug Snack (8, Easy 3) > Kind Deck (7) > Sprint Page (6).
+- **21 points:** Cool-Off Cart (Wow + Demo 10, Easy 4) beats Parrot Practice (10, Easy 3), then Bottle Lines (8, Easy 5), then Mood Weather and Mistake Museum (both 8, Easy 4; a full tie, so the older idea stays first). So Cool-Off Cart is #3.
+- **20 points:** One Frame and Giraffe Neck (10, Easy 3, full tie) > Doodle Daily (9) > Page Garden, Ad or News? and Far Look (8, full tie) > Sleep Bank (7).
+- **19 points:** Fair Flat (10) > Rejection XP, Type to Learn and Admin Hour (8, Easy 4) > Bug Snack and Layer Up (8, Easy 3) > Kind Deck (7) > Sprint Page (6).
 
 ### Why some lost points
 - **Study Signal (14):** needs a server, logins and many users at the same campus before it is useful. It's too big for a first app.
@@ -78,6 +88,14 @@ Batch 4 apps all use one trick: **you answer first, then see the truth** (the te
 - **⌨️ Type to Learn / ✍️ Sprint Page (19):** useful every day. Sprint Page is one of the easiest of all 35 apps (Easy 5), but a timer plus a text box is a quiet demo.
 - **🎯 Map Darts / 🍎 Guess & Drop (18 / 17):** the best "wow" of the batch (real maps, a falling-ball race), but they fix a smaller problem and Guess & Drop is hard to build (physics animation).
 - **⚖️ Atom Balance (16):** only for chemistry students, and you'd use it before tests, not daily.
+
+### Batch 5: everyday life, why none reached the top 3
+Batch 5 apps turn an easy-to-forget habit into something you see or play with ("don't nag, show"). They are **easy and useful**, but most fix a **small problem** (water, posture, the weather) or one you meet **rarely** (birthdays, repairs, first aid), so they lose points on "Real problem" or "Daily use".
+- **💧 Bottle Lines (21):** the best of batch 5 and one of the **easiest apps of all 45** (~1 week). You'd use it every day. It loses to Cool-Off Cart only on Wow + Demo, and the research on water and thinking is mixed (Problem 3).
+- **🦒 Giraffe Neck (20):** the best "wow" of the batch (the phone's tilt sensor bends a giraffe's neck), but sensors on iPhone make it harder to build.
+- **👀 Far Look (20):** the 20-20-20 eye rule as a tiny "I spy" game; strong evidence that students have tired eyes.
+- **📋 Admin Hour / 🧥 Layer Up (19):** very practical. Layer Up is a daily app with a real API, but learning your "cold line" needs care.
+- **🩹 CPR Beat / 🎁 Gift Whisper / 🔧 Fixed It! (17):** great ideas you'd open only a few times a year, so Daily use is 1–2.
 
 ## 🏆 Top 3
 
@@ -104,10 +122,11 @@ Batch 4 apps all use one trick: **you answer first, then see the truth** (the te
 - **🌦️ Mood Weather (21):** best if you want the simplest app you'd use every single day.
 - **📷 One Frame (20):** best of batch 3. A daily photo challenge with camera guides and a monthly collage; a beautiful portfolio piece if you like photos.
 - **🎨 Doodle Daily (20) / 📚 Page Garden (20):** best if you want a creative, cosy habit app (drawing or reading).
-- **🤝 Kind Deck (19):** easiest of all 35, so pick it for a one-week warm-up project.
+- **🤝 Kind Deck (19) / 💧 Bottle Lines (21):** the easiest of all 45, so pick one for a one-week warm-up project.
 - **🖼️ Mistake Museum (21):** best of batch 4. Pick it if you want a study app that works for every subject.
+- **💧 Bottle Lines (21):** best of batch 5. A tiny daily app with a clever, honest twist.
 
 ## My suggestion
-The suggestion stays the same after 35 ideas: build **Focus Pet first** (easiest, fastest win). Then build **Walk the World or Cool-Off Cart** as your second portfolio app, since they reuse the same skills (`localStorage`, dates, CSS animation).
+The suggestion stays the same after 45 ideas: build **Focus Pet first** (easiest, fastest win). Then build **Walk the World or Cool-Off Cart** as your second portfolio app, since they reuse the same skills (`localStorage`, dates, CSS animation).
 
 If you'd rather build something **artistic** than a productivity app, swap the second app for **One Frame** or **Doodle Daily**. If you want a **tiny first project** before Focus Pet, do **Kind Deck** in one week.
