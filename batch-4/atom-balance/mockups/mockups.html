@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Atom Balance — screen mockups</title><style>:root{--bg:#F6F7FB;--ink:#1D2340;--muted:#6B7190;--accent:#5B4BDB;--ok:#22A06B;--bad:#E5484D;--line:#E1E4F0;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#DCDFF3;color:var(--ink);padding:32px}
+h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+.row{display:flex;gap:28px;flex-wrap:wrap}
+.wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+.label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+.phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #1D2340;box-shadow:0 16px 40px rgba(29,35,64,.25);padding:22px 16px;display:flex;flex-direction:column;gap:9px;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+.btn{background:var(--accent);color:#fff;border-radius:16px;padding:12px;text-align:center;font-weight:700;font-size:15px}
+.btn.ghost{background:#fff;color:var(--accent);border:2px solid var(--line)}.btn.off{background:#B9B3EE}
+.two{display:flex;gap:8px}.two .btn{flex:1}
+.card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(29,35,64,.07)}
+.sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.note{background:#FFF6E0;border-left:5px solid #F0B429;border-radius:10px;padding:8px 10px;font-size:12.5px}
+.a{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font-style:normal;font-weight:800;font-size:8px;flex-shrink:0}
+.a.c{width:20px;height:20px;background:#2B2B2B;color:#fff}
+.a.h{width:13px;height:13px;background:#fff;border:1.5px solid #9AA0B8;color:#555;font-size:7px}
+.a.o{width:18px;height:18px;background:#E5484D;color:#fff}
+.a.n{width:18px;height:18px;background:#3E63DD;color:#fff}
+.mol{display:inline-flex;align-items:center;margin:1px 0}
+.mol .a+.a{margin-left:-4px}
+.stk{display:flex;flex-direction:column;align-items:center;gap:2px}
+.eq{display:flex;align-items:flex-start;justify-content:space-between;background:#fff;border-radius:14px;padding:10px 4px 8px;box-shadow:0 2px 8px rgba(29,35,64,.07)}
+.term{display:flex;flex-direction:column;align-items:center;gap:4px;width:56px}
+.pic{height:44px;display:flex;align-items:center}
+.f{font-size:14px;font-weight:700}.f b{color:var(--accent);font-size:16px;margin-right:1px}.f b.one{color:#C5C8D8}
+.f sub.lk{background:#FFE8A3;border-radius:4px;padding:0 2px;outline:1.5px dashed #E0A800}
+.pm{display:flex;gap:4px}.pm span{width:22px;height:22px;border-radius:7px;background:#EEF0F8;display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent);font-size:14px}
+.op{font-size:16px;font-weight:800;color:var(--muted);padding-top:28px}
+.saw{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:6px 10px;box-shadow:0 1px 4px rgba(29,35,64,.06)}
+.saw .el{width:20px;font-weight:800}
+.saw .beam{flex:1;height:22px;border-radius:7px;display:flex;justify-content:space-between;align-items:center;padding:0 8px;font-size:13px;color:#fff;position:relative}
+.saw.ok .beam{background:var(--ok)}.saw.bad .beam{background:var(--bad)}
+.saw .st{width:16px;font-weight:800}.saw.ok .st{color:var(--ok)}.saw.bad .st{color:var(--bad)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:26px 26px 0 0;box-shadow:0 -10px 30px rgba(29,35,64,.2);padding:18px 18px 22px;display:flex;flex-direction:column;gap:9px;font-size:13px}
+.sheet .big{font-size:30px;text-align:center}.sheet>b{font-size:16px;text-align:center}
+.cmp{display:flex;justify-content:space-around;text-align:center;font-size:12px;background:#F6F7FB;border-radius:12px;padding:8px}
+.hint{background:#EEEBFF;border-radius:14px;padding:12px;font-size:13.5px;line-height:1.45}
+.written{text-align:center;font-size:17px;font-weight:700;background:#fff;border-radius:12px;padding:8px}.written b{color:var(--accent)}
+.stars{text-align:center;font-size:30px;color:#F0B429;letter-spacing:4px}.stars span{color:#D9DCE8}
+.lv{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(29,35,64,.07)}
+.lv .n{width:34px;height:34px;border-radius:10px;background:#EEEBFF;color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.lv .g{flex:1;font-weight:700;font-size:14px}.lv .g small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+.lv.done .n{background:var(--ok);color:#fff}.lv.done>span{color:var(--ok);font-weight:800}
+.lv.now{border:2px solid var(--accent)}.lv.now>span{color:var(--accent)}
+.lv.lock{opacity:.55}
+.bar{height:6px;border-radius:9px;background:var(--line);margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.stat{display:flex;gap:8px}.stat div{flex:1;background:#fff;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;color:var(--muted)}.stat b{display:block;font-size:20px;color:var(--ink)}
+.hb{display:flex;align-items:center;gap:8px;font-size:12.5px;margin:7px 0}.hb span{width:56px;flex-shrink:0}.hb i{display:block;height:12px;border-radius:999px;background:var(--accent)}.hb b{margin-left:auto}
+.tricky{display:flex;justify-content:space-around}.tricky span{display:flex;align-items:center;gap:6px;font-size:14px}.tricky .a{transform:scale(1.4)}
+.nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+</style></head><body>
+<h1>⚖️ Atom Balance — screen mockups (v1)</h1>
+<p class="sub">Molecules are drawn as atoms. Change how many molecules there are with + / −; each element has a seesaw. Subscripts are padlocked.</p>
+<div class="row">
+
+<div class="wrap" data-name="1-levels"><div class="label">1 · Levels</div><div class="phone">
+  <div class="top"><span>Wed, 9 Dec</span><span>⭐ 33</span></div>
+  <div class="title">Atom Balance</div>
+  <div class="lv done"><div class="n">1</div><div class="g">Two-atom basics<small>10 / 10 · ★ 27 of 30</small></div><span>✓</span></div>
+  <div class="lv now"><div class="n">2</div><div class="g">Burning (combustion)<small>2 / 10 · ★ 6 of 30</small><div class="bar"><i style="width:20%"></i></div></div><span>▶</span></div>
+  <div class="lv lock"><div class="n">3</div><div class="g">Brackets: Ca(OH)<sub>2</sub>, SO<sub>4</sub><small>Unlocks at 7 / 10 in level 2</small></div><span>🔒</span></div>
+  <div class="lv lock"><div class="n">4</div><div class="g">Harder reactions<small>Unlocks at 7 / 10 in level 3</small></div><span>🔒</span></div>
+  <div class="note">🧪 Next: <b>Burning methane</b> (equation 3 of level 2)</div>
+  <div class="btn">Continue</div>
+  <div class="nav"><div class="on"><b>🧪</b>Levels</div><div><b>📊</b>Progress</div></div>
+</div></div>
+
+<div class="wrap" data-name="2-balance"><div class="label">2 · Balance</div><div class="phone">
+  <div class="top"><span>✕</span><span>Level 2 · 3 of 10</span></div>
+  <div class="title" style="font-size:17px">Burning methane</div>
+  <div class="eq"><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a h">H</i><i class="a c">C</i><i class="a h">H</i><i class="a h">H</i></span></span></div><div class="f"><b class="one">1</b>CH<sub>4</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>O<sub class="lk">2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">→</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a c">C</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>CO<sub>2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span></span></div><div class="f"><b>2</b>H<sub>2</sub>O</div><div class="pm"><span>−</span><span>+</span></div></div></div>
+  <div class="sec">Seesaws · left vs right</div>
+  <div class="saw ok"><span class="el">C</span><div class="beam" style="transform:rotate(0deg)"><b>1</b><b>1</b></div><span class="st">✓</span></div><div class="saw ok"><span class="el">H</span><div class="beam" style="transform:rotate(0deg)"><b>4</b><b>4</b></div><span class="st">✓</span></div><div class="saw bad"><span class="el">O</span><div class="beam" style="transform:rotate(8deg)"><b>2</b><b>4</b></div><span class="st">✗</span></div>
+  <div class="small center">Oxygen: 2 on the left, 4 on the right.</div>
+  <div style="flex:1"></div>
+  <div class="two"><div class="btn ghost">💡 Hint (2)</div><div class="btn off">Check</div></div>
+</div></div>
+
+<div class="wrap" data-name="3-padlock"><div class="label">3 · Padlock</div><div class="phone">
+  <div class="top"><span>✕</span><span>Level 2 · 3 of 10</span></div>
+  <div class="title" style="font-size:17px">Burning methane</div>
+  <div class="eq"><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a h">H</i><i class="a c">C</i><i class="a h">H</i><i class="a h">H</i></span></span></div><div class="f"><b class="one">1</b>CH<sub>4</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>O<sub class="lk">2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">→</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a c">C</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>CO<sub>2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span></span></div><div class="f"><b>2</b>H<sub>2</sub>O</div><div class="pm"><span>−</span><span>+</span></div></div></div>
+  <div class="sheet">
+    <div class="big">🔒</div>
+    <b>You can't change the small 2 in O<sub>2</sub></b>
+    <div>The small number is part of <b>what the substance is</b>. O<sub>2</sub> is the oxygen we breathe. O<sub>3</sub> would be <b>ozone</b>, a different gas.</div>
+    <div class="cmp"><span><span class="mol"><i class="a o">O</i><i class="a o">O</i></span><br>O<sub>2</sub> oxygen</span><span><span class="mol"><i class="a o">O</i><i class="a o">O</i><i class="a o">O</i></span><br>O<sub>3</sub> ozone</span></div>
+    <div>To get more oxygen atoms, add <b>more O<sub>2</sub> molecules</b>: use the big number (+).</div>
+    <div class="btn">Got it</div>
+  </div>
+</div></div>
+
+<div class="wrap" data-name="4-hint"><div class="label">4 · Hint</div><div class="phone">
+  <div class="top"><span>✕</span><span>Hint 1 of 2</span></div>
+  <div class="title" style="font-size:17px">Burning methane</div>
+  <div class="eq"><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a h">H</i><i class="a c">C</i><i class="a h">H</i><i class="a h">H</i></span></span></div><div class="f"><b class="one">1</b>CH<sub>4</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>O<sub class="lk">2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">→</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a c">C</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>CO<sub>2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span></span></div><div class="f"><b>2</b>H<sub>2</sub>O</div><div class="pm"><span>−</span><span>+</span></div></div></div>
+  <div class="hint">💡 <b>Hint 1:</b> C and H are level. Only <b>O</b> is not: 2 on the left, 4 on the right.<br><br>Which molecule on the <b>left</b> has oxygen? Only O<sub>2</sub>. How many O<sub>2</sub> molecules give 4 oxygen atoms?</div>
+  <div class="small center">Using a hint costs one star (★★★ → ★★).</div>
+  <div style="flex:1"></div>
+  <div class="btn">Back to the seesaws</div>
+</div></div>
+
+<div class="wrap" data-name="5-balanced"><div class="label">5 · Balanced!</div><div class="phone">
+  <div class="top"><span>✕</span><span>Level 2 · 3 of 10</span></div>
+  <div class="title center" style="font-size:22px">⚖️ Balanced!</div>
+  <div class="eq"><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a h">H</i><i class="a c">C</i><i class="a h">H</i><i class="a h">H</i></span></span></div><div class="f"><b class="one">1</b>CH<sub>4</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a o">O</i></span><span class="mol"><i class="a o">O</i><i class="a o">O</i></span></span></div><div class="f"><b>2</b>O<sub class="lk">2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">→</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a o">O</i><i class="a c">C</i><i class="a o">O</i></span></span></div><div class="f"><b class="one">1</b>CO<sub>2</sub></div><div class="pm"><span>−</span><span>+</span></div></div><div class="op">+</div><div class="term"><div class="pic"><span class="stk"><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span><span class="mol"><i class="a h">H</i><i class="a o">O</i><i class="a h">H</i></span></span></div><div class="f"><b>2</b>H<sub>2</sub>O</div><div class="pm"><span>−</span><span>+</span></div></div></div>
+  <div class="saw ok"><span class="el">C</span><div class="beam" style="transform:rotate(0deg)"><b>1</b><b>1</b></div><span class="st">✓</span></div><div class="saw ok"><span class="el">H</span><div class="beam" style="transform:rotate(0deg)"><b>4</b><b>4</b></div><span class="st">✓</span></div><div class="saw ok"><span class="el">O</span><div class="beam" style="transform:rotate(0deg)"><b>4</b><b>4</b></div><span class="st">✓</span></div>
+  <div class="written">CH<sub>4</sub> + <b>2</b>O<sub>2</sub> → CO<sub>2</sub> + <b>2</b>H<sub>2</sub>O</div>
+  <div class="stars">★★<span>★</span></div>
+  <div class="small center">1 hint used · 2 moves</div>
+  <div class="note">🔥 <b>Real life:</b> this is your gas stove. Methane burns with oxygen and makes carbon dioxide and water.</div>
+  <div class="btn">Next equation</div>
+</div></div>
+
+<div class="wrap" data-name="6-progress"><div class="label">6 · Progress</div><div class="phone">
+  <div class="top"><span>Wed, 9 Dec</span><span>⭐ 35</span></div>
+  <div class="title">Your progress</div>
+  <div class="stat"><div><b>13</b>equations</div><div><b>35</b>of 120 stars</div><div><b>3</b>hints this week</div></div>
+  <div class="card">
+    <div class="hb"><span>Level 1</span><i style="width:126px"></i><b>10/10</b></div>
+    <div class="hb"><span>Level 2</span><i style="width:38px"></i><b>3/10</b></div>
+    <div class="hb"><span>Level 3</span><i style="width:0"></i><b>🔒</b></div>
+    <div class="hb"><span>Level 4</span><i style="width:0"></i><b>🔒</b></div>
+  </div>
+  <div class="sec">Tricky elements</div>
+  <div class="card tricky"><span><i class="a o">O</i><b>5×</b></span><span><i class="a h">H</i><b>2×</b></span><span><i class="a n">N</i><b>1×</b></span></div>
+  <div class="note">Oxygen is your tricky one: it is often in <b>two</b> molecules on one side. Tip: balance it <b>last</b>.</div>
+  <div class="nav"><div><b>🧪</b>Levels</div><div class="on"><b>📊</b>Progress</div></div>
+</div></div>
+
+</div></body></html>
