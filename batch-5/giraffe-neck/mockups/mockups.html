@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Giraffe Neck — screen mockups</title>
+<style>
+  :root{--bg:#FBF7EE;--ink:#2B2117;--muted:#7D7263;--accent:#C2410C;--happy:#16A34A;--ok:#CA8A04;--droop:#EA580C;--line:#EDE5D6;--card:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#E7DFD0;color:var(--ink);padding:32px}
+  h1{font-size:22px;margin-bottom:4px}.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+  .row{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .label{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .phone{width:300px;height:620px;background:var(--bg);border-radius:36px;border:10px solid #2B2117;box-shadow:0 16px 40px rgba(43,33,23,.25);padding:22px 16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .title{font-size:20px;font-weight:800}.small{font-size:12px;color:var(--muted)}.center{text-align:center}
+  .btn{background:var(--accent);color:#fff;border-radius:16px;padding:13px;text-align:center;font-weight:700;font-size:15px}
+  .btn.light{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  .card{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(43,33,23,.07)}
+  .sec{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .gbox{border-radius:18px;display:flex;align-items:center;gap:8px;padding:6px 10px}
+  .gbox.h{background:#DCFCE7}.gbox.d{background:#FFEDD5}
+  .gbox svg{width:112px;height:98px;flex-shrink:0}
+  .gbox .st{white-space:nowrap}.gbox .st b{display:block;font-size:20px}.gbox .st span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+  .reader{background:#fff;border-radius:14px;padding:12px;font-size:12.5px;line-height:1.55;color:#3F3529;flex:1;overflow:hidden;position:relative}
+  .reader h4{font-size:14px;margin-bottom:6px}
+  .reader::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40px;background:linear-gradient(transparent,#fff)}
+  .meter{display:flex;height:10px;border-radius:9px;overflow:hidden}
+  .hint{position:absolute;left:14px;right:14px;bottom:20px;background:#2B2117;color:#fff;border-radius:16px;padding:12px 14px;font-size:13.5px;font-weight:700;display:flex;gap:10px;align-items:center}
+  .angle{display:flex;justify-content:center;padding:6px 0}
+  .field{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.field:last-child{border:none}
+  .stack{display:flex;align-items:flex-end;justify-content:space-between;height:140px;padding:0 4px}
+  .stack .c{display:flex;flex-direction:column;align-items:center;gap:4px;width:30px;font-size:11px;color:var(--muted)}
+  .stack .c i{display:block;width:22px;border-radius:7px 7px 3px 3px;background:var(--happy)}.stack .c b{font-size:11px;color:var(--ink)}
+  .leg{display:flex;gap:12px;font-size:11.5px;color:var(--muted)}.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+  .tog{width:38px;height:22px;border-radius:999px;background:var(--accent);position:relative;flex-shrink:0}.tog::after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+  .nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:12px 0 16px;background:#fff;border-top:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center}.nav .on{color:var(--accent);font-weight:700}.nav b{display:block;font-size:20px;font-weight:400}
+  .steps{display:flex;gap:6px;justify-content:center}.steps i{width:8px;height:8px;border-radius:50%;background:#DDD3C2}.steps i.on{background:var(--accent)}
+</style>
+</head>
+<body>
+<h1>🦒 Giraffe Neck — screen mockups (v1)</h1>
+<p class="sub">The phone's tilt sensor bends the giraffe's neck. Tilt = your eye-level angle (84°) − the phone's angle now. Happy ≤ 25° · OK 25–45° · Droopy &gt; 45°.</p>
+<div class="row">
+
+  <div class="wrap" data-name="1-session"><div class="label">1 · Reading, happy neck</div>
+  <div class="phone">
+    <div class="top"><span>⏱ 12:40</span><span>📄 Biology_ch4.pdf</span></div>
+    <div class="gbox h"><div class="g" data-droop="19" data-mood="happy"></div><div class="st"><b style="color:var(--happy)">Happy 😊</b><span>phone 68°</span><span>tilt 16°</span></div></div>
+    <div><div class="meter"><i style="width:75%;background:var(--happy)"></i><i style="width:15%;background:var(--ok)"></i><i style="width:10%;background:var(--droop)"></i></div><div class="small" style="margin-top:4px">Happy neck <b style="color:var(--ink)">9:30</b> of 12:40 (75%)</div></div>
+    <div class="reader"><h4>4.2 How enzymes work</h4>Enzymes are proteins that speed up chemical reactions in the cell. Each enzyme has an <b>active site</b> with a shape that fits only certain molecules, called substrates. When the substrate binds, the enzyme lowers the energy needed for the reaction to start. Temperature and pH change the shape of the active site, so every enzyme works best in a narrow range…</div>
+    <div style="display:flex;gap:8px"><div class="btn light" style="flex:1;padding:10px">🧘 Stretch</div><div class="btn light" style="flex:1;padding:10px">■ End</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="2-droopy"><div class="label">2 · Droopy!</div>
+  <div class="phone">
+    <div class="top"><span>⏱ 15:02</span><span>📄 Biology_ch4.pdf</span></div>
+    <div class="gbox d"><div class="g" data-droop="72" data-mood="sad"></div><div class="st"><b style="color:var(--droop)">Droopy 😣</b><span>phone 24°</span><span>tilt 60°</span></div></div>
+    <div><div class="meter"><i style="width:66%;background:var(--happy)"></i><i style="width:14%;background:var(--ok)"></i><i style="width:20%;background:var(--droop)"></i></div><div class="small" style="margin-top:4px">Droopy for <b style="color:var(--droop)">2:05</b> in a row</div></div>
+    <div class="reader"><h4>4.3 Enzymes and temperature</h4>As temperature rises, molecules move faster and collide more often, so the reaction speeds up. Above about 40 °C, most human enzymes start to lose their shape. This is called <b>denaturing</b>, and it cannot be undone…</div>
+    <div class="hint"><span style="font-size:26px">👆</span><span>Lift the phone a little.<br><span style="font-weight:400;color:#D9CFC0;font-size:12px">Your giraffe gets tired when you look down.</span></span></div>
+  </div></div>
+
+  <div class="wrap" data-name="3-calibrate"><div class="label">3 · Calibrate</div>
+  <div class="phone">
+    <div class="top"><span>‹ Back</span><span>Setup 2 of 2</span></div>
+    <div class="title">Find your eye level</div>
+    <div class="small">Sit as you normally read. Hold the phone where your eyes look straight ahead, without bending your neck.</div>
+    <div class="angle"><svg width="200" height="170" viewBox="0 0 200 170">
+      <circle cx="55" cy="60" r="24" fill="#F4D2B5"/><rect x="40" y="84" width="30" height="70" rx="12" fill="#60A5FA"/>
+      <line x1="72" y1="56" x2="150" y2="56" stroke="#C2410C" stroke-width="2" stroke-dasharray="5 4"/>
+      <rect x="146" y="26" width="14" height="60" rx="4" fill="#2B2117" transform="rotate(-6 153 56)"/>
+      <path d="M118 96 A 40 40 0 0 0 150 96" fill="none" stroke="#16A34A" stroke-width="3"/>
+      <text x="108" y="122" font-size="13" font-weight="700" fill="#16A34A">84°</text>
+      <line x1="120" y1="140" x2="190" y2="140" stroke="#CBBFA9" stroke-width="2"/><text x="122" y="158" font-size="10" fill="#7D7263">flat = 0°</text>
+    </svg></div>
+    <div class="card center"><div class="small">Phone angle now</div><b style="font-size:34px">84°</b><div class="small">steady ✓</div></div>
+    <div style="flex:1"></div>
+    <div class="btn">This is my eye level</div>
+    <div class="steps"><i></i><i class="on"></i></div>
+  </div></div>
+
+  <div class="wrap" data-name="4-stretch"><div class="label">4 · 1-minute stretch</div>
+  <div class="phone">
+    <div class="top"><span>✕</span><span>Stretch 3 of 6</span></div>
+    <div class="title">Chin tuck</div>
+    <div class="card" style="display:flex;justify-content:center;padding:14px"><svg width="220" height="170" viewBox="0 0 220 170">
+      <g opacity=".35"><circle cx="86" cy="52" r="24" fill="#F4D2B5"/></g>
+      <circle cx="70" cy="52" r="24" fill="#F4D2B5"/><circle cx="80" cy="47" r="2.5" fill="#2B2117"/>
+      <rect x="52" y="76" width="34" height="80" rx="14" fill="#60A5FA"/>
+      <path d="M110 52 L 96 52" stroke="#C2410C" stroke-width="3" marker-end="url(#a)"/>
+      <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#C2410C"/></marker></defs>
+      <text x="118" y="48" font-size="12" fill="#2B2117" font-weight="700">slide your</text><text x="118" y="63" font-size="12" fill="#2B2117" font-weight="700">head back</text>
+      <text x="118" y="96" font-size="11" fill="#7D7263">like making a</text><text x="118" y="110" font-size="11" fill="#7D7263">double chin</text>
+    </svg></div>
+    <div class="card" style="font-size:13px;line-height:1.5">Sit tall. Slide your chin straight back, hold <b>5 seconds</b>, relax. Do it <b>8 times</b>. It should feel easy, never painful.</div>
+    <div class="center"><b style="font-size:34px">0:20</b><div class="small">of 1:00</div></div>
+    <div style="flex:1"></div>
+    <div style="display:flex;gap:8px"><div class="btn light" style="flex:1">Skip</div><div class="btn" style="flex:1">Next ›</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="5-day"><div class="label">5 · My day & week</div>
+  <div class="phone">
+    <div class="top"><span>Wed, 9 Dec</span><span>3 sessions</span></div>
+    <div class="title">Today: 63% happy</div>
+    <div class="card">
+      <div class="meter" style="height:14px"><i style="width:63.4%;background:var(--happy)"></i><i style="width:22%;background:var(--ok)"></i><i style="width:14.6%;background:var(--droop)"></i></div>
+      <div class="field"><span>😊 Happy</span><b>26 min</b></div>
+      <div class="field"><span>😐 OK</span><b>9 min</b></div>
+      <div class="field"><span>😣 Droopy</span><b>6 min</b></div>
+      <div class="field"><span>🧘 Stretches done</span><b>3</b></div>
+    </div>
+    <div class="sec">% happy this week</div>
+    <div class="card" style="padding:14px 12px 10px">
+      <div class="stack">
+        <div class="c"><b>48</b><i style="height:48px"></i>Thu</div>
+        <div class="c"><b>52</b><i style="height:52px"></i>Fri</div>
+        <div class="c"><b>40</b><i style="height:40px"></i>Sat</div>
+        <div class="c"><b>45</b><i style="height:45px"></i>Sun</div>
+        <div class="c"><b>58</b><i style="height:58px"></i>Mon</div>
+        <div class="c"><b>61</b><i style="height:61px"></i>Tue</div>
+        <div class="c"><b>63</b><i style="height:63px"></i>Wed</div>
+      </div>
+    </div>
+    <div class="nav"><div><b>🦒</b>Read</div><div class="on"><b>📊</b>Stats</div><div><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+  <div class="wrap" data-name="6-settings"><div class="label">6 · How it works</div>
+  <div class="phone">
+    <div class="title">How it works</div>
+    <div class="card">
+      <div class="field"><span>My eye level</span><b>84° · redo</b></div>
+      <div class="field"><span>Happy up to</span><b>25° tilt</b></div>
+      <div class="field"><span>Droopy from</span><b>45° tilt</b></div>
+      <div class="field"><span>Hint after droopy for</span><b>2 min</b></div>
+      <div class="field"><span>Motion sensor</span><span class="tog"></span></div>
+    </div>
+    <div class="card" style="font-size:12.5px;line-height:1.5"><b>Honest limits</b><br>• The giraffe only knows how you hold the <b>phone</b>, not your back. Holding it up but slumping still counts as happy.<br>• It works only while this app is open, so read your notes here.<br>• Lying down with the phone above you? Counting pauses.</div>
+    <div class="small">Pain that lasts, or tingling in your arms? See a doctor or physiotherapist.</div>
+    <div class="nav"><div><b>🦒</b>Read</div><div><b>📊</b>Stats</div><div class="on"><b>⚙️</b>Settings</div></div>
+  </div></div>
+
+</div>
+<script>
+document.querySelectorAll('.g').forEach(el=>{
+  const d=+el.dataset.droop, happy=el.dataset.mood==='happy';
+  const mouth=happy?'M-4 3 Q2 8 8 3':'M-4 7 Q2 2 8 7';
+  el.outerHTML=`<svg viewBox="-30 -5 190 150">
+   <g fill="#B7791F"><rect x="68" y="108" width="9" height="36" rx="3"/><rect x="84" y="108" width="9" height="36" rx="3"/><rect x="112" y="108" width="9" height="36" rx="3"/><rect x="126" y="108" width="9" height="36" rx="3"/></g>
+   <ellipse cx="102" cy="102" rx="42" ry="20" fill="#F4B740"/>
+   <g fill="#C98A1E"><circle cx="90" cy="96" r="5"/><circle cx="110" cy="106" r="6"/><circle cx="124" cy="95" r="4"/></g>
+   <path d="M142 98 q14 4 10 20" stroke="#B7791F" stroke-width="3" fill="none"/>
+   <g transform="rotate(${-d} 72 96)">
+     <rect x="63" y="30" width="16" height="70" rx="7" fill="#F4B740"/>
+     <g fill="#C98A1E"><circle cx="70" cy="48" r="3.5"/><circle cx="73" cy="68" r="4"/><circle cx="68" cy="86" r="3"/></g>
+     <g transform="translate(70 24)">
+       <line x1="-4" y1="-10" x2="-6" y2="-20" stroke="#B7791F" stroke-width="3"/><line x1="6" y1="-10" x2="8" y2="-20" stroke="#B7791F" stroke-width="3"/>
+       <circle cx="-6" cy="-21" r="3" fill="#B7791F"/><circle cx="8" cy="-21" r="3" fill="#B7791F"/>
+       <ellipse cx="2" cy="0" rx="20" ry="13" fill="#F4B740"/>
+       <circle cx="-5" cy="-4" r="2.4" fill="#2B2117"/><circle cx="9" cy="-4" r="2.4" fill="#2B2117"/>
+       <path d="${mouth}" stroke="#2B2117" stroke-width="2" fill="none" stroke-linecap="round"/>
+     </g>
+   </g></svg>`;
+});
+</script>
+</body>
+</html>
