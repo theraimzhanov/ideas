@@ -8,4 +8,4 @@ One part per hourly tick (see [CATCH-UP.md](../CATCH-UP.md)). Each idea gets its
 - [x] **Part 4** — Full plan + design: Mirror Steps + Yes, And → [mirror-steps](mirror-steps/plan.md) · [yes-and](yes-and/plan.md)
 - [x] **Part 5** — Full plan + design: Two-Mic Pod + Same Grid → [two-mic-pod](two-mic-pod/plan.md) · [same-grid](same-grid/plan.md)
 - [x] **Part 6** — Full plan + design: Window Birds + Set Gaps → [window-birds](window-birds/plan.md) · [set-gaps](set-gaps/plan.md)
-- [ ] **Part 7** — Compare ALL 55 ideas (batches 1–6), update top 3 → `comparison.md` + main `README.md`; final summary
+- [x] **Part 7** — Compare ALL 55 ideas (batches 1–6), update top 3 → [comparison.md](../comparison.md) + main [README.md](../README.md); top 3 unchanged, best of batch 6: Yes, And and Same Grid (19)

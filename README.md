@@ -12,10 +12,11 @@ Planning documents for an easy, creative student app. (The app itself will be bu
 - [x] **Batch 2 — 10 more ideas with full plans + screens** → [batch-2](batch-2/ideas.md)
 - [x] **Batch 3 — 10 more ideas from 10 new fields** → [batch-3](batch-3/ideas.md)
 - [x] **Final comparison of all 25 ideas** → [comparison.md](comparison.md)
-- [ ] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (in progress: batch 4 ✅ · batch 5 ✅)
+- [x] **Catch-up: batches 4, 5, 6 (30 more ideas)** → [CATCH-UP.md](CATCH-UP.md) (batch 4 ✅ · batch 5 ✅ · batch 6 ✅)
+- [x] **Final comparison of all 55 ideas** → [comparison.md](comparison.md)
 - [ ] **You:** pick the idea to build (top 3 below), and we start the app in a new repo
 
-## 🏆 Top 3 of all 45 ideas
+## 🏆 Top 3 of all 55 ideas
 
 Scored on: easy to build · wow · real problem · daily use · demo value (max 25). Full table and reasons: [comparison.md](comparison.md)
 
@@ -25,11 +26,28 @@ Scored on: easy to build · wow · real problem · daily use · demo value (max 
 | 🥈 | 🗺️ **Walk the World** | 22 | Your walks move you along the Silk Road and unlock postcards | [plan](batch-2/walk-the-world/plan.md) · [screens](batch-2/walk-the-world/screens.md) |
 | 🥉 | 🧊 **Cool-Off Cart** | 21 | Freeze a want for 72 h; skipped buys fill a savings jar | [plan](batch-2/cool-off-cart/plan.md) · [screens](batch-2/cool-off-cart/screens.md) |
 
-Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Best of batch 4: 🖼️ Mistake Museum (21). Best of batch 5: 💧 Bottle Lines (21). Easiest of all 45: 🤝 Kind Deck and 💧 Bottle Lines (~1 week).
+Honourable mentions: 🦜 Parrot Practice (best "wow" demo) and 🌦️ Mood Weather (simplest daily app), both 21. Best of batch 3: 📷 One Frame, 🎨 Doodle Daily and 📚 Page Garden (20 each). Best of batch 4: 🖼️ Mistake Museum (21). Best of batch 5: 💧 Bottle Lines (21). Best of batch 6: 🎭 Yes, And and 🧩 Same Grid (19 each). Easiest of all 55: 🤝 Kind Deck, 💧 Bottle Lines and 🎭 Yes, And (~1 week).
 
-The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)). Batch 4 (school subjects) did not change it either: its best idea, Mistake Museum, scores 21 but loses to Cool-Off Cart on Wow + Demo (8 vs 10) ([why](comparison.md#batch-4-school-subjects-why-none-reached-the-top-3)). Batch 5 (everyday life) didn't either: Bottle Lines also scores 21 but has less Wow + Demo ([why](comparison.md#batch-5-everyday-life-why-none-reached-the-top-3)).
+The top 3 did not change after batch 3: the new ideas are creative hobby apps, but they fix weaker everyday problems, so they scored 1 point lower ([why](comparison.md#batch-3-why-none-reached-the-top-3)). Batch 4 (school subjects) did not change it either: its best idea, Mistake Museum, scores 21 but loses to Cool-Off Cart on Wow + Demo (8 vs 10) ([why](comparison.md#batch-4-school-subjects-why-none-reached-the-top-3)). Batch 5 (everyday life) didn't either: Bottle Lines also scores 21 but has less Wow + Demo ([why](comparison.md#batch-5-everyday-life-why-none-reached-the-top-3)). Batch 6 (fun & community) didn't either: its apps are the most fun to demo, but they fix the weakest problems and you'd use most of them weekly, so the best reach 19 ([why](comparison.md#batch-6-fun--community-why-none-reached-the-top-3)).
 
 **Suggestion:** build Focus Pet first, then Walk the World or Cool-Off Cart as a second portfolio app.
+
+## Batch 6 — 10 fun & community ideas ✅
+
+| # | Idea | Field | Difficulty | Score |
+|---|---|---|---|---|
+| 1 | 🎲 [Shelf Spin](batch-6/shelf-spin/plan.md) | Board games | ⭐⭐ | 17 |
+| 2 | ⚽ [Fair Sides](batch-6/fair-sides/plan.md) | Team sports | ⭐⭐ | 18 |
+| 3 | 🤝 [Help Hour](batch-6/help-hour/plan.md) | Volunteering | ⭐⭐ | 17 |
+| 4 | 🏛️ [Slow Look](batch-6/slow-look/plan.md) | Museums | ⭐⭐ | 16 |
+| 5 | 💃 [Mirror Steps](batch-6/mirror-steps/plan.md) | Dance | ⭐⭐⭐ | 18 |
+| 6 | 🎭 [Yes, And](batch-6/yes-and/plan.md) | Improv | ⭐ | 19 |
+| 7 | 🎙️ [Two-Mic Pod](batch-6/two-mic-pod/plan.md) | Podcasts | ⭐⭐⭐ | 17 |
+| 8 | 🧩 [Same Grid](batch-6/same-grid/plan.md) | Puzzles & logic | ⭐⭐⭐ | 19 |
+| 9 | 🐦 [Window Birds](batch-6/window-birds/plan.md) | Birdwatching | ⭐⭐ | 17 |
+| 10 | 🗂️ [Set Gaps](batch-6/set-gaps/plan.md) | Collecting | ⭐⭐ | 17 |
+
+Each folder has `plan.md`, `screens.md` (with mockup images) and `workflow.md` (diagrams). Research: [batch-6/research.md](batch-6/research.md) · [progress](batch-6/PROGRESS.md)
 
 ## Batch 5 — 10 everyday-life ideas ✅
 
