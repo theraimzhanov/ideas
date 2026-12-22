@@ -1,0 +1,36 @@
+// What changed in DS interviews, 2025–26. Evidence: 'confirmed' | 'reported' | 'weak'. See docs/research-2026.md.
+export const TREND_ITEMS = [
+  { title: 'AI is allowed in some rounds, and the rules differ per round', evidence: 'confirmed',
+    text: 'Meta confirmed a pilot of AI-enabled coding interviews (reported from Oct 2025 to replace one onsite coding round). Others allow AI on take-homes but not in the live review. The task shifts from "write it" to "find what\'s wrong with this (AI-written) code".',
+    train: [['Working with AI track', '#/bank/aicollab'], ['AI-assisted round', '#/mock/ai-assisted'], ['SQL lab: fix the AI\'s query', '#/sql/sql-t-fix-ai']],
+    sources: [['404 Media', 'https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/'], ['CoderPad', 'https://coderpad.io/blog/hiring-developers/ai-in-the-interview-is-not-cheating-it-is-the-job-according-to-meta/'], ['interviewing.io', 'https://interviewing.io/blog/how-to-use-ai-in-meta-s-ai-assisted-coding-interview-with-real-prompts-and-examples']] },
+  { title: 'Take-homes come with a live defence', evidence: 'reported',
+    text: 'Take-homes are fewer or more realistic (messy data, product scenarios), and often followed by a live session where you explain every choice and how you used AI.',
+    train: [['Take-home defence round', '#/mock/takehome-defence'], ['Defence question', '#/q/beh-takehome-defence']],
+    sources: [['Interview Query', 'https://www.interviewquery.com/p/ai-interview-trends-tech-hiring-2025'], ['KDnuggets', 'https://www.kdnuggets.com/the-data-science-interview-in-2026-whats-changed-and-how-to-prepare']] },
+  { title: 'In-person rounds are coming back', evidence: 'reported',
+    text: 'Widely quoted: in-person rounds rose from 24% (2022) to 38% (2025), driven by remote AI cheating. You need to explain your reasoning out loud with no notes.',
+    train: [['Mock rounds in in-person mode + voice recording', '#/mock']],
+    sources: [['Interview Query', 'https://www.interviewquery.com/p/ai-interview-trends-tech-hiring-2025']] },
+  { title: 'GenAI / LLM evaluation is its own interview category', evidence: 'reported',
+    text: '"Design an evaluation framework for an LLM assistant" is the new "design a data warehouse". ML design moves to LLM systems with follow-ups on retrieval, hallucinations, latency and cost.',
+    train: [['GenAI & LLM evaluation track', '#/bank/genai'], ['GenAI DS round', '#/mock/genai-eval'], ['Design a RAG assistant', '#/q/mlsd-rag-support']],
+    sources: [['KDnuggets', 'https://www.kdnuggets.com/the-data-science-interview-in-2026-whats-changed-and-how-to-prepare'], ['AI engineering field guide', 'https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/interview/05-trends.md']] },
+  { title: 'Causal inference takes a bigger share; experimentation goes deeper', evidence: 'reported',
+    text: 'Product DS guides and candidate reports show more DiD, geo tests and propensity methods, and deeper A/B questions: CUPED, sequential testing, SRM, interference.',
+    train: [['Causal inference track', '#/bank/causal'], ['Experimentation track', '#/bank/exp'], ['Python lab: CUPED', '#/python/py-t-cuped']],
+    sources: [['Exponent: Google DS', 'https://www.tryexponent.com/guides/google-data-scientist-interview'], ['DataInterview: Product DS', 'https://www.datainterview.com/blog/product-data-scientist-interview-prep']] },
+  { title: 'Live rounds grade judgment, not recall', evidence: 'reported',
+    text: 'Since AI can recall definitions, interviewers spend live time on framing, metric choice, trade-offs and messy investigations, and grade with rubrics.',
+    train: [['Product sense track', '#/bank/product'], ['Every question has a rubric', '#/bank']],
+    sources: [['StrataScratch', 'https://www.stratascratch.com/blog/how-ai-changed-the-data-science-interview'], ['Towards Data Science', 'https://towardsdatascience.com/rethinking-data-science-interviews-in-the-age-of-ai/']] },
+  { title: 'What is still unclear', evidence: 'weak',
+    text: 'Exact policies change fast and differ by team. Google\'s AI-assisted round timing is reported inconsistently, and figures like "25% of employers allow AI in a round" have no clear primary source. Always ask your recruiter, for each round: is AI allowed, and which tools?',
+    train: [['Write it down in Settings → AI policy', '#/settings']], sources: [] },
+];
+
+export const EVIDENCE = {
+  confirmed: ['🟢', 'Confirmed by the company or several independent reports'],
+  reported: ['🟡', 'Reported by several prep/vendor sources; no primary source found'],
+  weak: ['🔴', 'Single source or unclear origin'],
+};

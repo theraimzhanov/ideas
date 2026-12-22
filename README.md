@@ -2,6 +2,8 @@
 
 Planning documents for an easy, creative student app. (The app itself will be built in a separate repo.)
 
+> 🆕 **[DS Interview Workspace](ds-interview-prep/)**: a working app (code, not just a plan) for practising data science interviews in the 2026 formats. Question bank, flashcards, mock rounds, SQL and Python labs, a study plan and a story bank. [Progress](ds-interview-prep/docs/PROGRESS.md)
+
 ![Focus Pet screens](03-design/mockups/all-screens.png)
 
 ## Progress

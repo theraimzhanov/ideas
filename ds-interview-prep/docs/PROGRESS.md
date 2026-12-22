@@ -1,0 +1,22 @@
+# Progress — DS Interview Workspace
+
+Started Tue 22 Dec 2026, about 19:30 UTC. Deadline: Fri 25 Dec 2026, about 19:30 UTC (3 days).
+Work runs in parts. A scheduled task continues the work every few hours.
+
+- [x] **Part 1**: research → [research-2026.md](research-2026.md); plan → [PLAN.md](PLAN.md); app shell, store, dashboard and question bank
+- [x] **Part 2**: flashcards with spaced repetition, plus unit tests (`tests/logic.test.mjs`)
+- [x] **Part 7**: SQL lab. 15 auto-checked tasks on a built-in sample database (sql.js vendored, works offline)
+- [x] **Part 8**: Python lab. 10 tasks with hidden tests, run in a web worker (Pyodide), with a timeout for endless loops
+- [x] **Part 9**: mock rounds. 9 templates, timer, voice recording, AI on/off, in-person mode, rubric grading, history
+- [x] **Part 10**: study planner and story bank
+- [x] **Part 11**: "What's changing" page, readiness score, settings with export/import/reset
+- [x] **Part 12a**: e2e smoke test of every screen (`tests/e2e.mjs`): 12/12 pass, including Python
+- [ ] **Part 3**: content for stats, experimentation and causal inference (3 → 12 questions each)
+- [ ] **Part 4**: content for SQL, Python and ML fundamentals (3 → 12 each)
+- [ ] **Part 5**: content for ML system design, GenAI evaluation and product sense (3 → 10–12 each)
+- [ ] **Part 6**: content for working with AI and behavioural (3 → 10–12 each)
+- [ ] **Part 7b**: more SQL lab tasks (15 → 25), including more "fix the AI" tasks
+- [ ] **Part 8b**: more Python lab tasks (10 → 18), including pandas and AI-review tasks
+- [ ] **Part 12b**: accessibility pass (keyboard, contrast, screen-reader labels), dark-mode check, mobile check of every screen
+- [ ] **Part 13**: GitHub Pages deploy and README with screenshots
+- [ ] **Part 14**: final review (re-check every answer for errors, all tests green) and summary
