@@ -11,7 +11,7 @@ Work runs in parts. A scheduled task continues the work every few hours.
 - [x] **Part 10**: study planner and story bank
 - [x] **Part 11**: "What's changing" page, readiness score, settings with export/import/reset
 - [x] **Part 12a**: e2e smoke test of every screen (`tests/e2e.mjs`): 12/12 pass, including Python
-- [ ] **Part 3**: content for stats, experimentation and causal inference (3 → 12 questions each)
+- [x] **Part 3**: content for stats, experimentation and causal inference, now 12 questions each → [stats](../app/data/questions/stats.js) · [exp](../app/data/questions/exp.js) · [causal](../app/data/questions/causal.js). Numbers checked by hand; 60 questions in total
 - [ ] **Part 4**: content for SQL, Python and ML fundamentals (3 → 12 each)
 - [ ] **Part 5**: content for ML system design, GenAI evaluation and product sense (3 → 10–12 each)
 - [ ] **Part 6**: content for working with AI and behavioural (3 → 10–12 each)
