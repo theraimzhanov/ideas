@@ -44,6 +44,12 @@ Then open http://localhost:8080.
 - The SQL lab works offline (sql.js is in `app/vendor/`).
 - The Python lab downloads Pyodide from its official CDN the first time you press Run.
 
+## Put it online (GitHub Pages, free)
+
+1. On GitHub, open the repo's **Settings → Pages**.
+2. Under "Build and deployment", pick **Deploy from a branch**, then branch `main` and folder `/ (root)`, and save.
+3. After about a minute the app is live at **https://theraimzhanov.github.io/ideas/ds-interview-prep/app/**.
+
 ## Tests
 
 ```bash
