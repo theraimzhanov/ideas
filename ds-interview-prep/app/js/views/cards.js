@@ -3,6 +3,7 @@ import { QUESTIONS, questionById } from '../../data/questions/index.js';
 import { TRACKS, trackById } from '../../data/tracks.js';
 import { review, dueQueue, GRADES, previewIntervals } from '../srs.js';
 import { esc, trendChip, toast } from '../ui.js';
+import { md } from '../md.js';
 import { questionBody } from './question.js';
 
 export function render(el, params) {
@@ -52,7 +53,7 @@ export function render(el, params) {
     </div>`;
     const body = box.querySelector('#body'), controls = box.querySelector('#controls');
     if (!revealed) {
-      body.innerHTML = `<div class="prompt">${esc(q.prompt)}</div>
+      body.innerHTML = `<div class="prompt">${md(q.prompt)}</div>
         <p class="muted">Answer out loud, or write the key points, then reveal.</p>
         <textarea id="attempt" placeholder="Optional: write your key points" aria-label="Your attempt"></textarea>`;
       controls.innerHTML = `<button class="primary" id="reveal">Reveal answer <small>(space)</small></button> <a class="btn" href="#/q/${q.id}">Open full page</a>`;

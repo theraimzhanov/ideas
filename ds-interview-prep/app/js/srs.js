@@ -19,7 +19,7 @@ export function review(card, grade, now = Date.now()) {
   } else {
     const q = grade + 2;          // map Hard/Good/Easy to SM-2 q = 3/4/5
     c.ef = Math.max(1.3, c.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
-    if (c.reps === 0) c.interval = grade === 3 ? 3 : 1;
+    if (c.reps === 0) c.interval = grade === 3 ? 3 : grade === 1 ? 0.5 : 1;
     else if (c.reps === 1) c.interval = grade === 1 ? 3 : grade === 3 ? 8 : 6;
     else {
       const mult = grade === 1 ? 1.2 : grade === 3 ? c.ef * 1.3 : c.ef;
