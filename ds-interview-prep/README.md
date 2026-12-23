@@ -65,6 +65,21 @@ For the browser smoke test of every screen, start the server first, then:
 npm run e2e
 ```
 
+For the accessibility check (axe-core on 14 screens, in light and dark mode, at desktop and phone width, plus a check that no page is wider than the screen):
+
+```bash
+npm run a11y
+```
+
+Accessibility basics in the app:
+- a skip link
+- focus moves to the page after each navigation
+- visible focus outlines
+- labelled progress bars
+- keyboard-reachable scrolling regions
+- dark mode that follows your system setting
+- a bottom navigation bar on phones
+
 ## Project layout
 
 ```

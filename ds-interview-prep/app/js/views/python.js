@@ -41,7 +41,7 @@ export function render(el, params) {
     <h1>Python lab</h1>
     <p class="sub">Real Python (Pyodide) running in your browser. Write the function, run it, then check against hidden tests. Solved: <strong>${solved}/${PY_TASKS.length}</strong></p>
     <div class="grid two" style="grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); align-items:start">
-      <div class="card tasklist" style="padding:.6rem"><ul class="qlist">${PY_TASKS.map(t => `<li><a href="#/python/${t.id}" ${t.id === task.id ? 'aria-current="true" style="color:var(--accent)"' : ''}>
+      <div class="card tasklist" style="padding:.6rem" tabindex="0" role="region" aria-label="Tasks"><ul class="qlist">${PY_TASKS.map(t => `<li><a href="#/python/${t.id}" ${t.id === task.id ? 'aria-current="true" style="color:var(--accent)"' : ''}>
         <div class="row between"><span class="qt" style="font-size:.9rem">${s.pySolved[t.id] ? '✅' : '⬜'} ${esc(t.title)}</span>${diffDots(t.diff)}</div>
         ${t.packages.length ? `<span class="chip fmt">${t.packages.join(', ')}</span>` : ''} ${t.ai ? '<span class="chip new">AI-review</span>' : ''}</a></li>`).join('')}</ul></div>
       <div class="stack">
@@ -59,7 +59,7 @@ export function render(el, params) {
           </div>
           <div id="msg" style="margin-top:.6rem"></div>
         </div>
-        <div class="card"><h3 style="margin-top:0">Output</h3><pre class="code" id="out" style="min-height:3rem"><code>Python starts the first time you press Run (about 5–10 s to download).</code></pre></div>
+        <div class="card"><h3 style="margin-top:0">Output</h3><pre class="code" id="out" tabindex="0" aria-live="polite" aria-label="Python output" style="min-height:3rem"><code>Python starts the first time you press Run (about 5–10 s to download).</code></pre></div>
       </div>
     </div>`;
 

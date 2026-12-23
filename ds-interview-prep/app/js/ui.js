@@ -23,7 +23,7 @@ export const diffDots = d => `<span class="diff" title="Difficulty ${d}/3" aria-
 
 export const trackLabel = id => { const t = trackById[id]; return t ? `${t.icon} ${esc(t.name)}` : esc(id); };
 
-export const bar = (v, cls = '') => `<div class="bar ${cls}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(v)}"><span style="width:${Math.max(0, Math.min(100, v))}%"></span></div>`;
+export const bar = (v, cls = '', label = 'Progress') => `<div class="bar ${cls}" role="progressbar" aria-label="${label}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(v)}"><span style="width:${Math.max(0, Math.min(100, v))}%"></span></div>`;
 
 export function fmtTime(sec) {
   const s = Math.max(0, Math.round(sec));

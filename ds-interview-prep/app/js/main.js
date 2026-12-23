@@ -31,6 +31,7 @@ function renderNav(current) {
 }
 
 let cleanup = null;
+let navigated = false;
 let token = 0;
 
 async function route() {
@@ -49,7 +50,9 @@ async function route() {
     main.innerHTML = '';
     cleanup = await mod.render(main, params, { rerenderNav: () => renderNav(r.path) });
     document.title = `${r.label || 'Question'} · DS Interview Workspace`;
-    if (!location.hash.includes('#q-')) main.focus({ preventScroll: true });
+    // Move focus to the new page on navigation, but not on first load, so Tab still reaches the skip link first.
+    if (navigated && !location.hash.includes('#q-')) main.focus({ preventScroll: true });
+    navigated = true;
     window.scrollTo(0, 0);
   } catch (e) {
     console.error(e);

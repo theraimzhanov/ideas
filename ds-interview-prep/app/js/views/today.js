@@ -60,7 +60,7 @@ export function render(el) {
       <div class="card">
         <div class="muted">Readiness for your role</div>
         <div class="stat">${overall}<small>/100</small></div>
-        ${bar(overall, overall >= 70 ? 'good' : '')}
+        ${bar(overall, overall >= 70 ? 'good' : '', 'Overall readiness')}
       </div>
       <div class="card">
         <div class="muted">Streak</div>
@@ -79,17 +79,17 @@ export function render(el) {
     <div class="grid">${weakest.map(({ tr, r }) => `
       <a class="card link" href="#/cards/${tr.id}">
         <div class="row between nowrap"><strong>${tr.icon} ${esc(tr.name)}</strong><span class="muted">${r.score}</span></div>
-        ${bar(r.score)}
+        ${bar(r.score, '', `${esc(tr.name)} readiness`)}
         <p class="muted" style="margin:.4rem 0 0">${r.seen}/${r.total} cards started · high value for your role</p>
       </a>`).join('')}</div>` : ''}
 
     <h2>Readiness by track</h2>
     <div class="card">
       <table>
-        <thead><tr><th>Track</th><th>Weight for role</th><th style="width:38%">Readiness</th><th></th></tr></thead>
+        <thead><tr><th>Track</th><th>Weight for role</th><th style="width:38%">Readiness</th><th><span class="sr-only">Actions</span></th></tr></thead>
         <tbody>${relevant.map(({ tr, r }) => `
           <tr><td>${tr.icon} ${esc(tr.name)}</td><td>${'★'.repeat(tr.weight[role])}${'☆'.repeat(3 - tr.weight[role])}</td>
-          <td>${bar(r.score, r.score >= 70 ? 'good' : '')}<small class="muted">${r.score} · recall ${Math.round(r.recall * 100)}%${r.mock !== null ? ` · mocks ${Math.round(r.mock * 100)}%` : ''}${r.lab !== null ? ` · lab ${Math.round(r.lab * 100)}%` : ''}</small></td>
+          <td>${bar(r.score, r.score >= 70 ? 'good' : '', `${esc(tr.name)} readiness`)}<small class="muted">${r.score} · recall ${Math.round(r.recall * 100)}%${r.mock !== null ? ` · mocks ${Math.round(r.mock * 100)}%` : ''}${r.lab !== null ? ` · lab ${Math.round(r.lab * 100)}%` : ''}</small></td>
           <td><a href="#/bank/${tr.id}">Open</a></td></tr>`).join('')}</tbody>
       </table>
       <p class="muted" style="margin-bottom:0">Readiness = 60% flashcard mastery + 25% recent mock-round rubric scores + 15% lab tasks solved (only parts you have started count).</p>

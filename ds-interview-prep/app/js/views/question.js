@@ -9,7 +9,7 @@ import { esc, trendChip, fmtChips, diffDots, toast } from '../ui.js';
 export function questionBody(q, { showHints = true, open = false } = {}) {
   return `
     <div class="prompt">${md(q.prompt)}</div>
-    ${q.artifact ? `<h3>${q.artifact.lang === 'sql' ? 'AI-written SQL' : 'AI-written code'}</h3>${md('```' + q.artifact.lang + '\n' + q.artifact.code + '\n```')}` : ''}
+    ${q.artifact ? `<h2 class="h3">${q.artifact.lang === 'sql' ? 'AI-written SQL' : 'AI-written code'}</h2>${md('```' + q.artifact.lang + '\n' + q.artifact.code + '\n```')}` : ''}
     ${showHints && q.hints?.length ? `<details><summary>💡 Hints (${q.hints.length})</summary><ul>${q.hints.map(h => `<li>${esc(h)}</li>`).join('')}</ul></details>` : ''}
     <details ${open ? 'open' : ''} class="answer"><summary>✅ Model answer</summary>${md(q.answer)}</details>
     <details ${open ? 'open' : ''}><summary>🎯 What the interviewer checks (rubric)</summary><ul>${q.rubric.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details>
@@ -36,9 +36,9 @@ export function render(el, params) {
       <div class="row" style="margin-bottom:1rem">${diffDots(q.diff)} ${trendChip(q.trend)} <span class="muted">~${q.time} min</span> ${fmtChips(q.formats)}</div>
       <p class="muted">Try to answer out loud (or in the notes box) <strong>before</strong> opening the model answer.</p>
       ${questionBody(q)}
-      <h3>Your notes</h3>
+      <h2 class="h3">Your notes</h2>
       <textarea id="note" placeholder="Your own answer, things you forgot, links…" aria-label="Your notes">${esc(s.notes[q.id] || '')}</textarea>
-      <h3>How well did you know it?</h3>
+      <h2 class="h3">How well did you know it?</h2>
       <p class="muted">${card ? `Mastery ${Math.round(mastery(card) * 100)}% · next review ${new Date(card.due).toLocaleDateString()}` : 'Not in your review queue yet. Rating it adds it.'}</p>
       <div class="row grades">${previewIntervals(card).map((iv, g) => `<button class="g${g}" data-g="${g}">${GRADES[g]}<small>${iv}</small></button>`).join('')}</div>
       <div class="row between" style="margin-top:1.5rem">

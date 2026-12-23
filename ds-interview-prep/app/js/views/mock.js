@@ -84,6 +84,7 @@ function runRound(el) {
   const q = questionById[session.ids[session.idx]];
   const total = round.minutes * 60;
   el.innerHTML = `
+    <h1 class="sr-only">${esc(round.name)}: question ${session.idx + 1}</h1>
     <div class="row between"><div><strong>${esc(round.name)}</strong> · question ${session.idx + 1} of ${session.ids.length} ${session.ai ? '<span class="chip new">AI allowed</span>' : '<span class="chip">No AI</span>'}</div>
       <div class="timer" id="timer" aria-live="off"></div></div>
     <div class="card stack" style="margin-top:.8rem">
@@ -155,7 +156,7 @@ function grade(el) {
     ${session.ids.map((id, i) => { const q = questionById[id]; return `
       <div class="card stack" style="margin-bottom:1rem">
         <h2 style="margin:0">${i + 1}. ${esc(q.title)}</h2>
-        ${session.notes[id] ? `<details><summary>Your notes</summary><pre class="code"><code>${esc(session.notes[id])}</code></pre></details>` : ''}
+        ${session.notes[id] ? `<details><summary>Your notes</summary><pre class="code" tabindex="0"><code>${esc(session.notes[id])}</code></pre></details>` : ''}
         ${session.audio[id] ? `<div class="row"><span class="muted">Your recording:</span><audio controls src="${session.audio[id]}"></audio></div>` : ''}
         <details><summary>✅ Model answer</summary>${md(q.answer)}</details>
         <fieldset class="rubric" style="border:0;padding:0;margin:0"><legend><strong>Rubric: what did you cover?</strong></legend>

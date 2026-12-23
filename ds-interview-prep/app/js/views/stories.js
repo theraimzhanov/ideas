@@ -25,7 +25,7 @@ export function render(el) {
     <h1>Story bank</h1>
     <p class="sub">Behavioural rounds reuse the same 6–8 stories. Write each one in STAR form once, tag what it shows, and practise saying it in 2 minutes.</p>
     <div class="card">
-      <h3 style="margin-top:0">Coverage</h3>
+      <h2 class="h3" style="margin-top:0">Coverage</h2>
       <table class="cover"><tbody>${COMPETENCIES.map(([k, label]) => `<tr><td>${esc(label)}</td><td class="${cover[k] ? 'yes' : 'no'}">${cover[k] ? `✓ ${cover[k]}` : 'gap'}</td></tr>`).join('')}</tbody></table>
       ${gaps.length ? `<p class="muted">Gaps: ${gaps.map(([, l]) => esc(l)).join(', ')}. A good story usually covers 2–3 of these.</p>` : '<p class="ok">Every competency has at least one story. 🎉</p>'}
     </div>

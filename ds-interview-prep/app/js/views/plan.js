@@ -18,7 +18,7 @@ export function render(el) {
         <div><label for="p-role">Role</label><select id="p-role">${Object.entries(ROLES).map(([k, v]) => `<option value="${k}"${k === p.role ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></div>
         <div><label for="p-hours">Hours per day</label><input type="number" id="p-hours" min="0.5" max="10" step="0.5" value="${p.hoursPerDay}"></div>
       </div>
-      <h3>How strong are you now? <span class="muted">(1 = new to it, 5 = interview-ready)</span></h3>
+      <h2 class="h3">How strong are you now? <span class="muted">(1 = new to it, 5 = interview-ready)</span></h2>
       <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.4rem 1rem">
         ${TRACKS.map(tr => `<label class="row between" style="color:var(--ink);margin:0">${tr.icon} ${esc(tr.name)}
           <select data-lvl="${tr.id}" aria-label="Level for ${esc(tr.name)}">${[1, 2, 3, 4, 5].map(n => `<option${(p.levels[tr.id] ?? 2) === n ? ' selected' : ''}>${n}</option>`).join('')}</select></label>`).join('')}

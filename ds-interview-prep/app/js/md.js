@@ -26,7 +26,7 @@ export function md(src) {
       i++;
       while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
       i++;
-      out.push(`<pre class="code"${lang ? ` data-lang="${lang}"` : ''}><code>${buf.join('\n')}</code></pre>`);
+      out.push(`<pre class="code" tabindex="0"${lang ? ` data-lang="${lang}"` : ''}><code>${buf.join('\n')}</code></pre>`);
       continue;
     }
     if (/^\s*\|.*\|\s*$/.test(line)) {
