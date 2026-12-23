@@ -30,7 +30,7 @@ th, td { border-bottom: 1px solid var(--line); padding: .4rem .5rem; text-align:
 th { color: var(--muted); font-weight: 600; }
 .skip { position: absolute; left: -9999px; } .skip:focus { left: 1rem; top: 1rem; z-index: 99; background: var(--card); padding: .5rem; }
 
-.layout { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+.layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100vh; }
 .side { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--card); border-right: 1px solid var(--line); padding: 1rem .6rem; }
 .brand { font-weight: 700; font-size: 1.05rem; padding: .2rem .6rem 1rem; line-height: 1.2; }
 .brand small { color: var(--muted); font-weight: 500; }
@@ -139,3 +139,5 @@ details[open] > summary { margin-bottom: .4rem; }
   .grid.two { grid-template-columns: 1fr !important; }
 }
 @media print { .side { display: none; } .layout { display: block; } }
+/* Lab task lists: scroll inside the card on wide screens */
+@media (min-width: 761px) { .tasklist { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; } }

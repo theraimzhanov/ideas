@@ -15,7 +15,7 @@ Work runs in parts. A scheduled task continues the work every few hours.
 - [x] **Part 4**: content for SQL, Python and ML fundamentals, now 12 questions each → [sql](../app/data/questions/sql.js) · [python](../app/data/questions/python.js) · [ml](../app/data/questions/ml.js). New SQL and pandas answers were run on test data; 87 questions in total. Also fixed code blocks in flashcard prompts, and Hard on a new card now means 12 h
 - [x] **Part 5**: content for ML system design (now 10 questions), GenAI evaluation (12) and product sense (12) → [mlsd](../app/data/questions/mlsd.js) · [genai](../app/data/questions/genai.js) · [product](../app/data/questions/product.js). All worked numbers (MRR, kappa, cosine, token cost, price break-even, review capacity) were checked by hand. 112 questions in total
 - [x] **Part 6**: content for working with AI (now 11 questions, 8 of them review AI-written code) and behavioural (now 11) → [aicollab](../app/data/questions/aicollab.js) · [behavioral](../app/data/questions/behavioral.js). The SQL and pandas fixes were run on test data; 128 questions in total
-- [ ] **Part 7b**: more SQL lab tasks (15 → 25), including more "fix the AI" tasks
+- [x] **Part 7b**: SQL lab now has 25 tasks, 5 of them "fix the AI" → [sql-tasks.js](../app/data/sql-tasks.js). Each solution runs on seedSQL() and every AI starter fails the check. Also fixed: long code lines made pages wider than the window, and the lab task lists now scroll in place on wide screens
 - [ ] **Part 8b**: more Python lab tasks (10 → 18), including pandas and AI-review tasks
 - [ ] **Part 12b**: accessibility pass (keyboard, contrast, screen-reader labels), dark-mode check, mobile check of every screen
 - [ ] **Part 13**: GitHub Pages deploy and README with screenshots
