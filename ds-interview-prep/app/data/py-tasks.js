@@ -242,4 +242,247 @@ df = orders.merge(users, on="user_id", how="left", validate="many_to_one")
 aov = df.groupby("channel")["amount"].mean()
 `,
     hint: 'Merge with users (one row per user) and add validate="many_to_one".' },
+
+  { id: 'py-t-wilson', diff: 2, packages: [], title: 'Wilson interval for a small proportion',
+    prompt: 'Write `wilson(x, n, z=1.96)` returning `(low, high)`, the Wilson score interval for a proportion:\n\n`center = (p + z²/(2n)) / (1 + z²/n)`, `half = z·√(p(1−p)/n + z²/(4n²)) / (1 + z²/n)`, with p = x/n.\n\nUnlike the normal ("Wald") interval, it never goes below 0, even for 0 successes.',
+    starter: `import math
+
+def wilson(x, n, z=1.96):
+    pass
+`,
+    tests: `lo, hi = wilson(10, 100)
+assert abs(lo - 0.0552) < 0.001 and abs(hi - 0.1744) < 0.001, f"10/100 should give about (0.055, 0.174), got {(lo, hi)}"
+lo0, hi0 = wilson(0, 20)
+assert lo0 > -1e-12 and abs(lo0) < 1e-9, f"0/20: low bound should be 0, got {lo0}"
+assert abs(hi0 - 0.1611) < 0.001, f"0/20: high bound should be about 0.161, got {hi0}"
+lo1, hi1 = wilson(20, 20)
+assert abs(hi1 - 1) < 1e-9 and hi1 <= 1 + 1e-12, "20/20: high bound should be 1"
+`,
+    solution: `import math
+
+def wilson(x, n, z=1.96):
+    p = x / n
+    denom = 1 + z * z / n
+    center = (p + z * z / (2 * n)) / denom
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / denom
+    return max(0.0, center - half), min(1.0, center + half)
+`,
+    hint: 'Compute p, then denom = 1 + z²/n. The interval is center ± half.' },
+
+  { id: 'py-t-permutation', diff: 2, packages: [], title: 'Permutation test for a difference in means',
+    prompt: 'Write `perm_test(a, b, n_iter=2000, seed=0)` returning a **two-sided** p-value for the difference in means. Shuffle the pooled values `n_iter` times with `random.Random(seed)`, split them into groups of the original sizes, and count how often |mean difference| is **≥** the observed one. Return `(count + 1) / (n_iter + 1)`.',
+    starter: `import random
+
+def perm_test(a, b, n_iter=2000, seed=0):
+    pass
+`,
+    tests: `p_same = perm_test([5, 6, 7, 8], [5, 6, 7, 8])
+assert p_same > 0.9, f"identical groups should give p close to 1, got {p_same}"
+a = [10, 11, 12, 13, 14, 15, 16, 17]
+b = [20, 21, 22, 23, 24, 25, 26, 27]
+p_diff = perm_test(a, b)
+assert p_diff < 0.01, f"clearly different groups should give a small p, got {p_diff}"
+assert abs(p_diff - perm_test(b, a)) < 1e-12, "two-sided: swapping groups must give the same p"
+assert 0 < p_diff <= 1, "p must be in (0, 1]"
+`,
+    solution: `import random
+
+def perm_test(a, b, n_iter=2000, seed=0):
+    rng = random.Random(seed)
+    mean = lambda xs: sum(xs) / len(xs)
+    obs = abs(mean(a) - mean(b))
+    pooled = list(a) + list(b)
+    count = 0
+    for _ in range(n_iter):
+        rng.shuffle(pooled)
+        x, y = pooled[:len(a)], pooled[len(a):]
+        if abs(mean(x) - mean(y)) >= obs - 1e-12:
+            count += 1
+    return (count + 1) / (n_iter + 1)
+`,
+    hint: 'Use abs() for two-sided, and copy the pooled list once before shuffling. Compare with a tiny tolerance (≥ obs − 1e-12) so float error doesn\'t hide exact ties.' },
+
+  { id: 'py-t-reservoir', diff: 2, packages: [], title: 'Reservoir sampling',
+    prompt: 'Write `reservoir(stream, k, rng)` that returns a uniform random sample of `k` items from an iterable of unknown length in one pass, using `rng.randrange`. If the stream has fewer than k items, return all of them.',
+    starter: `import random
+
+def reservoir(stream, k, rng):
+    pass
+`,
+    tests: `import random
+assert sorted(reservoir(range(3), 5, random.Random(1))) == [0, 1, 2], "short stream: return everything"
+s = reservoir(iter(range(100)), 10, random.Random(2))
+assert len(s) == 10 and len(set(s)) == 10 and all(0 <= x < 100 for x in s), "need 10 distinct items from the stream"
+counts = [0] * 20
+for i in range(4000):
+    for x in reservoir(range(20), 5, random.Random(i)):
+        counts[x] += 1
+freq = [c / 4000 for c in counts]
+assert max(abs(f - 0.25) for f in freq) < 0.04, f"not uniform: each item should appear about 25% of the time, got {min(freq):.2f}..{max(freq):.2f}"
+`,
+    solution: `import random
+
+def reservoir(stream, k, rng):
+    sample = []
+    for i, x in enumerate(stream, start=1):
+        if i <= k:
+            sample.append(x)
+        else:
+            j = rng.randrange(i)
+            if j < k:
+                sample[j] = x
+    return sample
+`,
+    hint: 'Keep the first k items. For item i (1-based) after that, pick j = rng.randrange(i), and replace sample[j] if j < k.' },
+
+  { id: 'py-t-ai-welch', diff: 2, packages: [], ai: true, title: 'Fix the AI\'s Welch t statistic',
+    prompt: 'An AI assistant wrote `welch_t(a, b)`. It should return the Welch t statistic `(mean_b − mean_a) / √(s²_a/n_a + s²_b/n_b)` using **sample** variances (n − 1). Its numbers are wrong. Find and fix the bugs.',
+    starter: `import statistics as st
+
+def welch_t(a, b):
+    va = st.pvariance(a)
+    vb = st.pvariance(b)
+    se = (va / len(a) + vb / len(a)) ** 0.5
+    return (st.mean(a) - st.mean(b)) / se
+`,
+    tests: `a = [1, 2, 3, 4, 5]
+b = [2, 4, 6, 8, 10, 12, 14]
+t = welch_t(a, b)
+se = (2.5 / 5 + (112 / 6) / 7) ** 0.5
+assert abs(t - (8 - 3) / se) < 1e-9, f"expected {(8 - 3) / se:.4f}, got {t:.4f}"
+assert welch_t([1, 2, 3], [4, 5, 6]) > 0, "sign: positive when b has the larger mean"
+`,
+    solution: `import statistics as st
+
+def welch_t(a, b):
+    va = st.variance(a)          # sample variance (n - 1)
+    vb = st.variance(b)
+    se = (va / len(a) + vb / len(b)) ** 0.5
+    return (st.mean(b) - st.mean(a)) / se
+`,
+    hint: 'Three bugs: pvariance instead of variance, len(a) used for both groups, and the sign of the difference.' },
+
+  { id: 'py-t-pandas-funnel', diff: 1, packages: ['pandas'], title: 'pandas: funnel conversion per platform',
+    prompt: '`events(user_id, platform, event)` is created for you. Make `funnel`, a DataFrame indexed by platform with columns `viewers`, `buyers` (distinct users who did `view` and `purchase`) and `conv` = buyers / viewers.',
+    starter: `import pandas as pd
+events = pd.DataFrame({
+    "user_id":  [1, 1, 1, 2, 2, 3, 4, 4, 5],
+    "platform": ["ios", "ios", "ios", "ios", "ios", "web", "web", "web", "web"],
+    "event":    ["view", "view", "purchase", "view", "view", "view", "view", "purchase", "purchase"],
+})
+funnel = None
+`,
+    tests: `f = funnel
+assert list(f.loc["ios", ["viewers", "buyers"]]) == [2, 1], f"ios: 2 viewers, 1 buyer; got {f.loc['ios'].to_dict()}"
+assert abs(f.loc["ios", "conv"] - 0.5) < 1e-9
+assert list(f.loc["web", ["viewers", "buyers"]]) == [2, 1], "web: user 5 purchased without a view, so buyers who viewed = 1"
+assert abs(f.loc["web", "conv"] - 0.5) < 1e-9
+`,
+    solution: `import pandas as pd
+events = pd.DataFrame({
+    "user_id":  [1, 1, 1, 2, 2, 3, 4, 4, 5],
+    "platform": ["ios", "ios", "ios", "ios", "ios", "web", "web", "web", "web"],
+    "event":    ["view", "view", "purchase", "view", "view", "view", "view", "purchase", "purchase"],
+})
+viewed = events[events.event == "view"][["platform", "user_id"]].drop_duplicates()
+bought = events[events.event == "purchase"][["platform", "user_id"]].drop_duplicates()
+both = viewed.merge(bought, on=["platform", "user_id"])
+funnel = pd.DataFrame({
+    "viewers": viewed.groupby("platform")["user_id"].nunique(),
+    "buyers": both.groupby("platform")["user_id"].nunique(),
+}).fillna(0)
+funnel["conv"] = funnel["buyers"] / funnel["viewers"]
+`,
+    hint: 'Count distinct users. A funnel step only counts users who also did the previous step: user 5 bought without viewing.' },
+
+  { id: 'py-t-pandas-cohort', diff: 3, packages: ['pandas'], title: 'pandas: monthly cohort retention',
+    prompt: '`events(user_id, date)` is created for you. Make `retention`: rows = cohort month (first month a user appears, as a `Period`), columns = months since cohort (0, 1, 2), values = share of the cohort active in that month. Column 0 must be 1.0.',
+    starter: `import pandas as pd
+events = pd.DataFrame({
+    "user_id": [1, 1, 1, 2, 2, 3, 3, 4],
+    "date": pd.to_datetime(["2026-01-05", "2026-01-20", "2026-02-03", "2026-01-15",
+                            "2026-03-01", "2026-02-10", "2026-03-12", "2026-02-25"]),
+})
+retention = None
+`,
+    tests: `r = retention
+jan, feb = pd.Period("2026-01", "M"), pd.Period("2026-02", "M")
+assert abs(r.loc[jan, 0] - 1) < 1e-9 and abs(r.loc[feb, 0] - 1) < 1e-9, "month 0 must be 100%"
+assert abs(r.loc[jan, 1] - 0.5) < 1e-9, f"Jan cohort (users 1, 2): only user 1 active in Feb -> 0.5, got {r.loc[jan, 1]}"
+assert abs(r.loc[jan, 2] - 0.5) < 1e-9, "Jan cohort: user 2 active in Mar -> 0.5"
+assert abs(r.loc[feb, 1] - 0.5) < 1e-9, "Feb cohort (users 3, 4): user 3 active in Mar -> 0.5"
+assert pd.isna(r.loc[feb].get(2)), "Feb cohort has no month 2 yet: leave it missing, not 0"
+`,
+    solution: `import pandas as pd
+events = pd.DataFrame({
+    "user_id": [1, 1, 1, 2, 2, 3, 3, 4],
+    "date": pd.to_datetime(["2026-01-05", "2026-01-20", "2026-02-03", "2026-01-15",
+                            "2026-03-01", "2026-02-10", "2026-03-12", "2026-02-25"]),
+})
+df = events.copy()
+df["month"] = df["date"].dt.to_period("M")
+df["cohort"] = df.groupby("user_id")["month"].transform("min")
+df["age"] = (df["month"] - df["cohort"]).apply(lambda x: x.n)
+active = (df.drop_duplicates(["user_id", "month"])
+            .pivot_table(index="cohort", columns="age", values="user_id", aggfunc="nunique"))
+retention = active.div(active[0], axis=0)
+`,
+    hint: 'cohort = groupby("user_id")["month"].transform("min"). Months since cohort: subtract periods and take .n. pivot_table with nunique, then divide by column 0.' },
+
+  { id: 'py-t-ai-dedupe', diff: 2, packages: ['pandas'], ai: true, title: 'Fix the AI\'s deduplication',
+    prompt: 'The app sometimes sends the same event twice, a few milliseconds apart. The AI\'s fix uses `drop_duplicates()`, which removes nothing. Make `clean` drop an event if the **same user** sent the **same event** less than 1 second after the previous one.',
+    starter: `import pandas as pd
+events = pd.DataFrame({
+    "user_id": [1, 1, 1, 2, 2],
+    "event": ["click", "click", "click", "click", "view"],
+    "ts": pd.to_datetime(["2026-01-01 10:00:00.000", "2026-01-01 10:00:00.004",
+                          "2026-01-01 10:05:00.000", "2026-01-01 10:00:00.000",
+                          "2026-01-01 10:00:00.002"]),
+})
+clean = events.drop_duplicates()
+`,
+    tests: `assert len(clean) == 4, f"expected 4 events after removing 1 duplicate, got {len(clean)}"
+assert (clean.user_id == 1).sum() == 2, "user 1: the second click (4 ms later) is a duplicate; the click 5 minutes later is real"
+assert set(clean[clean.user_id == 2].event) == {"click", "view"}, "different events are never duplicates"
+`,
+    solution: `import pandas as pd
+events = pd.DataFrame({
+    "user_id": [1, 1, 1, 2, 2],
+    "event": ["click", "click", "click", "click", "view"],
+    "ts": pd.to_datetime(["2026-01-01 10:00:00.000", "2026-01-01 10:00:00.004",
+                          "2026-01-01 10:05:00.000", "2026-01-01 10:00:00.000",
+                          "2026-01-01 10:00:00.002"]),
+})
+e = events.sort_values(["user_id", "event", "ts"])
+gap = e.groupby(["user_id", "event"])["ts"].diff()
+clean = e[~(gap < pd.Timedelta("1s"))]
+`,
+    hint: 'Sort, then groupby(["user_id", "event"])["ts"].diff(). Keep rows where the gap is NaT (first event) or ≥ 1 s.' },
+
+  { id: 'py-t-ai-rolling', diff: 2, packages: ['pandas'], ai: true, title: 'Fix the AI\'s 7-day rolling average',
+    prompt: '`daily` has one row per day with revenue, but **days with zero revenue are missing**. The AI used `rolling(7)` on rows, which skips the missing days. Make `avg7`, a Series indexed by **every** date from the first to the last day, with the 7-day average (missing days count as 0). Days with fewer than 7 days of history should be NaN.',
+    starter: `import pandas as pd
+daily = pd.DataFrame({
+    "day": pd.to_datetime(["2026-01-01", "2026-01-02", "2026-01-03", "2026-01-04",
+                           "2026-01-05", "2026-01-06", "2026-01-08", "2026-01-09"]),
+    "revenue": [10.0] * 8,
+})
+avg7 = daily.set_index("day")["revenue"].rolling(7).mean()
+`,
+    tests: `assert len(avg7) == 9, f"Jan 1-9 is 9 days, got {len(avg7)} rows: fill the missing day"
+assert pd.isna(avg7.iloc[5]), "Jan 6 has only 6 days of history: NaN"
+assert abs(avg7.loc["2026-01-07"] - 60 / 7) < 1e-9, f"Jan 7: (6 x 10 + 0) / 7 = 8.571, got {avg7.loc['2026-01-07']}"
+assert abs(avg7.loc["2026-01-09"] - 60 / 7) < 1e-9, "Jan 9: days 3-9 include the zero on Jan 7"
+`,
+    solution: `import pandas as pd
+daily = pd.DataFrame({
+    "day": pd.to_datetime(["2026-01-01", "2026-01-02", "2026-01-03", "2026-01-04",
+                           "2026-01-05", "2026-01-06", "2026-01-08", "2026-01-09"]),
+    "revenue": [10.0] * 8,
+})
+s = daily.set_index("day")["revenue"]
+full = s.reindex(pd.date_range(s.index.min(), s.index.max(), freq="D"), fill_value=0)
+avg7 = full.rolling(7).mean()
+`,
+    hint: 'reindex to pd.date_range(min, max, freq="D") with fill_value=0, then rolling(7).mean(). rolling("7D") alone would still skip the zero.' },
 ];
