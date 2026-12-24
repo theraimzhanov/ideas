@@ -21,7 +21,7 @@ Work runs in parts. A scheduled task continues the work every few hours.
 - [x] **Part 13**: the [README](../README.md) now shows current counts, a 9-screen gallery, a dark-mode shot and a phone shot. All [screenshots](screens/) were refreshed from the e2e run, which now hides leftover pop-ups before each shot. The full e2e passes when served from a subfolder (/ds-interview-prep/app/), as GitHub Pages will serve it. **The repo owner still has to turn Pages on in Settings → Pages**, because the Pages API is blocked from the build session
 - [x] **Part 14**: final review. I re-checked by hand every worked number in the statistics, experimentation and causal tracks, then scanned every other question with numbers. I also ran a similarity check over all 128 questions for near-duplicates. Fixes: a wrong sentence about COUNT and NULLs in `sql-d7-retention`; `beh-mistake` overlapped `beh-failure`, so it was replaced by `beh-speed-vs-rigor`; `sql-running-total` overlapped `ai-window-frame`, so it was rewritten as month-to-date running totals, with its SQL run on test data. Final run: `npm test` 17/17, e2e all checks, `npm run a11y` 0 violations. All 25 SQL solutions run and every AI starter fails the check. All 18 Python solutions pass their tests and every starter fails them.
 
-## Final summary (25 Dec 2026)
+## Final summary (24 Dec 2026)
 
 **Built:** a static, offline-first web app with no backend, at `ds-interview-prep/app/`. It contains:
 - 128 questions across 11 tracks, each with hints, a model answer, the interviewer's rubric, follow-ups and pitfalls
