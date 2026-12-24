@@ -45,7 +45,7 @@ ORDER BY 1;
 
 Key points:
 - The date condition goes in the **ON** clause. In WHERE it would turn the LEFT JOIN into an inner join and drop non-retained users from the denominator.
-- \`COUNT(DISTINCT e.user_id)\` counts NULLs as 0, so non-retained users are counted correctly.
+- \`COUNT(DISTINCT e.user_id)\` skips the NULLs from the LEFT JOIN, so non-retained users add nothing to the numerator but still count in the denominator.
 - Exclude cohorts that are too recent to have a day 7 (signup_date > today − 7).
 - Use \`1.0 *\` to avoid integer division.`,
     rubric: ['LEFT JOIN with the date condition in ON', 'Distinct users in numerator and denominator', 'Avoids integer division', 'Handles incomplete recent cohorts', 'Groups by week correctly'],
@@ -55,36 +55,32 @@ Key points:
   {
     id: 'sql-running-total', track: 'sql', diff: 2, trend: 'core', time: 8,
     formats: ['phone', 'onsite'], roles: ['product', 'analytics'],
-    title: '7-day rolling average of revenue',
-    prompt: 'Table `daily_revenue(day, revenue)` has one row per day, but some days are missing (zero sales). Return each day with the 7-day rolling average revenue.',
-    hints: ['Missing days break ROWS BETWEEN 6 PRECEDING', 'Build a calendar first'],
-    answer: `Missing days matter. \`ROWS BETWEEN 6 PRECEDING AND CURRENT ROW\` counts **rows**, not days, so a gap makes the window span more than 7 days.
-
-\`\`\`sql
-WITH RECURSIVE cal(day) AS (
-  SELECT MIN(day) FROM daily_revenue
-  UNION ALL
-  SELECT DATE(day, '+1 day') FROM cal
-  WHERE day < (SELECT MAX(day) FROM daily_revenue)
-),
-filled AS (
-  SELECT c.day, COALESCE(d.revenue, 0) AS revenue
-  FROM cal c LEFT JOIN daily_revenue d ON d.day = c.day
-)
-SELECT day,
-       AVG(revenue) OVER (ORDER BY day
-                          ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) AS avg_7d
-FROM filled
+    title: 'Month-to-date revenue and % of the month',
+    prompt: 'Table `daily_revenue(day, revenue)`. For each day return `revenue`, the **month-to-date** running total (resetting on the 1st of each month), and that day\'s share of its month\'s total revenue.',
+    hints: ['SUM() OVER with PARTITION BY month and ORDER BY day', 'A second window without ORDER BY gives the whole-month total'],
+    answer: `\`\`\`sql
+SELECT day, revenue,
+       SUM(revenue) OVER (PARTITION BY substr(day, 1, 7) ORDER BY day
+                          ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS mtd,
+       ROUND(revenue / SUM(revenue) OVER (PARTITION BY substr(day, 1, 7)), 4) AS share_of_month
+FROM daily_revenue
 ORDER BY day;
 \`\`\`
 
-- Fill the gaps with 0, because there were no sales.
-- The first 6 days have a partial window. Either flag them, or return NULL with \`CASE WHEN COUNT(*) OVER (...) = 7\`.
-- In Postgres, \`RANGE BETWEEN INTERVAL '6 days' PRECEDING\` works on dates directly.`,
-    rubric: ['Notices missing days break a ROWS window', 'Builds a calendar / fills zeros', 'Correct window frame', 'Handles the partial first window'],
-    followups: ['Now do it per store.', 'Rolling 7-day distinct users: why is that harder?'],
-    pitfalls: ['ROWS window over data with gaps', 'Averaging only non-zero days'],
+Example: Jan 1 = 100, Jan 2 = 50, Jan 3 = 50, Feb 1 = 80
+- mtd = 100, 150, 200, then **80** (it resets in February)
+- share = 0.5, 0.25, 0.25, 1.0
+
+Points to mention:
+- **PARTITION BY month** makes the total reset. Without it you get an all-time running total.
+- **ORDER BY inside the window** turns SUM into a running sum. Without ORDER BY, the window is the whole partition, which is what the share needs.
+- Write the frame \`ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\` explicitly. The default frame with ORDER BY is RANGE, which lumps together rows with the **same** ORDER BY value. That matters if there can be several rows per day.
+- Missing days don't break a running total (unlike a rolling average), but a chart of MTD will show no point on those days.`,
+    rubric: ['Uses PARTITION BY month to reset', 'ORDER BY in the window for a running sum', 'Window without ORDER BY for the month total', 'Knows ROWS vs RANGE default frame and ties', 'Walks through a small example'],
+    followups: ['Compare MTD with the same point last month (day-of-month aligned).', 'How would you forecast the full-month total from MTD?'],
+    pitfalls: ['Forgetting to reset each month', 'Ties under the default RANGE frame', 'Computing the share against the all-time total'],
   },
+
   {
     id: 'sql-join-rowcount', track: 'sql', diff: 1, trend: 'core', time: 6,
     formats: ['phone', 'onsite'], roles: ['product', 'ml', 'analytics', 'genai'],

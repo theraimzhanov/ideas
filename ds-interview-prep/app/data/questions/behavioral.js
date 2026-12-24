@@ -112,26 +112,30 @@ Key messages: you clarify the decision, form hypotheses, deliver something quick
     pitfalls: ['Describing months of analysis before showing anything', 'Never defining the question'],
   },
   {
-    id: 'beh-mistake', track: 'behavioral', diff: 2, trend: 'core', time: 6,
+    id: 'beh-speed-vs-rigor', track: 'behavioral', diff: 2, trend: 'core', time: 6,
     formats: ['phone', 'onsite'], roles: ['product', 'ml', 'analytics', 'genai'],
-    title: 'You found an error in numbers you already shared',
-    prompt: 'Tell me about a time you made a mistake in an analysis that others were already using.',
-    hints: ['Own it quickly', 'Size the impact', 'What did you change so it doesn\'t happen again?'],
-    answer: `This tests **integrity and ownership**. Pick a real mistake with real consequences.
+    title: 'A time you chose speed over rigour (or the reverse)',
+    prompt: 'Tell me about a time you had to give an answer before you could do the analysis properly. How did you decide how rigorous to be?',
+    hints: ['What did the decision need?', 'Say how confident you were, out loud', 'Did you follow up?'],
+    answer: `They test **judgment**: matching the effort to the decision, and being honest about uncertainty.
 
 Outline:
-- **Situation:** "I shared a dashboard showing a 9% conversion lift for a new landing page. Two days later I found the query double-counted users who visited on both mobile and desktop."
+- **Situation:** "Leadership had to decide by Thursday whether to extend a holiday promotion. A clean causal analysis would take two weeks."
+- **Task:** "Give a recommendation in 2 days."
 - **Action:**
-  - **told the stakeholders the same day**, before they presented it, with the corrected number (+3%, CI still above 0) and what it meant for the decision
-  - didn't hide it in a quiet dashboard update
-  - checked other reports that used the same query
-- **Prevention:** added a uniqueness test on user_id to the pipeline, and a peer review step for metrics used in decisions.
-- **Result:** "The decision stayed the same, but the forecast was lowered. My manager mentioned the fast correction in my review."
+  1. **Asked what the decision needed:** extend or stop. Only a big negative effect would change it, so a rough estimate was enough.
+  2. **Did a fast, defensible version:** a before/after comparison with last year's same weeks as a baseline, plus a check of the two cities where the promo had started late (a natural comparison).
+  3. **Stated the confidence plainly:** "Likely positive, +3–8% orders. It could be partly seasonal. I'm 70% confident it isn't negative."
+  4. **Set up the rigorous version for next time:** a 10% holdout of cities for the extended period.
+- **Result:** "We extended. The holdout later showed +4%, inside my range. The team now plans holdouts for every promotion."
 
-Avoid fake mistakes ("I worked too hard"). Interviewers want honesty, speed in correcting, and a system fix.`,
-    rubric: ['Real mistake with consequence', 'Proactive, fast disclosure', 'Sizes the impact on decisions', 'Process change to prevent it', 'Calm, factual tone'],
-    followups: ['What if the decision had already been made based on the wrong number?'],
-    pitfalls: ['A trivial or fake mistake', 'Blaming the data team'],
+Key messages:
+- "Good enough" depends on the **cost of being wrong**.
+- Give a **range and a confidence**, not false precision.
+- Plan the proper measurement.`,
+    rubric: ['Links rigour to the decision and the cost of being wrong', 'Uses a fast but defensible method', 'Communicates uncertainty clearly (range, confidence)', 'Follows up with a better measurement', 'Measurable result'],
+    followups: ['When would you refuse to give a quick answer?'],
+    pitfalls: ['Presenting a rough estimate as certain', 'Saying you always do the full analysis'],
   },
   {
     id: 'beh-prioritize', track: 'behavioral', diff: 2, trend: 'core', time: 6,
