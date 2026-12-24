@@ -11,6 +11,13 @@ Read the evidence in [docs/research-2026.md](docs/research-2026.md).
 
 It runs in the browser. You need no account, server or API key, and your progress stays on your device.
 
+**What it holds:**
+- **128 interview questions** across 11 tracks, each with a model answer and the interviewer's rubric
+- **25 SQL tasks** that are checked automatically, 5 of them "fix the AI's query"
+- **18 Python tasks**: 6 use pandas and 4 are AI-review
+- **9 timed mock round types**
+- a study planner, a story bank and a page on how interviews are changing
+
 ![Today dashboard](docs/screens/today.png)
 
 ## What's inside
@@ -49,6 +56,8 @@ Then open http://localhost:8080.
 1. On GitHub, open the repo's **Settings → Pages**.
 2. Under "Build and deployment", pick **Deploy from a branch**, then branch `main` and folder `/ (root)`, and save.
 3. After about a minute the app is live at **https://theraimzhanov.github.io/ideas/ds-interview-prep/app/**.
+
+Everything uses relative paths, so the app also works from any other static host (Netlify, Cloudflare Pages, a USB stick plus `python3 -m http.server`). The Python lab needs internet the first time you press Run, to download Pyodide (about 10 MB) and pandas when a task uses it.
 
 ## Tests
 
@@ -111,5 +120,13 @@ Add an object to the right file in `app/data/questions/`. `npm test` checks that
 | ![](docs/screens/bank.png) | ![](docs/screens/flashcards.png) | ![](docs/screens/sql.png) |
 | **Mock round** | **Study plan** | **Python lab** |
 | ![](docs/screens/mock-run.png) | ![](docs/screens/plan.png) | ![](docs/screens/python.png) |
+| **Question + rubric** | **What's changing** | **Story bank** |
+| ![](docs/screens/question.png) | ![](docs/screens/trends.png) | ![](docs/screens/stories.png) |
+
+Dark mode follows your system setting. Phones get a bottom navigation bar.
+
+| Dark mode | Phone |
+|---|---|
+| ![](docs/screens/dark-question.png) | ![](docs/screens/mobile-today.png) |
 
 Status of the build: [docs/PROGRESS.md](docs/PROGRESS.md).

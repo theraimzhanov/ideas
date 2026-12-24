@@ -21,7 +21,13 @@ async function check(name, fn) {
   try { await fn(); console.log(`ok ${step} - ${name}`); }
   catch (e) { console.log(`not ok ${step} - ${name}\n  ${e.message.split('\n')[0]}`); errors.push(name + ': ' + e.message.split('\n')[0]); }
 }
-const shot = async name => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${name}.png`, fullPage: false }); };
+const shot = async name => {
+  if (!SHOTS) return;
+  // hide any leftover toast so it doesn't cover the screenshot
+  await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.style.transition = 'none'; t.classList.remove('show'); } });
+  await page.waitForTimeout(50);
+  await page.screenshot({ path: `${SHOTS}/${name}.png`, fullPage: false });
+};
 const go = async hash => { await page.goto(BASE + hash); await page.waitForSelector('main h1'); };
 
 await page.goto(BASE);
